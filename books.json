@@ -1,0 +1,174 @@
+{
+ "books": [
+  {
+   "title": "محراب التلاوة",
+   "subject": "القرآن الكريم",
+   "grade": "10",
+   "link": "https://masarat-salwa.github.io/quran-g10-salwa/",
+   "image": "quran.jpg",
+   "description": "دروس القرآن الكريم للصف العاشر بأسلوب تفاعلي مع ألعاب وتدريبات.",
+   "status": "published",
+   "course": "islamic"
+  },
+  {
+   "title": "الدراسات الإسلامية",
+   "subject": "التربية الإسلامية",
+   "grade": "10",
+   "link": "",
+   "image": "islamic.jpg",
+   "description": "مقرر QI 101، قيد التجهيز.",
+   "status": "soon",
+   "course": "islamic"
+  },
+  {
+   "title": "اللغة العربية",
+   "subject": "اللغة العربية",
+   "grade": "10",
+   "link": "https://masarat-salwa.github.io/arabic-ar101/",
+   "image": "arabic_ar101.jpg",
+   "description": "كتاب اللغة العربية التفاعلي AR 101: دروس وصفحات الكتاب ومحاكاة الاختبار والألعاب وأوراق العمل، ويعمل دون إنترنت.",
+   "status": "published",
+   "course": "arabic"
+  },
+  {
+   "title": "Origin to Outlook",
+   "subject": "اللغة الإنجليزية",
+   "grade": "10",
+   "link": "https://masarat-salwa.github.io/english-unit3-salwa/",
+   "image": "english.jpg",
+   "description": "كتاب اللغة الإنجليزية التفاعلي مع فيديوهات وحوارات وتدريبات، والوحدات تُضاف تباعاً.",
+   "status": "published",
+   "course": "english"
+  },
+  {
+   "title": "الرياضيات",
+   "subject": "الرياضيات",
+   "grade": "10",
+   "link": "",
+   "image": "math.jpg",
+   "description": "مقرر MA 101، قيد التجهيز.",
+   "status": "soon",
+   "course": "math"
+  },
+  {
+   "title": "العلوم المتكاملة",
+   "subject": "العلوم المتكاملة",
+   "grade": "10",
+   "link": "https://masarat-salwa.github.io/int-science-g10-salwa/",
+   "image": "science.jpg",
+   "description": "محطات تجارب ومحاكاة ودروس الفيزياء والكيمياء مع ألعاب وأوراق عمل للطباعة.",
+   "status": "published",
+   "course": "science"
+  },
+  {
+   "title": "دولة الكويت المسيرة والكيان",
+   "subject": "الجغرافيا",
+   "grade": "10",
+   "link": "https://masarat-salwa.github.io/geo-kuwait-g10-salwa/",
+   "image": "geo.jpg",
+   "description": "رحلة في دروس الجغرافيا مع مجسّمات ثلاثية الأبعاد وخرائط وألعاب وبنك أسئلة.",
+   "status": "published",
+   "course": "social"
+  },
+  {
+   "title": "الحوسبة الرقمية",
+   "subject": "الحاسوب",
+   "grade": "10",
+   "link": "",
+   "image": "computing.jpg",
+   "description": "مقرر الحوسبة الرقمية، قيد التجهيز.",
+   "status": "soon",
+   "course": "computing"
+  },
+  {
+   "title": "الاستكشاف 1: الإنساني والاجتماعي",
+   "subject": "الاستكشاف",
+   "grade": "10",
+   "link": "https://masarat-salwa.github.io/ex101-human-social-salwa/",
+   "image": "ex101.jpg",
+   "description": "دروس مقرر EX 101 مع عارض الكتاب وتدريبات ومهام تفاعلية.",
+   "status": "published",
+   "course": "exploration"
+  },
+  {
+   "title": "الثقافة المرورية",
+   "subject": "الثقافة المرورية",
+   "grade": "10",
+   "link": "https://masarat-salwa.github.io/traffic-culture/",
+   "image": "traffic.jpg",
+   "description": "كتاب تفاعلي عن قواعد السلامة المرورية مع مواقف وألعاب واختبارات.",
+   "status": "published",
+   "course": "elective"
+  },
+  {
+   "title": "إدارة المنزل",
+   "subject": "الاقتصاد المنزلي",
+   "grade": "10",
+   "link": "https://masarat-salwa.github.io/home-ec2-salwa/",
+   "image": "homeec.jpg",
+   "description": "كتاب إدارة المنزل التفاعلي مع دروس وألعاب وأوراق عمل.",
+   "status": "published",
+   "course": "elective"
+  },
+  {
+   "title": "التصميم الداخلي",
+   "subject": "التصميم الداخلي",
+   "grade": "10",
+   "link": "https://masarat-salwa.github.io/interior-design-salwa/",
+   "image": "interior.jpg",
+   "description": "دروس التصميم الداخلي: المخططات والجدران والأثاث والإضاءة بنماذج مجسّمة.",
+   "status": "published",
+   "course": "elective"
+  },
+  {
+   "title": "الاستكشاف 2: العلمي والتقني",
+   "subject": "الاستكشاف",
+   "grade": "10",
+   "link": "",
+   "image": "explore2.jpg",
+   "description": "مقرر EX 102، قيد التجهيز.",
+   "status": "soon",
+   "course": "exploration"
+  },
+  {
+   "title": "الكرة الطائرة",
+   "subject": "التربية البدنية",
+   "grade": "10",
+   "link": "https://masarat-salwa.github.io/pe-g10-salwa/",
+   "image": "pe.jpg",
+   "description": "وحدات الكرة الطائرة: المهارات والقانون ومحاكاة المباراة مع اختبارات.",
+   "status": "published",
+   "course": "pe"
+  },
+  {
+   "title": "Bonjour La France",
+   "subject": "اللغة الفرنسية",
+   "grade": "10",
+   "link": "https://masarat-salwa.github.io/bonjour-france/",
+   "image": "bonjour.jpg",
+   "description": "كتاب تفاعلي لتعلّم الفرنسية: حوارات ومفردات وألعاب وتمارين مع عارض الكتاب.",
+   "status": "published",
+   "course": "elective"
+  },
+  {
+   "title": "آلة البيانو · مبتدئ",
+   "subject": "الموسيقى",
+   "grade": "10",
+   "link": "https://masarat-salwa.github.io/music-mus101/",
+   "image": "music.jpg",
+   "description": "كتاب الموسيقى التفاعلي MUS 101: بيانو افتراضي، النوتة، الإيقاع، والوحدات والألعاب.",
+   "status": "published",
+   "course": "elective"
+  },
+  {
+   "title": "أهلاً بك في بيت الإدارة",
+   "subject": "إدارة المنزل",
+   "grade": "10",
+   "link": "https://masarat-salwa.github.io/home-management/",
+   "image": "home_mgmt.jpg",
+   "description": "كتاب إدارة المنزل التفاعلي HOS 101: 5 وحدات و18 درساً مع ألعاب وأوراق عمل.",
+   "status": "published",
+   "course": "elective"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "name": "بوابة ثانوية سلوى — نظام المسارات",
+ "short_name": "ثانوية سلوى",
+ "description": "كل الكتب التفاعلية لثانوية سلوى — نظام المسارات، منطقة حولي التعليمية",
+ "lang": "ar", "dir": "rtl",
+ "start_url": "./index.html", "scope": "./", "id": "./",
+ "display": "standalone", "orientation": "any",
+ "background_color": "#d2ecfe", "theme_color": "#12305a",
+ "icons": [
+  {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+  {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+  {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}
