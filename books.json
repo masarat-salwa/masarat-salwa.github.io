@@ -2,22 +2,12 @@
  "books": [
   {
    "title": "محراب التلاوة",
-   "subject": "القرآن الكريم",
+   "subject": "الدراسات الإسلامية",
    "grade": "10",
    "link": "https://masarat-salwa.github.io/quran-g10-salwa/",
    "image": "quran.jpg",
-   "description": "دروس القرآن الكريم للصف العاشر بأسلوب تفاعلي مع ألعاب وتدريبات.",
+   "description": "الدراسات الإسلامية للصف العاشر (القرآن الكريم QI 101) بأسلوب تفاعلي مع ألعاب وتدريبات.",
    "status": "published",
-   "course": "islamic"
-  },
-  {
-   "title": "الدراسات الإسلامية",
-   "subject": "التربية الإسلامية",
-   "grade": "10",
-   "link": "",
-   "image": "islamic.jpg",
-   "description": "مقرر QI 101، قيد التجهيز.",
-   "status": "soon",
    "course": "islamic"
   },
   {
