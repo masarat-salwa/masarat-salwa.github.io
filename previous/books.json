@@ -91,16 +91,6 @@
    "course": "elective"
   },
   {
-   "title": "إدارة المنزل",
-   "subject": "الاقتصاد المنزلي",
-   "grade": "10",
-   "link": "https://masarat-salwa.github.io/home-ec2-salwa/",
-   "image": "homeec.jpg",
-   "description": "كتاب إدارة المنزل التفاعلي مع دروس وألعاب وأوراق عمل.",
-   "status": "published",
-   "course": "elective"
-  },
-  {
    "title": "التصميم الداخلي",
    "subject": "التصميم الداخلي",
    "grade": "10",
@@ -157,6 +147,16 @@
    "link": "https://masarat-salwa.github.io/home-management/",
    "image": "home_mgmt.jpg",
    "description": "كتاب إدارة المنزل التفاعلي HOS 101: 5 وحدات و18 درساً مع ألعاب وأوراق عمل.",
+   "status": "published",
+   "course": "elective"
+  },
+  {
+   "title": "فن التصميم – مبتدئ",
+   "subject": "التربية الفنية",
+   "grade": "10",
+   "link": "https://masarat-salwa.github.io/art-g10-salwa/",
+   "image": "art.jpg",
+   "description": "كتاب فن التصميم – مبتدئ ART 101 التفاعلي: دروس الكتاب الرسمي واستوديوهات تصميم تفاعلية وأنشطة وعارض الكتاب، ويعمل دون إنترنت.",
    "status": "published",
    "course": "elective"
   }
