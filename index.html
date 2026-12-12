@@ -50,9 +50,10 @@ button,input{font:inherit;color:inherit}
 .nav a::after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:#7C5A1E;transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
 .nav a:hover{color:#7C5A1E}
 .nav a:hover::after{transform:scaleX(1)}
-.qs{display:flex;align-items:center;gap:12px;border:1px solid var(--line-dark);border-radius:999px;padding:8px 18px;color:#1B2228;font-size:13.5px;cursor:pointer;background:rgba(255,255,255,.5);transition:border-color .3s,background .3s;border-color:rgba(27,34,40,.2)}
+.qs{display:flex;align-items:center;gap:12px;border:1px solid rgba(27,34,40,.2);border-radius:999px;padding:8px 18px;color:#1B2228;font-size:13.5px;cursor:pointer;background:rgba(255,255,255,.5);transition:border-color .3s,background .3s;}
 .qs:hover{border-color:#7C5A1E;background:rgba(198,155,75,.12)}
-.qs kbd{font-family:var(--ui);font-size:11px;border:1px solid var(--line-dark);border-radius:6px;padding:0 7px;color:#5E5A52;border-color:rgba(27,34,40,.2)}
+.menu-btn{display:none}
+.qs kbd{font-family:var(--ui);font-size:11px;border:1px solid rgba(27,34,40,.2);border-radius:6px;padding:0 7px;color:#5E5A52;}
 /* ---------- Hero ---------- */
 .hero{position:relative;height:100vh;height:100svh;min-height:640px;background:#FBF8F1;color:#1A2128;overflow:hidden;isolation:isolate}
 .hero-media{position:absolute;inset:-6% 0 -6% 0;z-index:-2;will-change:transform}
@@ -106,7 +107,7 @@ button,input{font:inherit;color:inherit}
 .count{font-size:13px;color:var(--muted);margin:26px 0 0}
 .count b{color:var(--ink);font-weight:700}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2.2vw,32px);margin-top:22px;perspective:1400px}
-.book{position:relative;display:grid;grid-template-columns:minmax(0,1fr);aspect-ratio:auto;border-radius:3px 10px 10px 3px;color:#1B2228;background:var(--c1);overflow:hidden;transform-style:preserve-3d;transition:transform .7s var(--ease),box-shadow .7s var(--ease);box-shadow:0 1px 0 rgba(0,0,0,.02),0 22px 44px -30px rgba(60,48,30,.38);will-change:transform;border:1px solid rgba(27,34,40,.07)}
+.book{position:relative;display:grid;grid-template-columns:minmax(0,1fr);aspect-ratio:auto;border-radius:3px 10px 10px 3px;color:#1B2228;background:var(--c1);overflow:hidden;transform-style:preserve-3d;transition:transform .7s var(--ease),box-shadow .7s var(--ease);box-shadow:0 1px 0 rgba(0,0,0,.02),0 22px 44px -30px rgba(60,48,30,.38);border:1px solid rgba(27,34,40,.07)}
 .book::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 85% 0%,rgba(255,255,255,.75) 0%,transparent 62%),linear-gradient(180deg,rgba(255,255,255,.25),rgba(255,255,255,0));pointer-events:none}
 .book .spine{position:absolute;top:0;bottom:0;right:0;width:22px;background:linear-gradient(270deg,var(--c2),var(--c2) 55%,rgba(255,255,255,.5) 72%,rgba(27,34,40,.06));border-left:1px solid rgba(27,34,40,.07)}
 .book .sheen{position:absolute;inset:-40%;z-index:2;background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.55) 50%,transparent 58%);transform:translateX(60%);transition:transform 1.1s var(--ease);pointer-events:none}
@@ -182,7 +183,7 @@ button,input{font:inherit;color:inherit}
 /* ---------- Responsive ---------- */
 @media (max-width:1180px){.grid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:980px){.nav{display:none}
-.menu-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-dark);background:none;border-radius:999px;padding:8px 16px;color:#1B2228;font-size:13.5px;cursor:pointer;border-color:rgba(27,34,40,.22)}
+.menu-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(27,34,40,.22);background:none;border-radius:999px;padding:8px 16px;color:#1B2228;font-size:13.5px;cursor:pointer;}
 .qs{margin-inline-start:auto}
 .hdr.open .nav{display:flex;position:absolute;top:78px;inset-inline:0;flex-direction:column;gap:0;background:rgba(252,249,243,.98);backdrop-filter:blur(18px);padding:8px var(--pad) 20px;border-bottom:1px solid var(--line-dark);border-bottom-color:rgba(158,118,50,.18)}
 .hdr.open .nav a{padding:16px 0;border-bottom:1px solid var(--line-dark);font-size:17px;border-bottom-color:rgba(27,34,40,.1)}
@@ -251,7 +252,6 @@ button,input{font:inherit;color:inherit}
 @supports (padding:env(safe-area-inset-bottom)){.toolbar{padding-bottom:calc(18px + env(safe-area-inset-bottom,0px))}
 .hdr.open .nav{padding-bottom:calc(20px + env(safe-area-inset-bottom,0px));padding-inline:max(var(--pad),env(safe-area-inset-left,0px))}}
 .extra{margin-top:clamp(36px,5vw,64px)}
-.extra[hidden]{display:none}
 .extra-label{font-size:15px;font-weight:700;color:#7C5A1E;margin-bottom:14px}
 .flex-card{display:flex;align-items:center;gap:clamp(16px,3vw,36px);padding:clamp(22px,3vw,34px) clamp(22px,3vw,40px);border-radius:14px;background:linear-gradient(120deg,#FDEBDD,#F6C9A8);border:1px solid rgba(180,83,42,.22);color:#1B2228;box-shadow:0 22px 44px -30px rgba(60,48,30,.38);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
 .flex-card:hover{transform:translateY(-3px);box-shadow:0 30px 54px -30px rgba(60,48,30,.45)}
@@ -285,7 +285,7 @@ button,input{font:inherit;color:inherit}
 
 <main id="top">
 <section class="hero" aria-label="الواجهة">
-  <div class="hero-media" id="heroMedia" aria-hidden="true"><img src="assets/hero-atrium.jpg" alt="" aria-hidden="true" width="1280" height="720"></div>
+  <div class="hero-media" id="heroMedia" aria-hidden="true"><img src="assets/hero-atrium.jpg" alt="" width="1280" height="720"></div>
   <div class="wrap">
     <div class="hero-copy">
       <p class="eyebrow">نظام المسارات · منطقة حولي التعليمية · 2026/2027</p>
@@ -360,16 +360,16 @@ button,input{font:inherit;color:inherit}
     </div>
     <div class="tr-grid">
       <ul class="tr-list" id="trList" role="tablist" aria-label="المسارات الثمانية">
-<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab0" data-desc="الهندسة والرياضيات والعلوم الاكتوارية والاقتصاد الكمي." aria-controls="panel" aria-selected="true" data-i="0"><span class="n">01</span> <span class="t">مسار الرياضيات</span> <span class="ar" aria-hidden="true">←</span></button></li>
-<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab1" data-desc="الطب والعلوم الصحية والعلوم الطبيعية والبيئية." aria-controls="panel" aria-selected="false" data-i="1"><span class="n">02</span> <span class="t">مسار العلوم</span> <span class="ar" aria-hidden="true">←</span></button></li>
-<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab2" data-desc="اللغات والترجمة والآداب والإعلام والتواصل والتعليم." aria-controls="panel" aria-selected="false" data-i="2"><span class="n">03</span> <span class="t">مسار اللغات</span> <span class="ar" aria-hidden="true">←</span></button></li>
-<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab3" data-desc="المحاسبة والإدارة والتمويل والتسويق." aria-controls="panel" aria-selected="false" data-i="3"><span class="n">04</span> <span class="t">المسار التجاري</span> <span class="ar" aria-hidden="true">←</span></button></li>
-<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab4" data-desc="الهندسة التطبيقية والتقنية الصناعية والصيانة والتصنيع." aria-controls="panel" aria-selected="false" data-i="4"><span class="n">05</span> <span class="t">المسار الصناعي</span> <span class="ar" aria-hidden="true">←</span></button></li>
-<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab5" data-desc="علوم الحاسب والذكاء الاصطناعي والأمن السيبراني وعلم البيانات." aria-controls="panel" aria-selected="false" data-i="5"><span class="n">06</span> <span class="t">مسار التكنولوجيا والذكاء الاصطناعي</span> <span class="ar" aria-hidden="true">←</span></button></li>
-<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab6" data-desc="القانون والعلوم السياسية والعلوم الإدارية." aria-controls="panel" aria-selected="false" data-i="6"><span class="n">07</span> <span class="t">مسار القانون</span> <span class="ar" aria-hidden="true">←</span></button></li>
-<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab7" data-desc="العلوم الاجتماعية والتاريخ والجغرافيا والخدمة الاجتماعية." aria-controls="panel" aria-selected="false" data-i="7"><span class="n">08</span> <span class="t">مسار العلوم الاجتماعية</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab0" data-desc="الهندسة والرياضيات والعلوم الاكتوارية والاقتصاد الكمي." aria-controls="panel" aria-selected="true" tabindex="0" data-i="0"><span class="n">01</span> <span class="t">مسار الرياضيات</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab1" data-desc="الطب والعلوم الصحية والعلوم الطبيعية والبيئية." aria-controls="panel" aria-selected="false" tabindex="-1" data-i="1"><span class="n">02</span> <span class="t">مسار العلوم</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab2" data-desc="اللغات والترجمة والآداب والإعلام والتواصل والتعليم." aria-controls="panel" aria-selected="false" tabindex="-1" data-i="2"><span class="n">03</span> <span class="t">مسار اللغات</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab3" data-desc="المحاسبة والإدارة والتمويل والتسويق." aria-controls="panel" aria-selected="false" tabindex="-1" data-i="3"><span class="n">04</span> <span class="t">المسار التجاري</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab4" data-desc="الهندسة التطبيقية والتقنية الصناعية والصيانة والتصنيع." aria-controls="panel" aria-selected="false" tabindex="-1" data-i="4"><span class="n">05</span> <span class="t">المسار الصناعي</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab5" data-desc="علوم الحاسب والذكاء الاصطناعي والأمن السيبراني وعلم البيانات." aria-controls="panel" aria-selected="false" tabindex="-1" data-i="5"><span class="n">06</span> <span class="t">مسار التكنولوجيا والذكاء الاصطناعي</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab6" data-desc="القانون والعلوم السياسية والعلوم الإدارية." aria-controls="panel" aria-selected="false" tabindex="-1" data-i="6"><span class="n">07</span> <span class="t">مسار القانون</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab7" data-desc="العلوم الاجتماعية والتاريخ والجغرافيا والخدمة الاجتماعية." aria-controls="panel" aria-selected="false" tabindex="-1" data-i="7"><span class="n">08</span> <span class="t">مسار العلوم الاجتماعية</span> <span class="ar" aria-hidden="true">←</span></button></li>
 </ul>
-      <article class="panel" id="panel" role="tabpanel" aria-live="polite">
+      <article class="panel" id="panel" role="tabpanel">
         <div class="swap">
           <span class="lbl" id="pLbl">المسار 01 من 08</span>
           <h3 id="pName">مسار الرياضيات</h3>
@@ -435,13 +435,36 @@ function plural(n){
   return 'مورداً تفاعلياً متاحاً';
 }
 function render(){
-  var n=0;
-  cards.forEach(function(c){var ok=cardMatch(c);c.hidden=!ok;if(ok)n++});
-  var all=n===cards.length&&state.g==='all'&&!norm(state.q);
-  document.getElementById('count').innerHTML=all?'<b>'+n+'</b> كتاباً تفاعلياً · 10 مقررات دراسية':(n===0||n===1||n===2?'':'<b>'+n+'</b> ')+plural(n);
-  if(flexBox){var fq=norm(state.q);flexBox.hidden=state.g!=='all'||(!!fq&&norm(flexBox.textContent+' فليكس فلكس flex مرنه الحصه المرنه').indexOf(fq)<0)}
-  var emp=document.getElementById('empty');emp.hidden=n>0||(!!flexBox&&!flexBox.hidden&&!!norm(state.q));emp.style.display=emp.hidden?'none':'block';
-  bindTilt();
+  var n=0,fq=norm(state.q),toks=fq?fq.split(' '):[];
+  cards.forEach(function(el){
+    var ok=(state.g==='all'||el.getAttribute('data-g')===state.g)&&cardMatch(el,state.q);
+    el.hidden=!ok;
+    if(ok)n++;
+  });
+  var hasFlex=false;
+  if(flexBox){
+    var flexHay=norm(flexBox.textContent+' فليكس فلكس flex مرنه الحصه المرنه 100');
+    var flexMatch=!toks.length||toks.every(function(t){return flexHay.indexOf(t)>=0});
+    flexBox.hidden=state.g!=='all'||!flexMatch;
+    hasFlex=!flexBox.hidden;
+  }
+  var total=n+(hasFlex&&toks.length?1:0);
+  var cEl=document.getElementById('count');
+  if(!toks.length&&state.g==='all'){
+    cEl.innerHTML='<b>16</b> كتاباً تفاعلياً · 10 مقررات دراسية';
+  }else if(total===0){
+    cEl.textContent='لا توجد موارد مطابقة';
+  }else if(total===1){
+    cEl.textContent='مورد تفاعلي واحد متاح';
+  }else if(total===2){
+    cEl.textContent='موردان تفاعليان متاحان';
+  }else if(total>=3&&total<=10){
+    cEl.innerHTML='<b>'+total+'</b> موارد تفاعلية متاحة';
+  }else{
+    cEl.innerHTML='<b>'+total+'</b> مورداً تفاعلياً متاحاً';
+  }
+  var emp=document.getElementById('empty');
+  emp.hidden=total>0;
 }
 pills.addEventListener('click',function(e){var b=e.target.closest('.pill');if(!b)return;state.g=b.dataset.g;[].forEach.call(pills.children,function(x){x.setAttribute('aria-pressed',x===b)});render()});
 q.addEventListener('input',function(){state.q=q.value;render()});
@@ -462,7 +485,7 @@ function showTrack(i,anim){
   clearTimeout(trackTimer);
   if(!anim){set();return}panel.classList.add('out');trackTimer=setTimeout(set,260);
 }
-list.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(list.querySelectorAll('button'),function(x){x.setAttribute('aria-selected',x===b)});showTrack(+b.dataset.i,true)});
+list.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(list.querySelectorAll('button'),function(x){x.setAttribute('aria-selected',x===b);x.setAttribute('tabindex',x===b?'0':'-1')});showTrack(+b.dataset.i,true)});
 list.addEventListener('keydown',function(e){if(['ArrowDown','ArrowUp','Home','End'].indexOf(e.key)<0)return;var bs=[].slice.call(list.querySelectorAll('button')),i=bs.indexOf(document.activeElement);if(i<0)return;e.preventDefault();var n=e.key==='Home'?0:e.key==='End'?bs.length-1:(i+(e.key==='ArrowDown'?1:-1)+bs.length)%bs.length;bs[n].focus();bs[n].click()});
 showTrack(0,false);
 /* header, parallax, search, menu */
@@ -482,7 +505,8 @@ document.addEventListener('click',function(e){if(hdr.classList.contains('open')&
 window.addEventListener('resize',function(){if(window.innerWidth>980)closeMenu(false)});
 /* reveal */
 var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{rootMargin:'0px 0px -6% 0px'}):null;
-function observe(){[].forEach.call(document.querySelectorAll('.rv:not(.in)'),function(el,i){if(io){el.style.transitionDelay=(el.classList.contains('book')?(i%4)*70:0)+'ms';io.observe(el)}else el.classList.add('in')})}
+function observe(){[].forEach.call(document.querySelectorAll('.rv:not(.in)'),function(el,i){if(io){io.observe(el)}else el.classList.add('in')})}
+bindTilt();
 render();
 observe();
 })();
