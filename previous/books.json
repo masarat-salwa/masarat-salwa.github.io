@@ -61,13 +61,13 @@
    "course": "social"
   },
   {
-   "title": "الحوسبة الرقمية",
+   "title": "الحوسبة الرقمية 1",
    "subject": "الحاسوب",
    "grade": "10",
-   "link": "",
+   "link": "https://masarat-salwa.github.io/digital-computing-g10-salwa/",
    "image": "computing.jpg",
-   "description": "مقرر الحوسبة الرقمية، قيد التجهيز.",
-   "status": "soon",
+   "description": "كتاب الحوسبة الرقمية 1 التفاعلي DC101: دروس ومختبر افتراضي وألعاب وبنك أسئلة، ويعمل دون إنترنت.",
+   "status": "published",
    "course": "computing"
   },
   {
