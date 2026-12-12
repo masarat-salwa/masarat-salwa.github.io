@@ -1107,14 +1107,14 @@ body.on-cream .nt-top{background:linear-gradient(180deg,rgba(243,237,225,.96) 55
     <div class="ghost-word" aria-hidden="true"><span>اكتشف</span></div>
     <div class="sec-head reveal"><div class="sec-bar"></div><span class="sec-num" aria-hidden="true">03</span><div>
       <h2 class="sec-title">جولة المدرسة التفاعلية</h2>
-      <p class="sec-sub">اختاري أي مكان في المدرسة: مختبر، قسم، أو ملعب — لتظهر كتبه وأفكار مشاريع يمكن تنفيذها فيه.</p>
+      <p class="sec-sub">اختر أي مكان في المدرسة: مختبر، قسم، أو ملعب — لتظهر كتبه وأفكار مشاريع يمكن تنفيذها فيه.</p>
     </div></div>
     <div class="tour-layout">
       <div class="nt-campus-card reveal-soft"><div class="nt-campus" id="mapWrap" role="group" aria-label="أماكن المدرسة"><button type="button" class="map-zone" data-zone="science" aria-label="مختبر العلوم"><span class="z-n" aria-hidden="true">01</span><b>مختبر العلوم</b><small>تجارب ومحاكاة تفاعلية</small></button><button type="button" class="map-zone" data-zone="library" aria-label="المكتبة"><span class="z-n" aria-hidden="true">02</span><b>المكتبة</b><small>قراءة ولغات وبحث</small></button><button type="button" class="map-zone" data-zone="tilawa" aria-label="قاعة التلاوة"><span class="z-n" aria-hidden="true">03</span><b>قاعة التلاوة</b><small>تلاوة وتجويد وهدوء</small></button><button type="button" class="map-zone" data-zone="music" aria-label="الموسيقى"><span class="z-n" aria-hidden="true">04</span><b>الموسيقى</b><small>بيانو وإيقاع ونوتات</small></button><button type="button" class="map-zone" data-zone="guidance" aria-label="الإرشاد والمسارات"><span class="z-n" aria-hidden="true">05</span><b>الإرشاد والمسارات</b><small>دليلك لاختيار المسار</small></button><button type="button" class="map-zone" data-zone="computer" aria-label="الحاسوب"><span class="z-n" aria-hidden="true">06</span><b>الحاسوب</b><small>حوسبة ومهارات رقمية</small></button><button type="button" class="map-zone" data-zone="art" aria-label="المرسم والتصميم"><span class="z-n" aria-hidden="true">07</span><b>المرسم والتصميم</b><small>رسم وتصميم داخلي</small></button><button type="button" class="map-zone" data-zone="homeec" aria-label="الاقتصاد المنزلي"><span class="z-n" aria-hidden="true">08</span><b>الاقتصاد المنزلي</b><small>إدارة منزل وأسرة</small></button><button type="button" class="map-zone" data-zone="sports" aria-label="الملعب"><span class="z-n" aria-hidden="true">09</span><b>الملعب</b><small>كرة طائرة ورياضة ولياقة</small></button></div>
         <div class="zone-legend" id="zoneLegend" role="group" aria-label="أماكن المدرسة"></div>
       </div>
       <aside class="tour-panel reveal-soft" id="tourPanel" aria-live="polite">
-        <h3 id="tpTitle">اختاري مكاناً من المدرسة</h3>
+        <h3 id="tpTitle">اختر مكاناً من المدرسة</h3>
         <p class="tp-desc" id="tpDesc">كل مكان في المدرسة له كتب تفاعلية مرتبطة به، وأفكار مشاريع يمكن العمل عليها.</p>
         <div id="tpBooks"></div>
         <div class="tp-projects" id="tpProjects" hidden>
@@ -1242,7 +1242,7 @@ body.on-cream .nt-top{background:linear-gradient(180deg,rgba(243,237,225,.96) 55
     </nav>
     <div class="nt-foot-info">
       <div class="nt-people">
-        <div class="nt-person"><small>مديرة المدرسة</small><b>أ. شريفة الصقر</b></div>
+        <div class="nt-person"><small>الإدارة</small><b>المديرة: أ. شريفة الصقر</b></div>
         <div class="nt-person"><small>المديرة المساعدة</small><b>أ. إيمان عبدالوهاب</b></div>
         <div class="nt-person"><small>تصميم وإعداد الموقع</small><b>أ. بروج م. شعيب</b></div>
       </div>
@@ -1391,19 +1391,20 @@ function iconSvg(name, cls){
 var BOOKS = [
   {id:1, title:'محراب التلاوة', subject:'الدراسات الإسلامية', codes:'QI101/QI102', course:'qi', url:'https://masarat-salwa.github.io/quran-g10-salwa/', desc:'تلاوة وتدريبات تفاعلية.', grad:'linear-gradient(155deg,#022c22 0%,#065f46 48%,#0f766e 100%)', icon:'quran'},
   {id:2, title:'اللغة العربية', subject:'اللغة العربية', codes:'AR101/AR102', course:'ar', url:'https://masarat-salwa.github.io/arabic-ar101/', desc:'دروس وألعاب ومحاكاة اختبار.', grad:'linear-gradient(155deg,#431407 0%,#9a3412 48%,#b45309 100%)', icon:'arabic'},
-  {id:3, title:'Origin to Outlook', subject:'اللغة الإنجليزية', codes:'EN101/EN102', course:'en', url:'https://masarat-salwa.github.io/english-g10-salwa/', desc:'صوتيات وألعاب وتدريبات.', grad:'linear-gradient(155deg,#172554 0%,#1e40af 48%,#0369a1 100%)', icon:'english'},
-  {id:4, title:'العلوم المتكاملة', subject:'العلوم المتكاملة', codes:'SC101/SC102', course:'sc', url:'https://masarat-salwa.github.io/science-g10-salwa/', desc:'تجارب ومحاكاة وألعاب.', grad:'linear-gradient(155deg,#083344 0%,#155e75 48%,#0f766e 100%)', icon:'science'},
-  {id:5, title:'دولة الكويت المسيرة والكيان', subject:'الجغرافيا', codes:'SS101/SS102', course:'ss', url:'https://masarat-salwa.github.io/kuwait-ss101/', desc:'جغرافيا وتاريخ الكويت تفاعلياً.', grad:'linear-gradient(155deg,#451a03 0%,#92400e 48%,#a16207 100%)', icon:'kuwait'},
-  {id:6, title:'الاستكشاف 1: الإنساني والاجتماعي', subject:'الاستكشاف', codes:'EX101/EX102', course:'ex', url:'https://masarat-salwa.github.io/exploration-g10-salwa/', desc:'استكشاف يجمع العلوم والاجتماعيات والفنون.', grad:'linear-gradient(155deg,#3b0764 0%,#6b21a8 48%,#9d174d 100%)', icon:'explore'},
+  {id:3, title:'Origin to Outlook', subject:'اللغة الإنجليزية', codes:'EN101/EN102', course:'en', url:'https://masarat-salwa.github.io/english-en101/', desc:'صوتيات وألعاب وتدريبات.', grad:'linear-gradient(155deg,#172554 0%,#1e40af 48%,#0369a1 100%)', icon:'english'},
+  {id:4, title:'العلوم المتكاملة', subject:'العلوم المتكاملة', codes:'SC101/SC102', course:'sc', url:'https://masarat-salwa.github.io/int-science-g10-salwa/', desc:'تجارب ومحاكاة وألعاب.', grad:'linear-gradient(155deg,#083344 0%,#155e75 48%,#0f766e 100%)', icon:'science'},
+  {id:5, title:'دولة الكويت المسيرة والكيان', subject:'الجغرافيا', codes:'SS101/SS102', course:'ss', url:'https://masarat-salwa.github.io/geo-kuwait-g10-salwa/', desc:'جغرافيا وتاريخ الكويت تفاعلياً.', grad:'linear-gradient(155deg,#451a03 0%,#92400e 48%,#a16207 100%)', icon:'kuwait'},
+  {id:6, title:'الاستكشاف 1: الإنساني والاجتماعي', subject:'الاستكشاف', codes:'EX101', course:'ex', url:'https://masarat-salwa.github.io/ex101-human-social-salwa/', desc:'استكشاف يجمع العلوم والاجتماعيات والفنون.', grad:'linear-gradient(155deg,#3b0764 0%,#6b21a8 48%,#9d174d 100%)', icon:'explore'},
   {id:7, title:'الثقافة المرورية', subject:'الثقافة المرورية', codes:'EL101/EL102', course:'el', url:'https://masarat-salwa.github.io/traffic-culture/', desc:'قواعد وإشارات السلامة على الطريق.', grad:'linear-gradient(155deg,#422006 0%,#854d0e 48%,#a16207 100%)', icon:'traffic'},
-  {id:9, title:'التصميم الداخلي', subject:'التصميم الداخلي', codes:'EL101/EL102', course:'el', url:'https://masarat-salwa.github.io/interior-design/', desc:'أساسيات التصميم والألوان والمساحات.', grad:'linear-gradient(155deg,#1e1b4b 0%,#3730a3 48%,#4338ca 100%)', icon:'interior'},
-  {id:10, title:'الكرة الطائرة', subject:'التربية البدنية', codes:'PE101/PE102', course:'pe', url:'https://masarat-salwa.github.io/volleyball-g10-salwa/', desc:'مهارات وقواعد وتدريب.', grad:'linear-gradient(155deg,#450a0a 0%,#991b1b 48%,#9a3412 100%)', icon:'volley'},
-  {id:11, title:'Bonjour La France', subject:'اللغة الفرنسية', codes:'EL101/EL102', course:'el', url:'https://masarat-salwa.github.io/french-g10-salwa/', desc:'فرنسية للمبتدئين بصوتيات وألعاب.', grad:'linear-gradient(155deg,#172554 0%,#1e3a8a 48%,#1d4ed8 100%)', icon:'french'},
+  {id:9, title:'التصميم الداخلي', subject:'التصميم الداخلي', codes:'EL101/EL102', course:'el', url:'https://masarat-salwa.github.io/interior-design-salwa/', desc:'أساسيات التصميم والألوان والمساحات.', grad:'linear-gradient(155deg,#1e1b4b 0%,#3730a3 48%,#4338ca 100%)', icon:'interior'},
+  {id:10, title:'الكرة الطائرة', subject:'التربية البدنية', codes:'PE101/PE102', course:'pe', url:'https://masarat-salwa.github.io/pe-g10-salwa/', desc:'مهارات وقواعد وتدريب.', grad:'linear-gradient(155deg,#450a0a 0%,#991b1b 48%,#9a3412 100%)', icon:'volley'},
+  {id:11, title:'Bonjour La France', subject:'اللغة الفرنسية', codes:'EL101/EL102', course:'el', url:'https://masarat-salwa.github.io/bonjour-france/', desc:'فرنسية للمبتدئين بصوتيات وألعاب.', grad:'linear-gradient(155deg,#172554 0%,#1e3a8a 48%,#1d4ed8 100%)', icon:'french'},
   {id:12, title:'آلة البيانو · مبتدئ', subject:'الموسيقى', codes:'EL101/EL102', course:'el', url:'https://masarat-salwa.github.io/music-mus101/', desc:'نوتات وإيقاعات للمبتدئين.', grad:'linear-gradient(155deg,#2e1065 0%,#5b21b6 48%,#312e81 100%)', icon:'piano'},
   {id:13, title:'أهلاً بك في بيت الإدارة', subject:'إدارة المنزل', codes:'EL101/EL102', course:'el', url:'https://masarat-salwa.github.io/home-management/', desc:'إدارة المنزل تفاعلياً.', grad:'linear-gradient(155deg,#052e16 0%,#166534 48%,#3f6212 100%)', icon:'home2'},
   {id:14, title:'الرياضيات', subject:'الرياضيات', codes:'MA101/MA102', course:'ma', url:'https://masarat-salwa.github.io/math-g10-salwa/', desc:'جبر ومصفوفات ومتتاليات تفاعلياً.', grad:'linear-gradient(155deg,#082f49 0%,#164e63 48%,#155e75 100%)', icon:'math'},
   {id:15, title:'الحوسبة الرقمية 1', subject:'الحاسوب', codes:'DC101', course:'cs', url:'https://masarat-salwa.github.io/digital-computing-g10-salwa/', desc:'دروس تفاعلية ومختبر افتراضي وألعاب وبنك أسئلة.', grad:'linear-gradient(155deg,#1e1b4b 0%,#312e81 48%,#3730a3 100%)', icon:'cs'},
   {id:17, title:'فن التصميم – مبتدئ', subject:'التربية الفنية', codes:'ART 101', course:'el', url:'https://masarat-salwa.github.io/art-g10-salwa/', desc:'التربية الفنية ART 101: دروس الكتاب الرسمي واستوديوهات تصميم تفاعلية وعارض الكتاب.', grad:'linear-gradient(155deg,#4c1d95 0%,#7c3aed 48%,#db2777 100%)', icon:'art'},
+  {id:18, title:'الاستكشاف 2: العلمي والتقني', subject:'الاستكشاف', codes:'EX102', course:'ex', url:'https://masarat-salwa.github.io/ex102-science-tech-salwa/', desc:'الاستكشاف 2: العلمي والتقني EX102 — دروس الكتاب الرسمي ومختبرات ومحاكاة تفاعلية وعارض الكتاب.', grad:'linear-gradient(155deg,#0c2a4a 0%,#0e7490 48%,#0891b2 100%)', icon:'explore'},
   {id:16, title:'الاستكشاف 2: العلمي والتقني', subject:'الاستكشاف', codes:'EX101/EX102', course:'ex', url:null, desc:'قيد التجهيز.', grad:'linear-gradient(155deg,#042f2e 0%,#115e59 48%,#0f766e 100%)', icon:'explore2', soon:true}
 ];
 
@@ -1899,7 +1900,7 @@ micBtn.addEventListener('click', function(){
     recog.lang = 'ar-SA'; recog.interimResults = false; recog.maxAlternatives = 1;
     recog.onstart = function(){ listening = true; micBtn.classList.add('listening'); note.hidden = false; note.textContent = 'قاعدة أسمعك... تكلم'; };
     recog.onend = function(){ listening = false; micBtn.classList.remove('listening'); };
-    recog.onerror = function(){ listening = false; micBtn.classList.remove('listening'); note.hidden = false; note.textContent = 'لم أسمعك جيداً — جرّبي مرة أخرى أو اكتبي سؤالك.'; };
+    recog.onerror = function(){ listening = false; micBtn.classList.remove('listening'); note.hidden = false; note.textContent = 'لم أسمعك جيداً — جرّب مرة أخرى أو اكتب سؤالك.'; };
     recog.onresult = function(ev){
       var txt = ev.results[0][0].transcript;
       note.hidden = true;
@@ -1982,11 +1983,11 @@ function finishQuiz(){
   var b = bookById(quiz.data.bookId);
   var html = 'انتهينا! نتيجتك: <b>'+quiz.score+' من '+total+'</b>.';
   if(quiz.missed.length === 0){
-    html += '<br>ما شاء الله، كل إجاباتك صحيحة — أنتِ متمكنة من هذه المادة. واصلي من كتابك:';
+    html += '<br>ما شاء الله، كل إجاباتك صحيحة — أنتَ متمكن من هذه المادة. واصل من كتابك:';
   } else {
     var seen = [], uniq = [];
     quiz.missed.forEach(function(t){ if(seen.indexOf(t)===-1){ seen.push(t); uniq.push(t); } });
-    html += '<br>النقاط التي تحتاج إلى تقوية: <b>'+uniq.join('، ')+'</b>. والأفضل أن تعودي إليها من كتابك التفاعلي:';
+    html += '<br>النقاط التي تحتاج إلى تقوية: <b>'+uniq.join('، ')+'</b>. والأفضل أن تعود إليها من كتابك التفاعلي:';
   }
   html += bookLinkHTML(b);
   html += '<br><button type="button" class="ghost-link" data-action="again">تدريب ثاني</button>';
@@ -2040,7 +2041,7 @@ function answerQuestion(raw){
   if(q.indexOf('درب') !== -1 || q.indexOf('تدريب') !== -1 || q.indexOf('اختبر') !== -1 || q.indexOf('اسئله') !== -1){
     if(q.indexOf('قران') !== -1 || q.indexOf('اسلام') !== -1 || q.indexOf('تلاو') !== -1){
       var b0 = bookById(1);
-      addBot('للدراسات الإسلامية أنصحك بالمراجعة بالتلاوة: اقري بصوت، افهمي المعاني، وكرري. كتابك يساعدك خطوة بخطوة:');
+      addBot('للدراسات الإسلامية أنصحك بالمراجعة بالتلاوة: اقرأ بصوت، افهم المعاني، وكرّر. كتابك يساعدك خطوة بخطوة:');
       addBot('<b>'+b0.title+'</b> — '+b0.desc + bookLinkHTML(b0));
       return;
     }
@@ -2093,7 +2094,7 @@ function answerQuestion(raw){
   }
   /* Tour */
   if(q.indexOf('جوله') !== -1 || q.indexOf('خريطه') !== -1 || q.indexOf('مدرسه') !== -1 && q.indexOf('وين') !== -1){
-    addBot('في البوابة «جولة المدرسة التفاعلية» وتضم المختبر والمكتبة والملعب وغيرها، وكل مكان يفتح كتبه.<br><button type="button" class="ghost-link" data-action="tour">انتقلي إلى الجولة</button>');
+    addBot('في البوابة «جولة المدرسة التفاعلية» وتضم المختبر والمكتبة والملعب وغيرها، وكل مكان يفتح كتبه.<br><button type="button" class="ghost-link" data-action="tour">انتقل إلى الجولة</button>');
     var tb = chatMsgs.querySelectorAll('[data-action="tour"]');
     var lastTb = tb[tb.length-1];
     if(lastTb) lastTb.addEventListener('click', function(){ closeChat(); document.getElementById('tour').scrollIntoView({behavior:'smooth'}); });
@@ -2549,7 +2550,7 @@ var DAILY = [
   {kind:'كلمة اليوم', text:'كلمة اليوم: «المثابرة»، وتعني الاستمرار في المحاولة وعدم الاستسلام عند أول صعوبة. استخدمها اليوم في جملة من عندك.', day:'الثلاثاء'},
   {kind:'سؤال اليوم', text:'سؤال اليوم: كم لاعبة داخل الملعب من كل فريق في الكرة الطائرة؟ الإجابة: ست لاعبات. التفاصيل في كتاب الكرة الطائرة بالبوابة.', day:'الأربعاء'},
   {kind:'حكمة اليوم', text:'حكمة اليوم: اسأل دائماً ولا تخجل من السؤال؛ فالسؤال نصف العلم، والمعلمة موجودة للمساعدة.', day:'الخميس'},
-  {kind:'كلمة اليوم', text:'كلمة اليوم بالإنجليزية: «Practice» وتعني التدريب والممارسة. تذكري: الممارسة القصيرة كل يوم أقوى من الممارسة الطويلة مرة واحدة.', day:'الجمعة'},
+  {kind:'كلمة اليوم', text:'كلمة اليوم بالإنجليزية: «Practice» وتعني التدريب والممارسة. تذكّر: الممارسة القصيرة كل يوم أقوى من الممارسة الطويلة مرة واحدة.', day:'الجمعة'},
   {kind:'سؤال اليوم', text:'سؤال اليوم: بأي نغمة يبدأ السلم الموسيقي؟ الإجابة: نغمة دو. اسمع حلقة «نغمة اليوم: سلّم دو» وتدرب عليها.', day:'السبت'}
 ];
 (function(){

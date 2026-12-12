@@ -1,5 +1,5 @@
 /* خدمة العمل دون إنترنت: تحفظ الصفحة والصور. روابط الكتب تفتح عبر الإنترنت. */
-var CACHE='salwa-portal-v11';
+var CACHE='salwa-portal-v12';
 var SHELL=[
  "./",
  "index.html",

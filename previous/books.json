@@ -36,7 +36,7 @@
    "grade": "10",
    "link": "https://masarat-salwa.github.io/math-g10-salwa/",
    "image": "math.jpg",
-   "description": "كتاب الرياضيات التفاعلي MA 101 (الجبر والجبر الخطي): دروس وأمثلة محلولة ومختبر وألعاب وبنك أسئلة واختبارات تجريبية وأوراق عمل، ويعمل دون إنترنت.",
+   "description": "كتاب الرياضيات التفاعلي MA 101 (الجبر والجبر الخطي): دروس وأمثلة محلولة ومختبر وألعاب وبنك أسئلة ونماذج اختبارات وأوراق عمل، ويعمل دون إنترنت.",
    "status": "published",
    "course": "math"
   },
@@ -104,10 +104,10 @@
    "title": "الاستكشاف 2: العلمي والتقني",
    "subject": "الاستكشاف",
    "grade": "10",
-   "link": "",
+   "link": "https://masarat-salwa.github.io/ex102-science-tech-salwa/",
    "image": "explore2.jpg",
-   "description": "مقرر EX 102، قيد التجهيز.",
-   "status": "soon",
+   "description": "كتاب الاستكشاف 2: العلمي والتقني EX102 التفاعلي: دروس الكتاب الرسمي ومختبرات ومحاكاة تفاعلية وعارض الكتاب.",
+   "status": "published",
    "course": "exploration"
   },
   {

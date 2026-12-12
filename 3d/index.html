@@ -1135,9 +1135,9 @@ html.cine .cine-skip{z-index:7!important}
       <div class="credits-grid">
         <article class="credit-card reveal">
           <div class="credit-avatar" aria-hidden="true">ش</div>
-          <span class="credit-role">مديرة المدرسة</span>
+          <span class="credit-role">المديرة</span>
           <h4 class="credit-name">أ. شريفة الصقر</h4>
-          <p class="credit-sub">مديرة المدرسة: أ. شريفة الصقر</p>
+          <p class="credit-sub">المديرة: أ. شريفة الصقر</p>
         </article>
         <article class="credit-card reveal">
           <div class="credit-avatar" aria-hidden="true">إ</div>
@@ -1148,8 +1148,8 @@ html.cine .cine-skip{z-index:7!important}
         <article class="credit-card featured reveal">
           <div class="credit-avatar" aria-hidden="true">ب</div>
           <span class="credit-role">تصميم وإعداد الموقع</span>
-          <h4 class="credit-name">أ. بروج شعيب</h4>
-          <p class="credit-sub">تصميم وإعداد الموقع: أ. بروج شعيب</p>
+          <h4 class="credit-name">أ. بروج م. شعيب</h4>
+          <p class="credit-sub">تصميم وإعداد الموقع: أ. بروج م. شعيب</p>
         </article>
       </div>
     </div>
@@ -1357,19 +1357,20 @@ function iconSvg(name, cls){
 var BOOKS = [
   {id:1, title:'محراب التلاوة', subject:'الدراسات الإسلامية', codes:'QI101/QI102', course:'qi', url:'https://masarat-salwa.github.io/quran-g10-salwa/', desc:'تلاوة وتدريبات تفاعلية.', grad:'linear-gradient(155deg,#022c22 0%,#065f46 48%,#0f766e 100%)', icon:'quran'},
   {id:2, title:'اللغة العربية', subject:'اللغة العربية', codes:'AR101/AR102', course:'ar', url:'https://masarat-salwa.github.io/arabic-ar101/', desc:'دروس وألعاب ومحاكاة اختبار.', grad:'linear-gradient(155deg,#431407 0%,#9a3412 48%,#b45309 100%)', icon:'arabic'},
-  {id:3, title:'Origin to Outlook', subject:'اللغة الإنجليزية', codes:'EN101/EN102', course:'en', url:'https://masarat-salwa.github.io/english-g10-salwa/', desc:'صوتيات وألعاب وتدريبات.', grad:'linear-gradient(155deg,#172554 0%,#1e40af 48%,#0369a1 100%)', icon:'english'},
-  {id:4, title:'العلوم المتكاملة', subject:'العلوم المتكاملة', codes:'SC101/SC102', course:'sc', url:'https://masarat-salwa.github.io/science-g10-salwa/', desc:'تجارب ومحاكاة وألعاب.', grad:'linear-gradient(155deg,#083344 0%,#155e75 48%,#0f766e 100%)', icon:'science'},
-  {id:5, title:'دولة الكويت المسيرة والكيان', subject:'الجغرافيا', codes:'SS101/SS102', course:'ss', url:'https://masarat-salwa.github.io/kuwait-ss101/', desc:'جغرافيا وتاريخ الكويت تفاعلياً.', grad:'linear-gradient(155deg,#451a03 0%,#92400e 48%,#a16207 100%)', icon:'kuwait'},
-  {id:6, title:'الاستكشاف 1: الإنساني والاجتماعي', subject:'الاستكشاف', codes:'EX101/EX102', course:'ex', url:'https://masarat-salwa.github.io/exploration-g10-salwa/', desc:'استكشاف يجمع العلوم والاجتماعيات والفنون.', grad:'linear-gradient(155deg,#3b0764 0%,#6b21a8 48%,#9d174d 100%)', icon:'explore'},
+  {id:3, title:'Origin to Outlook', subject:'اللغة الإنجليزية', codes:'EN101/EN102', course:'en', url:'https://masarat-salwa.github.io/english-en101/', desc:'صوتيات وألعاب وتدريبات.', grad:'linear-gradient(155deg,#172554 0%,#1e40af 48%,#0369a1 100%)', icon:'english'},
+  {id:4, title:'العلوم المتكاملة', subject:'العلوم المتكاملة', codes:'SC101/SC102', course:'sc', url:'https://masarat-salwa.github.io/int-science-g10-salwa/', desc:'تجارب ومحاكاة وألعاب.', grad:'linear-gradient(155deg,#083344 0%,#155e75 48%,#0f766e 100%)', icon:'science'},
+  {id:5, title:'دولة الكويت المسيرة والكيان', subject:'الجغرافيا', codes:'SS101/SS102', course:'ss', url:'https://masarat-salwa.github.io/geo-kuwait-g10-salwa/', desc:'جغرافيا وتاريخ الكويت تفاعلياً.', grad:'linear-gradient(155deg,#451a03 0%,#92400e 48%,#a16207 100%)', icon:'kuwait'},
+  {id:6, title:'الاستكشاف 1: الإنساني والاجتماعي', subject:'الاستكشاف', codes:'EX101', course:'ex', url:'https://masarat-salwa.github.io/ex101-human-social-salwa/', desc:'استكشاف يجمع العلوم والاجتماعيات والفنون.', grad:'linear-gradient(155deg,#3b0764 0%,#6b21a8 48%,#9d174d 100%)', icon:'explore'},
   {id:7, title:'الثقافة المرورية', subject:'الثقافة المرورية', codes:'EL101/EL102', course:'el', url:'https://masarat-salwa.github.io/traffic-culture/', desc:'قواعد وإشارات السلامة على الطريق.', grad:'linear-gradient(155deg,#422006 0%,#854d0e 48%,#a16207 100%)', icon:'traffic'},
-  {id:9, title:'التصميم الداخلي', subject:'التصميم الداخلي', codes:'EL101/EL102', course:'el', url:'https://masarat-salwa.github.io/interior-design/', desc:'أساسيات التصميم والألوان والمساحات.', grad:'linear-gradient(155deg,#1e1b4b 0%,#3730a3 48%,#4338ca 100%)', icon:'interior'},
-  {id:10, title:'الكرة الطائرة', subject:'التربية البدنية', codes:'PE101/PE102', course:'pe', url:'https://masarat-salwa.github.io/volleyball-g10-salwa/', desc:'مهارات وقواعد وتدريب.', grad:'linear-gradient(155deg,#450a0a 0%,#991b1b 48%,#9a3412 100%)', icon:'volley'},
-  {id:11, title:'Bonjour La France', subject:'اللغة الفرنسية', codes:'EL101/EL102', course:'el', url:'https://masarat-salwa.github.io/french-g10-salwa/', desc:'فرنسية للمبتدئين بصوتيات وألعاب.', grad:'linear-gradient(155deg,#172554 0%,#1e3a8a 48%,#1d4ed8 100%)', icon:'french'},
+  {id:9, title:'التصميم الداخلي', subject:'التصميم الداخلي', codes:'EL101/EL102', course:'el', url:'https://masarat-salwa.github.io/interior-design-salwa/', desc:'أساسيات التصميم والألوان والمساحات.', grad:'linear-gradient(155deg,#1e1b4b 0%,#3730a3 48%,#4338ca 100%)', icon:'interior'},
+  {id:10, title:'الكرة الطائرة', subject:'التربية البدنية', codes:'PE101/PE102', course:'pe', url:'https://masarat-salwa.github.io/pe-g10-salwa/', desc:'مهارات وقواعد وتدريب.', grad:'linear-gradient(155deg,#450a0a 0%,#991b1b 48%,#9a3412 100%)', icon:'volley'},
+  {id:11, title:'Bonjour La France', subject:'اللغة الفرنسية', codes:'EL101/EL102', course:'el', url:'https://masarat-salwa.github.io/bonjour-france/', desc:'فرنسية للمبتدئين بصوتيات وألعاب.', grad:'linear-gradient(155deg,#172554 0%,#1e3a8a 48%,#1d4ed8 100%)', icon:'french'},
   {id:12, title:'آلة البيانو · مبتدئ', subject:'الموسيقى', codes:'EL101/EL102', course:'el', url:'https://masarat-salwa.github.io/music-mus101/', desc:'نوتات وإيقاعات للمبتدئين.', grad:'linear-gradient(155deg,#2e1065 0%,#5b21b6 48%,#312e81 100%)', icon:'piano'},
   {id:13, title:'أهلاً بك في بيت الإدارة', subject:'إدارة المنزل', codes:'EL101/EL102', course:'el', url:'https://masarat-salwa.github.io/home-management/', desc:'إدارة المنزل تفاعلياً.', grad:'linear-gradient(155deg,#052e16 0%,#166534 48%,#3f6212 100%)', icon:'home2'},
   {id:14, title:'الرياضيات', subject:'الرياضيات', codes:'MA101/MA102', course:'ma', url:'https://masarat-salwa.github.io/math-g10-salwa/', desc:'جبر ومصفوفات ومتتاليات تفاعلياً.', grad:'linear-gradient(155deg,#082f49 0%,#164e63 48%,#155e75 100%)', icon:'math'},
   {id:15, title:'الحوسبة الرقمية 1', subject:'الحاسوب', codes:'DC101', course:'cs', url:'https://masarat-salwa.github.io/digital-computing-g10-salwa/', desc:'دروس تفاعلية ومختبر افتراضي وألعاب وبنك أسئلة.', grad:'linear-gradient(155deg,#1e1b4b 0%,#312e81 48%,#3730a3 100%)', icon:'cs'},
   {id:17, title:'فن التصميم – مبتدئ', subject:'التربية الفنية', codes:'ART 101', course:'el', url:'https://masarat-salwa.github.io/art-g10-salwa/', desc:'التربية الفنية ART 101: دروس الكتاب الرسمي واستوديوهات تصميم تفاعلية وعارض الكتاب.', grad:'linear-gradient(155deg,#4c1d95 0%,#7c3aed 48%,#db2777 100%)', icon:'art'},
+  {id:18, title:'الاستكشاف 2: العلمي والتقني', subject:'الاستكشاف', codes:'EX102', course:'ex', url:'https://masarat-salwa.github.io/ex102-science-tech-salwa/', desc:'الاستكشاف 2: العلمي والتقني EX102 — دروس الكتاب الرسمي ومختبرات ومحاكاة تفاعلية وعارض الكتاب.', grad:'linear-gradient(155deg,#0c2a4a 0%,#0e7490 48%,#0891b2 100%)', icon:'explore'},
   {id:16, title:'الاستكشاف 2: العلمي والتقني', subject:'الاستكشاف', codes:'EX101/EX102', course:'ex', url:null, desc:'قيد التجهيز.', grad:'linear-gradient(155deg,#042f2e 0%,#115e59 48%,#0f766e 100%)', icon:'explore2', soon:true}
 ];
 
@@ -1949,7 +1950,7 @@ function finishQuiz(){
   var b = bookById(quiz.data.bookId);
   var html = 'خلصنا! نتيجتك: <b>'+quiz.score+' من '+total+'</b>.';
   if(quiz.missed.length === 0){
-    html += '<br>ما شاء الله، كل إجاباتك صحيحة — هذه المادة قوية عندك. أكملي عليها من كتابك:';
+    html += '<br>ما شاء الله، كل إجاباتك صحيحة — هذه المادة قوية عندك. أكمّل عليها من كتابك:';
   } else {
     var seen = [], uniq = [];
     quiz.missed.forEach(function(t){ if(seen.indexOf(t)===-1){ seen.push(t); uniq.push(t); } });
@@ -2007,7 +2008,7 @@ function answerQuestion(raw){
   if(q.indexOf('درب') !== -1 || q.indexOf('تدريب') !== -1 || q.indexOf('اختبر') !== -1 || q.indexOf('اسئله') !== -1){
     if(q.indexOf('قران') !== -1 || q.indexOf('اسلام') !== -1 || q.indexOf('تلاو') !== -1){
       var b0 = bookById(1);
-      addBot('للدراسات الإسلامية أنصحك بالمراجعة بالتلاوة: اقري بصوت، افهمي المعاني، وكرري. كتابك يساعدك خطوة بخطوة:');
+      addBot('للدراسات الإسلامية أنصحك بالمراجعة بالتلاوة: اقرأ بصوت، افهم المعاني، وكرّر. كتابك يساعدك خطوة بخطوة:');
       addBot('<b>'+b0.title+'</b> — '+b0.desc + bookLinkHTML(b0));
       return;
     }
@@ -2516,7 +2517,7 @@ var DAILY = [
   {kind:'كلمة اليوم', text:'كلمة اليوم: «المثابرة»، وتعني الاستمرار في المحاولة وعدم الاستسلام عند أول صعوبة. استخدمها اليوم في جملة من عندك.', day:'الثلاثاء'},
   {kind:'سؤال اليوم', text:'سؤال اليوم: كم لاعبة داخل الملعب من كل فريق في الكرة الطائرة؟ الإجابة: ست لاعبات. التفاصيل في كتاب الكرة الطائرة بالبوابة.', day:'الأربعاء'},
   {kind:'حكمة اليوم', text:'حكمة اليوم: اسأل دائماً ولا تخجل من السؤال؛ فالسؤال نصف العلم، والمعلمة موجودة للمساعدة.', day:'الخميس'},
-  {kind:'كلمة اليوم', text:'كلمة اليوم بالإنجليزية: «Practice» وتعني التدريب والممارسة. تذكري: الممارسة القصيرة كل يوم أقوى من الممارسة الطويلة مرة واحدة.', day:'الجمعة'},
+  {kind:'كلمة اليوم', text:'كلمة اليوم بالإنجليزية: «Practice» وتعني التدريب والممارسة. تذكّر: الممارسة القصيرة كل يوم أقوى من الممارسة الطويلة مرة واحدة.', day:'الجمعة'},
   {kind:'سؤال اليوم', text:'سؤال اليوم: بأي نغمة يبدأ السلم الموسيقي؟ الإجابة: نغمة دو. اسمع حلقة «نغمة اليوم: سلّم دو» وتدرب عليها.', day:'السبت'}
 ];
 (function(){

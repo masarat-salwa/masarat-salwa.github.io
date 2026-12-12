@@ -162,9 +162,10 @@ body.open .spread-scene{opacity:1;transform:none;pointer-events:auto}
         <p class="sub">نظام المسارات</p>
         <div class="orn" aria-hidden="true"><i></i></div>
         <p class="foot">منطقة حولي التعليمية · <bdi>2026–2027</bdi></p>
+        <p class="foot">المديرة: أ. شريفة الصقر · إعداد: أ. بروج م. شعيب</p>
       </div>
     </div>
-    <button class="arrow" type="button" id="openBtn" aria-label="افتحي الكتاب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5l-7 7 7 7"/></svg><small>افتحي الكتاب</small></button>
+    <button class="arrow" type="button" id="openBtn" aria-label="افتح الكتاب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5l-7 7 7 7"/></svg><small>افتح الكتاب</small></button>
   </div>
 
   <!-- Screen 2: first spread -->
@@ -184,7 +185,7 @@ body.open .spread-scene{opacity:1;transform:none;pointer-events:auto}
         <div class="pframe" aria-hidden="true"></div>
         <div class="rp">
           <div class="title-plate"><small>الصفحة الأولى</small><h2>الكتب التفاعلية</h2></div>
-          <p class="lead">كتب السنة التأسيسية المشتركة للصف العاشر، اختاري كتاباً لتتعرفي عليه.</p>
+          <p class="lead">كتب السنة التأسيسية المشتركة للصف العاشر، اختر كتاباً لتتعرف عليه.</p>
           <div class="stickers" id="stickers"></div>
         </div>
         <span class="pnum">1 / 5</span>
@@ -206,7 +207,7 @@ body.open .spread-scene{opacity:1;transform:none;pointer-events:auto}
     <button class="arrow prev" type="button" id="closeBtn" aria-label="العودة إلى الغلاف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5l7 7-7 7"/></svg><small>الغلاف</small></button>
   </div>
 </div>
-<div class="hint" id="hint">اضغطي السهم لفتح الكتاب</div>
+<div class="hint" id="hint">اضغط السهم لفتح الكتاب</div>
 
 <script>
 (function(){
@@ -218,6 +219,15 @@ body.open .spread-scene{opacity:1;transform:none;pointer-events:auto}
       science:'<path d="M76 34 h12 v20 l14 30 a6 6 0 0 1 -5 9 h-30 a6 6 0 0 1 -5 -9 l14 -30 z" fill="#fbf6e6" stroke="'+FG+'" stroke-width="2.6" stroke-linejoin="round"/><path d="M68 76 h28 l5 9 a4 4 0 0 1 -4 6 h-30 a4 4 0 0 1 -4 -6z" fill="'+TC+'" opacity=".85"/><path d="M72 32 h20" stroke="'+G+'" stroke-width="3" stroke-linecap="round"/><circle cx="80" cy="70" r="2" fill="'+G+'"/><circle cx="87" cy="64" r="1.5" fill="'+G+'"/>',
       math:'<path d="M46 118 L82 40 L118 118" fill="none" stroke="'+FG+'" stroke-width="3" stroke-linejoin="round"/><path d="M82 40 L82 118" stroke="'+GD+'" stroke-width="2" stroke-dasharray="4 4"/><path d="M40 118 H124" stroke="'+G+'" stroke-width="3" stroke-linecap="round"/><circle cx="82" cy="40" r="5" fill="'+TC+'"/><text x="82" y="100" text-anchor="middle" font-size="22" font-weight="800" fill="'+TC+'" font-family="Cambria Math,serif">|x|</text>',
       cs:'<rect x="46" y="46" width="72" height="50" rx="6" fill="#fbf6e6" stroke="'+FG+'" stroke-width="2.6"/><path d="M70 112 H94 M82 96 V112" stroke="'+G+'" stroke-width="3" stroke-linecap="round"/><path d="M68 62 L58 71 L68 80 M96 62 L106 71 L96 80" fill="none" stroke="'+TC+'" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M85 60 L79 82" stroke="'+GD+'" stroke-width="2.5" stroke-linecap="round"/>',
+      arabic:'<circle cx="82" cy="76" r="34" fill="#fbf6e6" stroke="'+FG+'" stroke-width="2.6"/><text x="82" y="76" text-anchor="middle" dominant-baseline="central" font-size="40" font-weight="700" fill="'+FG+'">ض</text>',
+      english:'<circle cx="82" cy="76" r="34" fill="#fbf6e6" stroke="'+FG+'" stroke-width="2.6"/><text x="82" y="76" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="700" fill="'+FG+'">Aa</text>',
+      explore:'<circle cx="82" cy="76" r="34" fill="#fbf6e6" stroke="'+FG+'" stroke-width="2.6"/><text x="82" y="76" text-anchor="middle" dominant-baseline="central" font-size="44" font-weight="700" fill="'+FG+'">?</text>',
+      explore2:'<circle cx="82" cy="76" r="34" fill="#fbf6e6" stroke="'+FG+'" stroke-width="2.6"/><text x="82" y="76" text-anchor="middle" dominant-baseline="central" font-size="40" font-weight="700" fill="'+FG+'">⚛</text>',
+      traffic:'<circle cx="82" cy="76" r="34" fill="#fbf6e6" stroke="'+FG+'" stroke-width="2.6"/><text x="82" y="76" text-anchor="middle" dominant-baseline="central" font-size="34" font-weight="700" fill="'+FG+'">🚦</text>',
+      interior:'<circle cx="82" cy="76" r="34" fill="#fbf6e6" stroke="'+FG+'" stroke-width="2.6"/><text x="82" y="76" text-anchor="middle" dominant-baseline="central" font-size="44" font-weight="700" fill="'+FG+'">⌂</text>',
+      volley:'<circle cx="82" cy="76" r="34" fill="#fbf6e6" stroke="'+FG+'" stroke-width="2.6"/><text x="82" y="76" text-anchor="middle" dominant-baseline="central" font-size="34" font-weight="700" fill="'+FG+'">🏐</text>',
+      piano:'<circle cx="82" cy="76" r="34" fill="#fbf6e6" stroke="'+FG+'" stroke-width="2.6"/><text x="82" y="76" text-anchor="middle" dominant-baseline="central" font-size="44" font-weight="700" fill="'+FG+'">♪</text>',
+      home:'<circle cx="82" cy="76" r="34" fill="#fbf6e6" stroke="'+FG+'" stroke-width="2.6"/><text x="82" y="76" text-anchor="middle" dominant-baseline="central" font-size="32" font-weight="700" fill="'+FG+'">🏠</text>',
       art:'<path d="M82 34 a44 40 0 1 0 0 80 c8 0 11 -6 7 -11 c-4 -6 0 -12 7 -12 h12 a16 16 0 0 0 16 -16 c0 -23 -19 -41 -42 -41z" fill="#fbf6e6" stroke="'+FG+'" stroke-width="2.6"/><circle cx="64" cy="62" r="5" fill="#E11D74"/><circle cx="82" cy="52" r="5" fill="#F59E0B"/><circle cx="100" cy="62" r="5" fill="#0891B2"/><circle cx="62" cy="84" r="5" fill="#7C3AED"/>',
       kuwait:'<path d="M46 84 q36 18 72 0 l-8 12 h-56z" fill="'+FG+'"/><path d="M82 30 v52" stroke="'+GD+'" stroke-width="2.5"/><path d="M84 34 q26 18 22 46 h-22z" fill="#fbf6e6" stroke="'+G+'" stroke-width="2"/><path d="M80 40 q-20 16 -18 40 h18z" fill="#f3ead0" stroke="'+G+'" stroke-width="2"/><path d="M82 30 l12 4 l-12 4z" fill="'+TC+'"/>'
     };
@@ -232,12 +242,21 @@ body.open .spread-scene{opacity:1;transform:none;pointer-events:auto}
   }
   var BOOKS=[
     {title:'محراب التلاوة', subject:'القرآن الكريم والدراسات الإسلامية', codes:'QI101 / QI102', kind:'quran', desc:'تلاوة وتدريبات تفاعلية.', url:'https://masarat-salwa.github.io/quran-g10-salwa/'},
-    {title:'Bonjour La France', subject:'اللغة الفرنسية', codes:'EL101 / EL102', kind:'french', desc:'فرنسية للمبتدئين بصوتيات وألعاب.', url:'https://masarat-salwa.github.io/french-g10-salwa/'},
-    {title:'العلوم المتكاملة', subject:'العلوم المتكاملة', codes:'SC101 / SC102', kind:'science', desc:'تجارب ومحاكاة وألعاب.', url:'https://masarat-salwa.github.io/science-g10-salwa/'},
-    {title:'دولة الكويت المسيرة والكيان', subject:'الجغرافيا', codes:'SS101 / SS102', kind:'kuwait', desc:'جغرافيا وتاريخ الكويت تفاعلياً.', url:'https://masarat-salwa.github.io/kuwait-ss101/'},
+    {title:'Bonjour La France', subject:'اللغة الفرنسية', codes:'EL101 / EL102', kind:'french', desc:'فرنسية للمبتدئين بصوتيات وألعاب.', url:'https://masarat-salwa.github.io/bonjour-france/'},
+    {title:'العلوم المتكاملة', subject:'العلوم المتكاملة', codes:'SC101 / SC102', kind:'science', desc:'تجارب ومحاكاة وألعاب.', url:'https://masarat-salwa.github.io/int-science-g10-salwa/'},
+    {title:'دولة الكويت المسيرة والكيان', subject:'الجغرافيا', codes:'SS101 / SS102', kind:'kuwait', desc:'جغرافيا وتاريخ الكويت تفاعلياً.', url:'https://masarat-salwa.github.io/geo-kuwait-g10-salwa/'},
     {title:'الرياضيات', subject:'الرياضيات', codes:'MA101 / MA102', kind:'math', desc:'جبر ومصفوفات ومتتاليات تفاعلياً.', url:'https://masarat-salwa.github.io/math-g10-salwa/'},
     {title:'الحوسبة الرقمية 1', subject:'الحاسوب', codes:'DC101', kind:'cs', desc:'دروس تفاعلية ومختبر افتراضي وألعاب وبنك أسئلة.', url:'https://masarat-salwa.github.io/digital-computing-g10-salwa/'},
-    {title:'فن التصميم – مبتدئ', subject:'التربية الفنية', codes:'ART 101', kind:'art', desc:'التربية الفنية ART 101: دروس الكتاب الرسمي واستوديوهات تصميم تفاعلية وعارض الكتاب.', url:'https://masarat-salwa.github.io/art-g10-salwa/'}
+    {title:'فن التصميم – مبتدئ', subject:'التربية الفنية', codes:'ART 101', kind:'art', desc:'التربية الفنية ART 101: دروس الكتاب الرسمي واستوديوهات تصميم تفاعلية وعارض الكتاب.', url:'https://masarat-salwa.github.io/art-g10-salwa/'},
+    {title:'اللغة العربية', subject:'اللغة العربية', codes:'AR101 / AR102', kind:'arabic', desc:'دروس وألعاب ومحاكاة اختبار.', url:'https://masarat-salwa.github.io/arabic-ar101/'},
+    {title:'Origin to Outlook', subject:'اللغة الإنجليزية', codes:'EN101 / EN102', kind:'english', desc:'صوتيات وألعاب وتدريبات.', url:'https://masarat-salwa.github.io/english-en101/'},
+    {title:'الاستكشاف 1: الإنساني والاجتماعي', subject:'الاستكشاف', codes:'EX101', kind:'explore', desc:'استكشاف يجمع العلوم والاجتماعيات والفنون.', url:'https://masarat-salwa.github.io/ex101-human-social-salwa/'},
+    {title:'الاستكشاف 2: العلمي والتقني', subject:'الاستكشاف', codes:'EX102', kind:'explore2', desc:'الاستكشاف 2: العلمي والتقني EX102 — دروس الكتاب الرسمي ومختبرات ومحاكاة تفاعلية وعارض الكتاب.', url:'https://masarat-salwa.github.io/ex102-science-tech-salwa/'},
+    {title:'الثقافة المرورية', subject:'الثقافة المرورية', codes:'EL101 / EL102', kind:'traffic', desc:'قواعد وإشارات السلامة على الطريق.', url:'https://masarat-salwa.github.io/traffic-culture/'},
+    {title:'التصميم الداخلي', subject:'التصميم الداخلي', codes:'EL101 / EL102', kind:'interior', desc:'أساسيات التصميم والألوان والمساحات.', url:'https://masarat-salwa.github.io/interior-design-salwa/'},
+    {title:'الكرة الطائرة', subject:'التربية البدنية', codes:'PE101 / PE102', kind:'volley', desc:'مهارات وقواعد وتدريب.', url:'https://masarat-salwa.github.io/pe-g10-salwa/'},
+    {title:'آلة البيانو · مبتدئ', subject:'الموسيقى', codes:'EL101 / EL102', kind:'piano', desc:'نوتات وإيقاعات للمبتدئين.', url:'https://masarat-salwa.github.io/music-mus101/'},
+    {title:'أهلاً بك في بيت الإدارة', subject:'إدارة المنزل', codes:'EL101 / EL102', kind:'home', desc:'إدارة المنزل تفاعلياً.', url:'https://masarat-salwa.github.io/home-management/'}
   ];
   var box=document.getElementById('stickers'), html='';
   BOOKS.forEach(function(b,i){
@@ -258,7 +277,7 @@ body.open .spread-scene{opacity:1;transform:none;pointer-events:auto}
   box.addEventListener('click',function(e){var t=e.target.closest('.sticker');if(t)show(+t.getAttribute('data-i'));});
   show(0);
   var hint=document.getElementById('hint');
-  function setOpen(o){document.body.classList.toggle('open',o);hint.textContent=o?'اضغطي على أي كتاب لعرضه في الصفحة المقابلة':'اضغطي السهم لفتح الكتاب';}
+  function setOpen(o){document.body.classList.toggle('open',o);hint.textContent=o?'اضغط على أي كتاب لعرضه في الصفحة المقابلة':'اضغط السهم لفتح الكتاب';}
   document.getElementById('openBtn').addEventListener('click',function(){setOpen(true);});
   document.getElementById('closeBtn').addEventListener('click',function(){setOpen(false);});
   document.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'||e.key==='Enter'){if(!document.body.classList.contains('open')&&e.key==='ArrowLeft')setOpen(true);}if(e.key==='ArrowRight'||e.key==='Escape')setOpen(false);});
