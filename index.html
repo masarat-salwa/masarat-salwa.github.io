@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
+<script>document.documentElement.classList.add('js')</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>بوابة ثانوية سلوى – نظام المسارات</title>
@@ -15,21 +16,17 @@
 <link rel="canonical" href="https://masarat-salwa.github.io/">
 <meta name="theme-color" content="#FCF9F3">
 <link rel="icon" href="assets/logo.png">
+<link rel="preload" href="assets/fonts/cairo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/amiri-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/hero-atrium.jpg" as="image">
 <style>
-@font-face{font-family:"Amiri";src:url(assets/fonts/amiri-regular.ttf) format("truetype");font-weight:400;font-display:swap}
-@font-face{font-family:"Amiri";src:url(assets/fonts/amiri-bold.ttf) format("truetype");font-weight:700;font-display:swap}
-@font-face{font-family:"Cairo";src:url(assets/fonts/cairo.ttf) format("truetype");font-weight:200 1000;font-display:swap}
-:root{
-  --obsidian:#0B0E12; --obsidian-2:#12161C; --ivory:#F4EFE6; --ivory-2:#EAE3D6; --slate:#16221C;
-  --gold:#C9A45C; --gold-soft:rgba(201,164,92,.38); --ink:#1B1D1F; --muted:#6E685E;
-  --line-dark:rgba(244,239,230,.14); --line-light:rgba(27,29,31,.14);
-  --display:"Amiri","Noto Naskh Arabic",serif; --ui:"Cairo","Noto Sans Arabic",system-ui,sans-serif;
-  --pad:clamp(20px,5vw,88px); --ease:cubic-bezier(.2,.7,.1,1);
-}
+@font-face{font-family:"Amiri";src:url(assets/fonts/amiri-regular.woff2) format("woff2"),url(assets/fonts/amiri-regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Amiri";src:url(assets/fonts/amiri-bold.woff2) format("woff2"),url(assets/fonts/amiri-bold.ttf) format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Cairo";src:url(assets/fonts/cairo.woff2) format("woff2"),url(assets/fonts/cairo.ttf) format("truetype");font-weight:200 1000;font-display:swap}
+:root{--ivory:#FBF8F2;--gold:#7C5A1E;--gold-soft:rgba(154,114,46,.32);--ink:#1B2228;--muted:#5E5A52;--line-dark:rgba(244,239,230,.14);--line-light:rgba(27,34,40,.14);--display:"Amiri","Noto Naskh Arabic",serif;--ui:"Cairo","Noto Sans Arabic",system-ui,sans-serif;--pad:clamp(20px,5vw,88px);--ease:cubic-bezier(.2,.7,.1,1)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:var(--ui);background:var(--ivory);color:var(--ink);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{font-family:var(--ui);background:#FBF8F2;color:var(--ink);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button,input{font:inherit;color:inherit}
@@ -38,72 +35,67 @@ button,input{font:inherit;color:inherit}
 .eyebrow{font-family:var(--ui);font-size:12.5px;font-weight:600;letter-spacing:.06em;color:var(--gold);display:flex;align-items:center;gap:14px}
 .eyebrow::before{content:"";width:44px;height:1px;background:var(--gold);flex:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-
 /* ---------- Header ---------- */
-.hdr{position:fixed;inset:0 0 auto 0;z-index:50;background:linear-gradient(180deg,rgba(11,14,18,.55),rgba(11,14,18,0));transition:background .5s var(--ease),border-color .5s;border-bottom:1px solid transparent}
-.hdr.solid{background:rgba(11,14,18,.72);backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2);border-bottom-color:var(--line-dark)}
+.hdr{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(252,249,243,.72);backdrop-filter:blur(14px) saturate(1.1);-webkit-backdrop-filter:blur(14px);transition:background .5s var(--ease),border-color .5s;border-bottom:1px solid rgba(158,118,50,.18)}
+.hdr.solid{background:rgba(252,249,243,.88);backdrop-filter:blur(14px) saturate(1.1);-webkit-backdrop-filter:blur(14px);border-bottom-color:rgba(158,118,50,.18)}
 .hdr .wrap{display:flex;align-items:center;gap:28px;height:78px}
-.brand{display:flex;align-items:center;gap:14px;color:var(--ivory);flex:none}
-.emblem{width:52px;height:52px;border-radius:14px;background:#FCF7F4;display:grid;place-items:center;box-shadow:0 0 0 1px var(--gold-soft);flex:none;overflow:hidden}
+.brand{display:flex;align-items:center;gap:14px;color:#1B2228;flex:none}
+.emblem{width:52px;height:52px;border-radius:14px;background:#FCF7F4;display:grid;place-items:center;box-shadow:0 0 0 1px rgba(158,118,50,.3);flex:none;overflow:hidden}
 .emblem img{width:86%;height:86%;object-fit:contain}
 .f-brand .emblem{border-radius:26px}
 .brand b{display:block;font-family:var(--display);font-size:21px;font-weight:700;line-height:1.1}
-.brand small{display:block;font-size:11.5px;color:rgba(244,239,230,.62);letter-spacing:.04em}
+.brand small{display:block;font-size:11.5px;color:#5E5A52;letter-spacing:.04em}
 .nav{display:flex;gap:34px;margin-inline-start:auto}
-.nav a{color:rgba(244,239,230,.78);font-size:14.5px;font-weight:500;position:relative;padding:6px 0;transition:color .3s}
-.nav a::after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
-.nav a:hover{color:var(--ivory)} .nav a:hover::after{transform:scaleX(1)}
-.qs{display:flex;align-items:center;gap:12px;border:1px solid var(--line-dark);border-radius:999px;padding:8px 18px;color:rgba(244,239,230,.82);font-size:13.5px;cursor:pointer;background:rgba(255,255,255,.03);transition:border-color .3s,background .3s}
-.qs:hover{border-color:var(--gold);background:rgba(201,164,92,.08)}
-.qs kbd{font-family:var(--ui);font-size:11px;border:1px solid var(--line-dark);border-radius:6px;padding:0 7px;color:rgba(244,239,230,.55)}
-.menu-btn{display:none}
-
+.nav a{color:#2B3238;font-size:14.5px;font-weight:500;position:relative;padding:6px 0;transition:color .3s}
+.nav a::after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:#7C5A1E;transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+.nav a:hover{color:#7C5A1E}
+.nav a:hover::after{transform:scaleX(1)}
+.qs{display:flex;align-items:center;gap:12px;border:1px solid var(--line-dark);border-radius:999px;padding:8px 18px;color:#1B2228;font-size:13.5px;cursor:pointer;background:rgba(255,255,255,.5);transition:border-color .3s,background .3s;border-color:rgba(27,34,40,.2)}
+.qs:hover{border-color:#7C5A1E;background:rgba(198,155,75,.12)}
+.qs kbd{font-family:var(--ui);font-size:11px;border:1px solid var(--line-dark);border-radius:6px;padding:0 7px;color:#5E5A52;border-color:rgba(27,34,40,.2)}
 /* ---------- Hero ---------- */
-.hero{position:relative;height:100vh;min-height:640px;background:var(--obsidian);color:var(--ivory);overflow:hidden;isolation:isolate}
+.hero{position:relative;height:100vh;min-height:640px;background:#FBF8F1;color:#1A2128;overflow:hidden;isolation:isolate}
 .hero-media{position:absolute;inset:-6% 0 -6% 0;z-index:-2;will-change:transform}
 .hero-media img{width:100%;height:100%;object-fit:cover;object-position:30% 50%;transform:scale(1.04);animation:settle 2.6s var(--ease) both}
-@keyframes settle{from{transform:scale(1.12);filter:brightness(.6)}to{transform:scale(1.04);filter:none}}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
-  linear-gradient(270deg,rgba(11,14,18,.92) 0%,rgba(11,14,18,.66) 34%,rgba(11,14,18,.12) 66%,rgba(11,14,18,.28) 100%),
-  linear-gradient(0deg,rgba(11,14,18,.96) 0%,rgba(11,14,18,0) 42%),
-  linear-gradient(180deg,rgba(11,14,18,.82) 0%,rgba(11,14,18,.35) 12%,rgba(11,14,18,0) 26%)}
+@keyframes settle{from{transform:scale(1.12);filter:brightness(1.05)}to{transform:scale(1.04);filter:none}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to left,rgba(251,248,241,.94) 0%,rgba(251,248,241,.78) 45%,rgba(251,248,241,.18) 100%),
+  linear-gradient(0deg,rgba(251,248,241,.55) 0%,rgba(251,248,241,0) 30%)}
 .hero .wrap{height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:0}
 .hero-copy{max-width:720px;padding-bottom:clamp(36px,6vh,72px)}
-.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(54px,8.2vw,128px);line-height:1.02;margin:22px 0 22px;letter-spacing:-.005em}
-.hero h1 em{font-style:normal;font-weight:700;color:var(--gold)}
-.manifesto{font-size:clamp(16px,1.35vw,19px);color:rgba(244,239,230,.8);max-width:560px;font-weight:400}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(54px,8.2vw,128px);line-height:1.02;margin:22px 0 22px;letter-spacing:-.005em;color:#1A2128}
+.hero h1 em{font-style:normal;font-weight:700;color:#7C5A1E}
+.manifesto{font-size:clamp(16px,1.35vw,19px);color:#2F363C;max-width:560px;font-weight:400}
 .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
 .btn{display:inline-flex;align-items:center;gap:12px;height:54px;padding:0 28px;border-radius:999px;font-size:15px;font-weight:600;transition:transform .35s var(--ease),background .35s,color .35s,border-color .35s}
-.btn-gold{background:var(--gold);color:var(--obsidian)}
-.btn-gold:hover{background:var(--ivory);transform:translateY(-2px)}
-.btn-ghost{border:1px solid rgba(244,239,230,.38);color:var(--ivory)}
-.btn-ghost:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+.btn-gold{background:#C69B4B;color:#1A2128}
+.btn-gold:hover{background:#1A2128;transform:translateY(-2px);color:#FBF8F2}
+.btn-ghost{border:1px solid rgba(244,239,230,.38);color:#1A2128;border-color:rgba(26,33,40,.38);background:rgba(251,248,241,.6)}
+.btn-ghost:hover{border-color:#7C5A1E;color:#7C5A1E;transform:translateY(-2px)}
 .btn .ar{font-family:var(--ui);font-size:17px;line-height:1}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line-dark)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line-dark);border-top-color:rgba(158,118,50,.3);background:rgba(252,249,243,.8);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .stat{padding:22px 0 26px;display:flex;align-items:baseline;gap:16px}
-.stat+.stat{border-inline-start:1px solid var(--line-dark);padding-inline-start:32px}
-.stat b{font-family:var(--display);font-size:clamp(34px,3.4vw,50px);color:var(--gold);font-weight:400;line-height:1}
-.stat span{font-size:14px;color:rgba(244,239,230,.74);line-height:1.5}
-.scroll-cue{position:absolute;left:var(--pad);bottom:118px;writing-mode:vertical-rl;font-size:11.5px;letter-spacing:.2em;color:rgba(244,239,230,.55);display:flex;align-items:center;gap:14px}
+.stat+.stat{border-inline-start:1px solid var(--line-dark);padding-inline-start:32px;border-inline-start-color:rgba(158,118,50,.26)}
+.stat b{font-family:var(--display);font-size:clamp(34px,3.4vw,50px);color:#7C5A1E;font-weight:400;line-height:1}
+.stat span{font-size:14px;color:#2F363C;line-height:1.5}
+.scroll-cue{position:absolute;left:var(--pad);bottom:118px;writing-mode:vertical-rl;font-size:11.5px;letter-spacing:.2em;color:#4A4F54;display:flex;align-items:center;gap:14px}
 .scroll-cue::after{content:"";width:1px;height:64px;background:linear-gradient(var(--gold),transparent);animation:cue 2.4s var(--ease) infinite}
 @keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-
 /* ---------- Library ---------- */
-.library{position:relative;padding:clamp(80px,11vw,150px) 0 clamp(80px,9vw,130px)}
+.library{position:relative;background:#FBF8F2;padding:clamp(80px,11vw,150px) 0 clamp(80px,9vw,130px)}
 .lib-head{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,80px);align-items:end}
-.sec-no{font-family:var(--display);font-size:15px;color:var(--gold);letter-spacing:.1em}
+.sec-no{font-family:var(--display);font-size:15px;color:#7C5A1E;letter-spacing:.1em}
 .h2{font-family:var(--display);font-weight:700;font-size:clamp(42px,5.6vw,84px);line-height:1.05;margin:18px 0 22px;color:var(--ink)}
 .lede{font-size:17px;color:var(--muted);max-width:520px}
 .lib-figure{position:relative;aspect-ratio:16/10;overflow:hidden;border-radius:2px}
 .lib-figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s var(--ease)}
 .lib-figure:hover img{transform:scale(1.04)}
-.lib-figure figcaption{position:absolute;inset:auto 0 0 0;padding:18px 22px;color:var(--ivory);font-size:12.5px;letter-spacing:.06em;background:linear-gradient(0deg,rgba(11,14,18,.7),transparent)}
-.toolbar{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:clamp(56px,7vw,96px);padding:18px 0;border-top:1px solid var(--line-light);border-bottom:1px solid var(--line-light);position:sticky;top:78px;z-index:5;background:rgba(244,239,230,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.lib-figure figcaption{position:absolute;inset:auto 0 0 0;padding:18px 22px;color:#FBF8F2;font-size:12.5px;letter-spacing:.06em;background:linear-gradient(0deg,rgba(11,14,18,.7),transparent)}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:clamp(56px,7vw,96px);padding:18px 0;border-top:1px solid var(--line-light);border-bottom:1px solid var(--line-light);position:sticky;top:78px;z-index:5;background:rgba(251,248,242,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .pills{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0;padding:2px}
 .pills::-webkit-scrollbar{display:none}
-.pill{flex:none;border:1px solid var(--line-light);background:transparent;border-radius:999px;padding:8px 15px;font-size:13.5px;font-weight:500;cursor:pointer;color:#3c3a36;transition:all .3s var(--ease);white-space:nowrap}
+.pill{flex:none;border:1px solid var(--line-light);background:transparent;border-radius:999px;padding:8px 15px;font-size:13.5px;font-weight:500;cursor:pointer;color:#2B3238;transition:all .3s var(--ease);white-space:nowrap}
 .pill:hover{border-color:var(--ink)}
-.pill[aria-pressed="true"]{background:var(--slate);border-color:var(--slate);color:var(--ivory)}
+.pill[aria-pressed="true"]{background:#C69B4B;border-color:#B48B3E;color:#1A2128}
 .pill .c{font-size:11px;opacity:.6;margin-inline-start:6px}
 .search{position:relative;flex:none;width:260px}
 .search input{width:100%;height:44px;border:1px solid var(--line-light);border-radius:999px;background:#FBF8F2;padding:0 44px 0 18px;font-size:14px;outline:none;transition:border-color .3s,box-shadow .3s}
@@ -114,233 +106,129 @@ button,input{font:inherit;color:inherit}
 .count{font-size:13px;color:var(--muted);margin:26px 0 0}
 .count b{color:var(--ink);font-weight:700}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2.2vw,32px);margin-top:22px;perspective:1400px}
-.book{position:relative;display:block;aspect-ratio:3/4;border-radius:3px 10px 10px 3px;color:var(--ivory);background:var(--c1);overflow:hidden;transform-style:preserve-3d;transition:transform .7s var(--ease),box-shadow .7s var(--ease);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -26px rgba(11,14,18,.55);will-change:transform}
-.book::before{content:"";position:absolute;inset:0;background:
-  radial-gradient(120% 80% at 85% 0%,var(--c2) 0%,transparent 62%),
-  linear-gradient(180deg,rgba(255,255,255,.04),rgba(0,0,0,.28));pointer-events:none}
-.book .spine{position:absolute;top:0;bottom:0;right:0;width:22px;background:linear-gradient(270deg,rgba(0,0,0,.34),rgba(255,255,255,.07) 60%,rgba(0,0,0,.18));border-left:1px solid rgba(255,255,255,.08)}
-.book .sheen{position:absolute;inset:-40%;background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.16) 50%,transparent 58%);transform:translateX(60%);transition:transform 1.1s var(--ease);pointer-events:none}
+.book{position:relative;display:grid;grid-template-columns:minmax(0,1fr);aspect-ratio:auto;border-radius:3px 10px 10px 3px;color:#1B2228;background:var(--c1);overflow:hidden;transform-style:preserve-3d;transition:transform .7s var(--ease),box-shadow .7s var(--ease);box-shadow:0 1px 0 rgba(0,0,0,.02),0 22px 44px -30px rgba(60,48,30,.38);will-change:transform;border:1px solid rgba(27,34,40,.07)}
+.book::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 85% 0%,rgba(255,255,255,.75) 0%,transparent 62%),linear-gradient(180deg,rgba(255,255,255,.25),rgba(255,255,255,0));pointer-events:none}
+.book .spine{position:absolute;top:0;bottom:0;right:0;width:22px;background:linear-gradient(270deg,var(--c2),var(--c2) 55%,rgba(255,255,255,.5) 72%,rgba(27,34,40,.06));border-left:1px solid rgba(27,34,40,.07)}
+.book .sheen{position:absolute;inset:-40%;z-index:2;background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.55) 50%,transparent 58%);transform:translateX(60%);transition:transform 1.1s var(--ease);pointer-events:none}
 .book:hover .sheen{transform:translateX(-60%)}
-.book .frame{position:absolute;inset:16px 40px 16px 16px;border:1px solid rgba(201,164,92,.38);pointer-events:none}
-.book .inner{position:absolute;inset:0;padding:30px 54px 30px 30px;display:flex;flex-direction:column}
+.book .frame{position:absolute;inset:16px 40px 16px 16px;border:1px solid rgba(201,164,92,.38);pointer-events:none;border-color:rgba(27,34,40,.12)}
+.book::after{content:"";grid-area:1/1;aspect-ratio:3/4;pointer-events:none}
+.book .inner{grid-area:1/1;position:relative;z-index:1;padding:30px 54px 30px 30px;display:flex;flex-direction:column}
 .book .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
-.code{font-size:11px;font-weight:700;letter-spacing:.14em;direction:ltr;color:var(--gold);border-top:1px solid var(--gold-soft);padding-top:6px}
-.subj{font-size:11.5px;color:rgba(244,239,230,.66);text-align:left}
-.num{font-family:var(--display);font-size:clamp(84px,9vw,132px);line-height:.8;color:rgba(244,239,230,.13);margin-top:auto;direction:ltr;text-align:right;transition:color .6s,transform .8s var(--ease)}
-.book:hover .num{color:rgba(201,164,92,.42);transform:translateY(-6px)}
-.book h3{font-family:var(--display);font-size:clamp(23px,1.9vw,30px);font-weight:700;line-height:1.2;margin-top:14px}
+.code{font-size:11px;font-weight:700;letter-spacing:.14em;direction:ltr;color:var(--ac,#7C5A1E);border-top:1px solid var(--gold-soft);padding-top:6px;border-top-color:rgba(27,34,40,.16)}
+.subj{font-size:11.5px;color:#5A564E;text-align:left}
+.num{font-family:var(--display);font-size:clamp(84px,9vw,132px);line-height:.8;color:rgba(27,34,40,.08);margin-top:auto;direction:ltr;text-align:right;transition:color .6s,transform .8s var(--ease)}
+.book:hover .num{color:color-mix(in srgb,var(--ac,#7C5A1E) 34%,transparent);transform:translateY(-6px)}
+.book h3{font-family:var(--display);font-size:clamp(23px,1.9vw,30px);font-weight:700;line-height:1.2;margin-top:14px;color:#1B2228}
 .book h3.lat{direction:ltr;text-align:right;letter-spacing:.01em}
-.book p{font-size:13px;color:rgba(244,239,230,.72);margin-top:6px;line-height:1.6}
-.open{margin-top:18px;display:flex;justify-content:space-between;align-items:center;padding-top:14px;border-top:1px solid rgba(244,239,230,.16);font-size:13px;font-weight:600}
-.open .ar{color:var(--gold);font-size:16px;transition:transform .4s var(--ease)}
+.book p{font-size:13px;color:#4A4740;margin-top:6px;line-height:1.6}
+.open{margin-top:18px;display:flex;justify-content:space-between;align-items:center;padding-top:14px;border-top:1px solid rgba(244,239,230,.16);font-size:13px;font-weight:600;border-top-color:rgba(27,34,40,.14);color:#1B2228}
+.open .ar{color:var(--ac,#7C5A1E);font-size:16px;transition:transform .4s var(--ease)}
 .book:hover .open .ar{transform:translate(-4px,-4px)}
-.book.soon{background:#E3DCCD;color:#4A463F;box-shadow:none;border:1px dashed rgba(27,29,31,.22);cursor:default}
-.book.soon::before,.book.soon .sheen{display:none}
-.book.soon .spine{background:linear-gradient(270deg,rgba(0,0,0,.08),transparent);border-left-color:rgba(0,0,0,.06)}
-.book.soon .frame{border-color:rgba(27,29,31,.14)}
-.book.soon .subj,.book.soon p{color:#7A746A}
-.book.soon .num{color:rgba(27,29,31,.08)}
-.book.soon .code{color:#8C7448;border-top-color:rgba(140,116,72,.4)}
-.book.soon .open{border-top-color:rgba(27,29,31,.12);color:#8C7448}
 .empty{display:none;padding:60px 0;text-align:center;color:var(--muted);font-family:var(--display);font-size:24px}
-.soon-head{display:flex;align-items:center;gap:18px;margin:72px 0 0;font-size:13px;color:var(--muted);letter-spacing:.04em}
-.soon-head::after{content:"";flex:1;height:1px;background:var(--line-light)}
-
 /* ---------- Tracks ---------- */
-.tracks{background:var(--slate);color:var(--ivory);padding:clamp(80px,11vw,150px) 0 clamp(70px,8vw,110px)}
-.tracks .h2{color:var(--ivory)}
-.tracks .lede{color:rgba(244,239,230,.66)}
+.tracks{background:#F2ECE0;color:#1B2228;padding:clamp(80px,11vw,150px) 0 clamp(70px,8vw,110px)}
+.tracks .h2{color:#1B2228}
+.tracks .lede{color:#5E5A52}
 .tr-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(32px,5vw,90px);margin-top:clamp(48px,6vw,80px);align-items:start}
-.tr-list{list-style:none;border-top:1px solid var(--line-dark)}
-.tr-item button{width:100%;display:grid;grid-template-columns:64px auto 1fr;align-items:center;gap:12px;padding:22px 4px;background:none;border:0;border-bottom:1px solid var(--line-dark);cursor:pointer;text-align:right;transition:padding .5s var(--ease),color .3s;color:rgba(244,239,230,.62)}
-.tr-item .n{font-family:var(--display);font-size:22px;color:rgba(201,164,92,.6);direction:ltr;text-align:right}
+.tr-list{list-style:none;border-top:1px solid var(--line-dark);border-top-color:rgba(27,34,40,.14)}
+.tr-item button{width:100%;display:grid;grid-template-columns:64px auto 1fr;align-items:center;gap:12px;padding:22px 4px;background:none;border:0;border-bottom:1px solid var(--line-dark);cursor:pointer;text-align:right;transition:padding .5s var(--ease),color .3s;color:#4E5358;border-bottom-color:rgba(27,34,40,.14)}
+.tr-item .n{font-family:var(--display);font-size:22px;color:#7C5A1E;direction:ltr;text-align:right}
 .tr-item .t{font-family:var(--display);font-size:clamp(22px,2vw,30px);font-weight:700;line-height:1.25}
-.tr-item .ar{justify-self:start;font-size:18px;opacity:0;transform:translateX(10px);transition:all .45s var(--ease);color:var(--gold)}
-.tr-item button:hover,.tr-item button[aria-selected="true"]{color:var(--ivory);padding-inline-start:18px}
-.tr-item button[aria-selected="true"] .n{color:var(--gold)}
+.tr-item .ar{justify-self:start;font-size:18px;opacity:0;transform:translateX(10px);transition:all .45s var(--ease);color:#7C5A1E}
+.tr-item button:hover,.tr-item button[aria-selected="true"]{color:#1B2228;padding-inline-start:18px}
+.tr-item button[aria-selected="true"] .n{color:#7C5A1E}
 .tr-item button[aria-selected="true"] .ar{opacity:1;transform:none}
-.panel{position:sticky;top:110px;background:var(--obsidian);border:1px solid rgba(201,164,92,.22);padding:clamp(30px,3.6vw,54px);min-height:460px;display:flex;flex-direction:column;overflow:hidden}
-.panel .big{font-family:var(--display);font-size:clamp(110px,11vw,170px);line-height:.75;color:rgba(201,164,92,.13);direction:ltr;text-align:left;position:absolute;left:30px;top:34px;pointer-events:none}
-.panel h3,.panel .desc{max-width:calc(100% - 150px)}
-.panel .lbl{font-size:12px;letter-spacing:.12em;color:var(--gold)}
-.panel h3{font-family:var(--display);font-size:clamp(32px,3.2vw,48px);line-height:1.15;margin:14px 0 22px;font-weight:700}
-.panel .desc{font-size:17px;color:rgba(244,239,230,.82);max-width:470px}
-.facts{margin-top:auto;padding-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line-dark);position:relative}
+.panel{position:sticky;top:110px;background:#FFFDF9;border:1px solid rgba(201,164,92,.22);padding:clamp(30px,3.6vw,54px);min-height:460px;display:flex;flex-direction:column;overflow:hidden;border-color:rgba(158,118,50,.28);box-shadow:0 30px 60px -40px rgba(70,56,32,.35)}
+.panel .big{font-family:var(--display);font-size:clamp(110px,11vw,170px);line-height:.75;color:rgba(154,114,46,.16);direction:ltr;text-align:left;position:absolute;left:30px;top:34px;pointer-events:none}
+.panel .lbl{font-size:12px;letter-spacing:.12em;color:#7C5A1E}
+.panel h3{font-family:var(--display);font-size:clamp(32px,3.2vw,48px);line-height:1.15;margin:14px 0 22px;font-weight:700;max-width:calc(100% - 150px);color:#1B2228}
+.panel .desc{font-size:17px;color:#3B4146;max-width:min(470px,calc(100% - 150px))}
+.facts{margin-top:auto;padding-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line-dark);position:relative;border-top-color:rgba(27,34,40,.12)}
 .facts div{padding:18px 0 0}
-.facts div+div{border-inline-start:1px solid var(--line-dark);padding-inline-start:22px}
-.facts dt{font-size:11.5px;color:rgba(244,239,230,.5);letter-spacing:.06em}
-.facts dd{font-size:15px;margin-top:4px}
+.facts div+div{border-inline-start:1px solid var(--line-dark);padding-inline-start:22px;border-inline-start-color:rgba(27,34,40,.12)}
+.facts dt{font-size:11.5px;color:#6A655C;letter-spacing:.06em}
+.facts dd{font-size:15px;margin-top:4px;color:#1B2228}
 .panel .swap{transition:opacity .45s var(--ease),transform .55s var(--ease)}
 .panel.out .swap{opacity:0;transform:translateY(10px)}
-
 /* ---------- Footer ---------- */
-.foot{background:var(--obsidian);color:var(--ivory);padding:clamp(70px,8vw,110px) 0 36px}
-.f-top{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(40px,6vw,100px);padding-bottom:64px;border-bottom:1px solid var(--line-dark)}
+.foot{background:#EAE2D3;color:#1B2228;padding:clamp(70px,8vw,110px) 0 36px}
+.f-top{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(40px,6vw,100px);padding-bottom:64px;border-bottom:1px solid var(--line-dark);border-bottom-color:rgba(27,34,40,.16)}
 .f-brand{display:flex;gap:26px;align-items:center}
 .f-brand .emblem{width:118px;height:118px}
 .f-brand h2{font-family:var(--display);font-size:clamp(36px,4vw,58px);line-height:1.08}
-.f-brand p{color:rgba(244,239,230,.6);font-size:14px;margin-top:6px}
-.mission{font-family:var(--display);font-size:clamp(22px,2vw,28px);line-height:1.6;color:rgba(244,239,230,.88);margin-top:36px;max-width:580px}
-.lead{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line-dark);margin-top:0}
+.f-brand p{color:#5E5A52;font-size:14px;margin-top:6px}
+.mission{font-family:var(--display);font-size:clamp(22px,2vw,28px);line-height:1.6;color:#2B3238;margin-top:36px;max-width:580px}
+.lead{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line-dark);margin-top:0;border-top-color:rgba(27,34,40,.16)}
 .lead div{padding:24px 0}
-.lead div+div{border-inline-start:1px solid var(--line-dark);padding-inline-start:22px}
-.lead dt{font-size:11.5px;letter-spacing:.08em;color:var(--gold)}
+.lead div+div{border-inline-start:1px solid var(--line-dark);padding-inline-start:22px;border-inline-start-color:rgba(27,34,40,.16)}
+.lead dt{font-size:11.5px;letter-spacing:.08em;color:#7C5A1E}
 .lead dd{font-family:var(--display);font-size:22px;font-weight:700;margin-top:8px;line-height:1.3}
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:0}
-.contact > div{padding:24px 0;border-top:1px solid var(--line-dark)}
-.contact > div:nth-child(even){border-inline-start:1px solid var(--line-dark);padding-inline-start:22px}
-.contact dt{font-size:11.5px;letter-spacing:.08em;color:rgba(244,239,230,.5)}
+.contact > div{padding:24px 0;border-top:1px solid var(--line-dark);border-top-color:rgba(27,34,40,.16)}
+.contact > div:nth-child(even){border-inline-start:1px solid var(--line-dark);padding-inline-start:22px;border-inline-start-color:rgba(27,34,40,.16)}
+.contact dt{font-size:11.5px;letter-spacing:.08em;color:#5E5A52}
 .contact dd{margin-top:8px;font-size:15px;line-height:1.7}
-.contact a{border-bottom:1px solid rgba(201,164,92,.35);transition:color .3s,border-color .3s}
-.contact a:hover{color:var(--gold);border-color:var(--gold)}
+.contact a{border-bottom:1px solid rgba(201,164,92,.35);transition:color .3s,border-color .3s;border-bottom-color:rgba(142,103,38,.45)}
+.contact a:hover{color:#7C5A1E;border-color:#7C5A1E}
 .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
-.f-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:30px;font-size:12.5px;color:rgba(244,239,230,.48)}
-.f-bottom b{color:rgba(244,239,230,.78);font-weight:600}
-
+.f-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:30px;font-size:12.5px;color:#5E5A52}
+.f-bottom b{color:#1B2228;font-weight:600}
 /* ---------- Reveal ---------- */
-.rv{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1.1s var(--ease)}
-.rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
-
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1.1s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.js .rv{opacity:1;transform:none}}
 /* ---------- Responsive ---------- */
 @media (max-width:1180px){.grid{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:980px){
-  .nav{display:none}
-  .menu-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-dark);background:none;border-radius:999px;padding:8px 16px;color:var(--ivory);font-size:13.5px;cursor:pointer}
-  .qs{margin-inline-start:auto}
-  .hdr.open .nav{display:flex;position:absolute;top:78px;inset-inline:0;flex-direction:column;gap:0;background:rgba(11,14,18,.96);backdrop-filter:blur(18px);padding:8px var(--pad) 20px;border-bottom:1px solid var(--line-dark)}
-  .hdr.open .nav a{padding:16px 0;border-bottom:1px solid var(--line-dark);font-size:17px}
-  .lib-head,.tr-grid,.f-top{grid-template-columns:1fr}
-  .panel{position:relative;top:0;min-height:0}
-  .toolbar{flex-direction:column;align-items:stretch}
-  .search{width:100%}
-}
-@media (max-width:680px){
-  .hdr .wrap{height:66px;gap:10px}
-  .emblem{width:44px;height:44px}
-  .brand b{font-size:18px} .brand small{font-size:10.5px}
-  .qs kbd,.qs .t{display:none}
-  .qs{padding:8px 13px}
-  .hero{min-height:700px;height:100svh}
-  .hero-media img{object-position:22% 50%}
-  .hero::before{background:linear-gradient(0deg,rgba(11,14,18,.97) 8%,rgba(11,14,18,.72) 50%,rgba(11,14,18,.3) 74%,rgba(11,14,18,.82) 100%)}
-  .panel h3,.panel .desc{max-width:none}
-  .panel .big{font-size:96px;top:auto;bottom:20px;left:18px}
-  .hero h1{font-size:clamp(50px,14vw,64px);margin:16px 0}
-  .eyebrow{font-size:11px;gap:10px} .eyebrow::before{width:24px}
-  .manifesto{font-size:15.5px}
-  .ctas{margin-top:24px;gap:10px}
-  .btn{height:50px;padding:0 20px;font-size:14px;flex:1 1 auto;justify-content:center}
-  .hero-copy{padding-bottom:26px}
-  .stat{padding:16px 0 20px;flex-direction:column;gap:6px}
-  .stat+.stat{padding-inline-start:14px}
-  .stat b{font-size:30px} .stat span{font-size:11.5px}
-  .scroll-cue{display:none}
-  .toolbar{top:66px}
-  .grid{grid-template-columns:repeat(2,1fr);gap:14px}
-  .book .inner{padding:18px 30px 18px 16px}
-  .book .frame{inset:9px 26px 9px 9px}
-  .book .spine{width:14px}
-  .book h3{font-size:18px;margin-top:8px}
-  .book p{display:none}
-  .subj{display:none}
-  .num{font-size:66px}
-  .open{margin-top:10px;padding-top:9px;font-size:11.5px}
-  .tr-item button{grid-template-columns:44px 1fr auto;padding:18px 2px}
-  .facts,.lead,.contact{grid-template-columns:1fr}
-  .facts div+div,.lead div+div,.contact > div:nth-child(even){border-inline-start:0;padding-inline-start:0;border-top:1px solid var(--line-dark)}
-  .f-brand .emblem{width:88px;height:88px}
-}
-
-/* ---------- Sunlit light palette ---------- */
-:root{--ivory:#FBF8F2;--gold:#7C5A1E;--ink:#1B2228;--muted:#5E5A52;--line-light:rgba(27,34,40,.14);--gold-soft:rgba(154,114,46,.32)}
-body{background:#FBF8F2}
-.hdr{background:rgba(252,249,243,.72);backdrop-filter:blur(14px) saturate(1.1);-webkit-backdrop-filter:blur(14px);border-bottom-color:rgba(158,118,50,.18)}
-.hdr.solid{background:rgba(252,249,243,.88);backdrop-filter:blur(14px) saturate(1.1);-webkit-backdrop-filter:blur(14px);border-bottom-color:rgba(158,118,50,.18)}
-.brand{color:#1B2228}
-.brand small{color:#5E5A52}
-.emblem{box-shadow:0 0 0 1px rgba(158,118,50,.3)}
-.nav a{color:#2B3238} .nav a:hover{color:#7C5A1E} .nav a::after{background:#7C5A1E}
-.qs{border-color:rgba(27,34,40,.2);color:#1B2228;background:rgba(255,255,255,.5)}
-.qs:hover{border-color:#7C5A1E;background:rgba(198,155,75,.12)}
-.qs kbd{border-color:rgba(27,34,40,.2);color:#5E5A52}
-.menu-btn{border-color:rgba(27,34,40,.22)!important;color:#1B2228!important}
-.hdr.open .nav{background:rgba(252,249,243,.98)!important;border-bottom-color:rgba(158,118,50,.18)!important}
-.hdr.open .nav a{border-bottom-color:rgba(27,34,40,.1)!important}
-.hero{background:#FBF8F1;color:#1A2128}
-@keyframes settle{from{transform:scale(1.12);filter:brightness(1.05)}to{transform:scale(1.04);filter:none}}
-.hero::before{background:
-  linear-gradient(to left,rgba(251,248,241,.94) 0%,rgba(251,248,241,.78) 45%,rgba(251,248,241,.18) 100%),
-  linear-gradient(0deg,rgba(251,248,241,.55) 0%,rgba(251,248,241,0) 30%)}
-.hero h1{color:#1A2128} .hero h1 em{color:#7C5A1E}
-.hero .eyebrow{color:#7C5A1E}
-.manifesto{color:#2F363C}
-.btn-gold{background:#C69B4B;color:#1A2128}
-.btn-gold:hover{background:#1A2128;color:#FBF8F2}
-.btn-ghost{border-color:rgba(26,33,40,.38);color:#1A2128;background:rgba(251,248,241,.6)}
-.btn-ghost:hover{border-color:#7C5A1E;color:#7C5A1E}
-.stats{border-top-color:rgba(158,118,50,.3);background:rgba(252,249,243,.8);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.stat+.stat{border-inline-start-color:rgba(158,118,50,.26)}
-.stat b{color:#7C5A1E} .stat span{color:#2F363C}
-.scroll-cue{color:#4A4F54}
-/* library */
-.library{background:#FBF8F2}
-.toolbar{background:rgba(251,248,242,.94)}
-.pill{color:#2B3238}
-.pill[aria-pressed="true"]{background:#C69B4B;border-color:#B48B3E;color:#1A2128}
-.lib-figure figcaption{color:#FBF8F2}
-.book{color:#1B2228;border:1px solid rgba(27,34,40,.07);box-shadow:0 1px 0 rgba(0,0,0,.02),0 22px 44px -30px rgba(60,48,30,.38)}
-.book::before{background:radial-gradient(120% 80% at 85% 0%,rgba(255,255,255,.75) 0%,transparent 62%),linear-gradient(180deg,rgba(255,255,255,.25),rgba(255,255,255,0))}
-.book .spine{background:linear-gradient(270deg,var(--c2),var(--c2) 55%,rgba(255,255,255,.5) 72%,rgba(27,34,40,.06));border-left:1px solid rgba(27,34,40,.07)}
-.book .sheen{background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.55) 50%,transparent 58%)}
-.book .frame{border-color:rgba(27,34,40,.12)}
-.code{color:var(--ac,#7C5A1E);border-top-color:rgba(27,34,40,.16)}
-.subj{color:#5A564E}
-.num{color:rgba(27,34,40,.08)}
-.book:hover .num{color:color-mix(in srgb,var(--ac,#7C5A1E) 34%,transparent)}
-.book h3{color:#1B2228}
-.book p{color:#4A4740}
-.open{border-top-color:rgba(27,34,40,.14);color:#1B2228}
-.open .ar{color:var(--ac,#7C5A1E)}
-.book.soon{background:#F1EDE4;color:#4A463F}
-/* tracks */
-.tracks{background:#F2ECE0;color:#1B2228}
-.tracks .h2{color:#1B2228}
-.tracks .lede{color:#5E5A52}
-.tr-list{border-top-color:rgba(27,34,40,.14)}
-.tr-item button{border-bottom-color:rgba(27,34,40,.14);color:#4E5358}
-.tr-item .n{color:#7C5A1E}
-.tr-item button:hover,.tr-item button[aria-selected="true"]{color:#1B2228}
-.tr-item button[aria-selected="true"] .n,.tr-item .ar{color:#7C5A1E}
-.panel{background:#FFFDF9;border-color:rgba(158,118,50,.28);box-shadow:0 30px 60px -40px rgba(70,56,32,.35)}
-.panel .big{color:rgba(154,114,46,.16)}
-.panel .lbl{color:#7C5A1E}
-.panel h3{color:#1B2228}
-.panel .desc{color:#3B4146}
-.facts{border-top-color:rgba(27,34,40,.12)}
-.facts div+div{border-inline-start-color:rgba(27,34,40,.12)}
-.facts dt{color:#6A655C}
-.facts dd{color:#1B2228}
-/* footer */
-.foot{background:#EAE2D3;color:#1B2228}
-.f-top{border-bottom-color:rgba(27,34,40,.16)}
-.f-brand p{color:#5E5A52}
-.mission{color:#2B3238}
-.lead{border-top-color:rgba(27,34,40,.16)}
-.lead div+div{border-inline-start-color:rgba(27,34,40,.16)}
-.lead dt{color:#7C5A1E}
-.contact > div{border-top-color:rgba(27,34,40,.16)}
-.contact > div:nth-child(even){border-inline-start-color:rgba(27,34,40,.16)}
-.contact dt{color:#5E5A52}
-.contact a{border-bottom-color:rgba(142,103,38,.45)}
-.contact a:hover{color:#7C5A1E;border-color:#7C5A1E}
-.f-bottom{color:#5E5A52}
-.f-bottom b{color:#1B2228}
-.sec-no{color:#7C5A1E}
-@media (max-width:680px){
-  .hero::before{background:linear-gradient(0deg,rgba(251,248,241,.96) 6%,rgba(251,248,241,.86) 48%,rgba(251,248,241,.42) 72%,rgba(251,248,241,.72) 100%)}
-  .facts div+div,.lead div+div,.contact > div:nth-child(even){border-top-color:rgba(27,34,40,.16)}
-}
+@media (max-width:980px){.nav{display:none}
+.menu-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-dark);background:none;border-radius:999px;padding:8px 16px;color:#1B2228;font-size:13.5px;cursor:pointer;border-color:rgba(27,34,40,.22)}
+.qs{margin-inline-start:auto}
+.hdr.open .nav{display:flex;position:absolute;top:78px;inset-inline:0;flex-direction:column;gap:0;background:rgba(252,249,243,.98);backdrop-filter:blur(18px);padding:8px var(--pad) 20px;border-bottom:1px solid var(--line-dark);border-bottom-color:rgba(158,118,50,.18)}
+.hdr.open .nav a{padding:16px 0;border-bottom:1px solid var(--line-dark);font-size:17px;border-bottom-color:rgba(27,34,40,.1)}
+.lib-head,.tr-grid,.f-top{grid-template-columns:1fr}
+.panel{position:relative;top:0;min-height:0}
+.toolbar{flex-direction:column;align-items:stretch}
+.search{width:100%}}
+@media (max-width:680px){html{scroll-padding-top:76px}
+.hdr .wrap{height:66px;gap:10px}
+.hdr.open .nav{top:66px}
+.emblem{width:44px;height:44px}
+.brand b{font-size:18px}
+.brand small{font-size:10.5px}
+.qs kbd,.qs .t{display:none}
+.qs{padding:8px 13px}
+.hero{min-height:700px;height:100svh;background:#FBF8F1;color:#1A2128}
+.hero-media img{object-position:22% 50%}
+.hero::before{background:linear-gradient(0deg,rgba(251,248,241,.96) 6%,rgba(251,248,241,.86) 48%,rgba(251,248,241,.42) 72%,rgba(251,248,241,.72) 100%)}
+.panel h3,.panel .desc{max-width:none}
+.panel .big{font-size:96px;top:auto;bottom:20px;left:18px}
+.hero h1{font-size:clamp(50px,14vw,64px);margin:16px 0}
+.eyebrow{font-size:11px;gap:10px}
+.eyebrow::before{width:24px}
+.manifesto{font-size:15.5px}
+.ctas{margin-top:24px;gap:10px}
+.btn{height:50px;padding:0 20px;font-size:14px;flex:1 1 auto;justify-content:center}
+.hero-copy{padding-bottom:26px}
+.stat{padding:16px 0 20px;flex-direction:column;gap:6px}
+.stat+.stat{padding-inline-start:14px}
+.stat b{font-size:30px}
+.stat span{font-size:11.5px}
+.scroll-cue{display:none}
+.toolbar{top:66px}
+.grid{grid-template-columns:repeat(2,1fr);gap:14px}
+.book .inner{padding:18px 30px 18px 16px}
+.book .frame{inset:9px 26px 9px 9px}
+.book .spine{width:14px}
+.book h3{font-size:18px;margin-top:8px}
+.book p{display:none}
+.subj{display:none}
+.num{font-size:66px}
+.open{margin-top:10px;padding-top:9px;font-size:11.5px}
+.tr-item button{grid-template-columns:44px 1fr auto;padding:18px 2px}
+.facts,.lead,.contact{grid-template-columns:1fr}
+.facts div+div,.lead div+div,.contact > div:nth-child(even){border-inline-start:0;padding-inline-start:0;border-top:1px solid var(--line-dark);border-top-color:rgba(27,34,40,.16)}
+.f-brand .emblem{width:88px;height:88px}}
 /* ---------- Readability & touch targets ---------- */
 .eyebrow,.brand small,.qs kbd,.scroll-cue,.lib-figure figcaption,.pill .c,.code,.subj,.panel .lbl,.facts dt,.lead dt,.contact dt,.f-bottom{font-size:13px}
 .book p{font-size:15px}
@@ -359,6 +247,8 @@ body{background:#FBF8F2}
 .soon-badge{display:inline-block;border:1px solid rgba(124,90,30,.45);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:600;color:#7C5A1E;background:rgba(198,155,75,.12)}
 [hidden]{display:none!important}
 @media (hover:none),(pointer:coarse){.qs kbd{display:none}}
+@supports (padding:env(safe-area-inset-bottom)){.toolbar{padding-bottom:calc(18px + env(safe-area-inset-bottom,0px))}
+.hdr.open .nav{padding-bottom:calc(20px + env(safe-area-inset-bottom,0px));padding-inline:max(var(--pad),env(safe-area-inset-left,0px))}}
 </style>
 </head>
 <body>
@@ -419,23 +309,23 @@ body{background:#FBF8F2}
     </div>
     <p class="count" id="count" aria-live="polite"><b>17</b> موقعاً تفاعلياً: 16 كتاباً دراسياً + الحصة المرنة Flex</p>
     <div class="grid" id="grid">
-<a class="book" href="https://masarat-salwa.github.io/quran-g10-salwa/" style="--c1:#E5EFE8;--c2:#C9DDD0;--ac:#2D5A40" aria-label="افتح كتاب محراب التلاوة – الدراسات الإسلامية"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">QI101</span> <span class="subj">الدراسات الإسلامية</span></div> <span class="num">01</span> <h3>محراب التلاوة</h3> <p>تلاوة وتدريبات تفاعلية.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
-<a class="book" href="https://masarat-salwa.github.io/arabic-ar101/" style="--c1:#F4E9DA;--c2:#E2CEB4;--ac:#8C5A2B" aria-label="افتح كتاب اللغة العربية – اللغة العربية"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">AR101</span> <span class="subj">اللغة العربية</span></div> <span class="num">02</span> <h3>اللغة العربية</h3> <p>دروس وألعاب ومحاكاة اختبار.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
-<a class="book" href="https://masarat-salwa.github.io/english-en101/" style="--c1:#E5EEF7;--c2:#CADBEB;--ac:#2C4E73" aria-label="افتح كتاب Origin to Outlook – اللغة الإنجليزية"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">EN101</span> <span class="subj">اللغة الإنجليزية</span></div> <span class="num">03</span> <h3 class="lat" lang="en">Origin to Outlook</h3> <p>صوتيات وألعاب وتدريبات.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
-<a class="book" href="https://masarat-salwa.github.io/int-science-g10-salwa/" style="--c1:#E2F0EE;--c2:#C5DFDC;--ac:#225D57" aria-label="افتح كتاب العلوم المتكاملة – العلوم المتكاملة"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">SC101</span> <span class="subj">العلوم المتكاملة</span></div> <span class="num">04</span> <h3>العلوم المتكاملة</h3> <p>تجارب ومحاكاة وألعاب.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
-<a class="book" href="https://masarat-salwa.github.io/geo-kuwait-g10-salwa/" style="--c1:#F4EEDB;--c2:#E3D7B6;--ac:#856523" aria-label="افتح كتاب دولة الكويت المسيرة والكيان – الدراسات الاجتماعية"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">SS101</span> <span class="subj">الدراسات الاجتماعية</span></div> <span class="num">05</span> <h3>دولة الكويت المسيرة والكيان</h3> <p>جغرافيا وتاريخ الكويت تفاعلياً.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
-<a class="book" href="https://masarat-salwa.github.io/ex101-human-social-salwa/" style="--c1:#EFE7F2;--c2:#DBCBE2;--ac:#5D3B6B" aria-label="افتح كتاب الاستكشاف 1: الإنساني والاجتماعي – الاستكشاف"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">EX101</span> <span class="subj">الاستكشاف</span></div> <span class="num">06</span> <h3>الاستكشاف 1: الإنساني والاجتماعي</h3> <p>استكشاف يجمع العلوم والاجتماعيات والفنون.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
-<a class="book" href="https://masarat-salwa.github.io/traffic-culture/" style="--c1:#ECEFE3;--c2:#D6DEC5;--ac:#4F5D2F" aria-label="افتح كتاب الثقافة المرورية – الثقافة المرورية"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">TRF101</span> <span class="subj">الثقافة المرورية</span></div> <span class="num">07</span> <h3>الثقافة المرورية</h3> <p>قواعد وإشارات السلامة على الطريق.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
-<a class="book" href="https://masarat-salwa.github.io/interior-design-salwa/" style="--c1:#E5EEF7;--c2:#CADBEB;--ac:#2C4E73" aria-label="افتح كتاب التصميم الداخلي – التصميم الداخلي"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">DES101</span> <span class="subj">التصميم الداخلي</span></div> <span class="num">08</span> <h3>التصميم الداخلي</h3> <p>أساسيات التصميم والألوان والمساحات.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
-<a class="book" href="https://masarat-salwa.github.io/pe-g10-salwa/" style="--c1:#F4E9DA;--c2:#E2CEB4;--ac:#8C5A2B" aria-label="افتح كتاب الكرة الطائرة – التربية البدنية"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">PE101</span> <span class="subj">التربية البدنية</span></div> <span class="num">09</span> <h3>الكرة الطائرة</h3> <p>مهارات وقواعد وتدريب.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
-<a class="book" href="https://masarat-salwa.github.io/bonjour-france/" style="--c1:#E5EEF7;--c2:#CADBEB;--ac:#2C4E73" aria-label="افتح كتاب Bonjour la France – اللغة الفرنسية"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">FRE101</span> <span class="subj">اللغة الفرنسية</span></div> <span class="num">10</span> <h3 class="lat" lang="fr">Bonjour la France</h3> <p>فرنسية للمبتدئين بصوتيات وألعاب.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
-<a class="book" href="https://masarat-salwa.github.io/music-mus101/" style="--c1:#EFE7F2;--c2:#DBCBE2;--ac:#5D3B6B" aria-label="افتح كتاب آلة البيانو · مبتدئ – الموسيقى"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">MUS101</span> <span class="subj">الموسيقى</span></div> <span class="num">11</span> <h3>آلة البيانو · مبتدئ</h3> <p>نوتات وإيقاعات للمبتدئين.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
-<a class="book" href="https://masarat-salwa.github.io/home-management/" style="--c1:#E5EFE8;--c2:#C9DDD0;--ac:#2D5A40" aria-label="افتح كتاب أهلاً بك في بيت الإدارة – إدارة المنزل"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">HOS101</span> <span class="subj">إدارة المنزل</span></div> <span class="num">12</span> <h3>أهلاً بك في بيت الإدارة</h3> <p>إدارة المنزل تفاعلياً.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
-<a class="book" href="https://masarat-salwa.github.io/math-g10-salwa/" style="--c1:#E8ECF5;--c2:#CBD4E8;--ac:#1D2E52" aria-label="افتح كتاب الرياضيات – الرياضيات"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">MA101</span> <span class="subj">الرياضيات</span></div> <span class="num">13</span> <h3>الرياضيات</h3> <p>جبر ومصفوفات ومتتاليات تفاعلياً.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
-<a class="book" href="https://masarat-salwa.github.io/digital-computing-g10-salwa/" style="--c1:#E7E9F7;--c2:#CDD2EE;--ac:#3B3F8C" aria-label="افتح كتاب الحوسبة الرقمية 1 – الحاسوب"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">DC101</span> <span class="subj">الحاسوب</span></div> <span class="num">14</span> <h3>الحوسبة الرقمية 1</h3> <p>دروس تفاعلية ومختبر افتراضي وألعاب وبنك أسئلة.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
-<a class="book" href="https://masarat-salwa.github.io/art-g10-salwa/" style="--c1:#F3E8FF;--c2:#DDD0F5;--ac:#6D28D9" aria-label="افتح كتاب فن التصميم – مبتدئ – التربية الفنية"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">ART101</span> <span class="subj">التربية الفنية</span></div> <span class="num">15</span> <h3>فن التصميم – مبتدئ</h3> <p>التربية الفنية ART 101: دروس الكتاب الرسمي واستوديوهات تصميم تفاعلية وعارض الكتاب.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
-<a class="book" href="https://masarat-salwa.github.io/ex102-science-tech-salwa/" style="--c1:#E7F0F7;--c2:#C8DCEB;--ac:#1E4F7A" aria-label="افتح كتاب الاستكشاف 2: العلمي والتقني – الاستكشاف"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">EX102</span> <span class="subj">الاستكشاف</span></div> <span class="num">16</span> <h3>الاستكشاف 2: العلمي والتقني</h3> <p>الاستكشاف 2: العلمي والتقني EX102 — دروس الكتاب الرسمي ومختبرات ومحاكاة تفاعلية وعارض الكتاب.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
-<a class="book" href="https://masarat-salwa.github.io/flex-salwa/" style="--c1:#FDEBDD;--c2:#F6C9A8;--ac:#B4532A" aria-label="افتح كتاب الحصة المرنة – Flex – الحصة المرنة"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">FLEX</span> <span class="subj">الحصة المرنة</span></div> <span class="num">17</span> <h3>الحصة المرنة – Flex</h3> <p>الحصة المرنة (Flex) — 100 حصة إبداعية 45 دقيقة: مسابقات وقصص متشعبة ودورات ومناظرات وهل تعلم وسينما فليكس، مع بوربوينت وتحضير ومفاتيح لكل حصة.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/quran-g10-salwa/" style="--c1:#E5EFE8;--c2:#C9DDD0;--ac:#2D5A40" aria-label="افتح كتاب محراب التلاوة – الدراسات الإسلامية" data-g="qi" data-search="QI101 الدراسات الإسلامية 01 محراب التلاوة تلاوة وتدريبات تفاعلية. القران قران قرآن اسلام اسلاميه اسلاميات تلاوه تجويد QI"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">QI101</span> <span class="subj">الدراسات الإسلامية</span></div> <span class="num">01</span> <h3>محراب التلاوة</h3> <p>تلاوة وتدريبات تفاعلية.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/arabic-ar101/" style="--c1:#F4E9DA;--c2:#E2CEB4;--ac:#8C5A2B" aria-label="افتح كتاب اللغة العربية – اللغة العربية" data-g="lang" data-search="AR101 اللغة العربية 02 اللغة العربية دروس وألعاب ومحاكاة اختبار. عربي عربيه لغتي AR"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">AR101</span> <span class="subj">اللغة العربية</span></div> <span class="num">02</span> <h3>اللغة العربية</h3> <p>دروس وألعاب ومحاكاة اختبار.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/english-en101/" style="--c1:#E5EEF7;--c2:#CADBEB;--ac:#2C4E73" aria-label="افتح كتاب Origin to Outlook – اللغة الإنجليزية" data-g="lang" data-search="EN101 اللغة الإنجليزية 03 Origin to Outlook صوتيات وألعاب وتدريبات. انجليزي انجليزيه انقلش english"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">EN101</span> <span class="subj">اللغة الإنجليزية</span></div> <span class="num">03</span> <h3 class="lat" lang="en">Origin to Outlook</h3> <p>صوتيات وألعاب وتدريبات.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/int-science-g10-salwa/" style="--c1:#E2F0EE;--c2:#C5DFDC;--ac:#225D57" aria-label="افتح كتاب العلوم المتكاملة – العلوم المتكاملة" data-g="sci" data-search="SC101 العلوم المتكاملة 04 العلوم المتكاملة تجارب ومحاكاة وألعاب. علوم علم احياء فيزياء كيمياء science"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">SC101</span> <span class="subj">العلوم المتكاملة</span></div> <span class="num">04</span> <h3>العلوم المتكاملة</h3> <p>تجارب ومحاكاة وألعاب.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/geo-kuwait-g10-salwa/" style="--c1:#F4EEDB;--c2:#E3D7B6;--ac:#856523" aria-label="افتح كتاب دولة الكويت المسيرة والكيان – الدراسات الاجتماعية" data-g="ss" data-search="SS101 الدراسات الاجتماعية 05 دولة الكويت المسيرة والكيان جغرافيا وتاريخ الكويت تفاعلياً. اجتماعيات اجتماعيه اجتماعي تاريخ كويت جغرافيا"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">SS101</span> <span class="subj">الدراسات الاجتماعية</span></div> <span class="num">05</span> <h3>دولة الكويت المسيرة والكيان</h3> <p>جغرافيا وتاريخ الكويت تفاعلياً.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/ex101-human-social-salwa/" style="--c1:#EFE7F2;--c2:#DBCBE2;--ac:#5D3B6B" aria-label="افتح كتاب الاستكشاف 1: الإنساني والاجتماعي – الاستكشاف" data-g="sci" data-search="EX101 الاستكشاف 06 الاستكشاف 1: الإنساني والاجتماعي استكشاف يجمع العلوم والاجتماعيات والفنون. استكشاف انساني اجتماعي"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">EX101</span> <span class="subj">الاستكشاف</span></div> <span class="num">06</span> <h3>الاستكشاف 1: الإنساني والاجتماعي</h3> <p>استكشاف يجمع العلوم والاجتماعيات والفنون.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/traffic-culture/" style="--c1:#ECEFE3;--c2:#D6DEC5;--ac:#4F5D2F" aria-label="افتح كتاب الثقافة المرورية – الثقافة المرورية" data-g="el" data-search="TRF101 الثقافة المرورية 07 الثقافة المرورية قواعد وإشارات السلامة على الطريق. مرور مروريه مروري اشارات TR TRF اختياري"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">TRF101</span> <span class="subj">الثقافة المرورية</span></div> <span class="num">07</span> <h3>الثقافة المرورية</h3> <p>قواعد وإشارات السلامة على الطريق.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/interior-design-salwa/" style="--c1:#E5EEF7;--c2:#CADBEB;--ac:#2C4E73" aria-label="افتح كتاب التصميم الداخلي – التصميم الداخلي" data-g="el" data-search="DES101 التصميم الداخلي 08 التصميم الداخلي أساسيات التصميم والألوان والمساحات. ديكور ديكورات تصميم داخلي DES اختياري"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">DES101</span> <span class="subj">التصميم الداخلي</span></div> <span class="num">08</span> <h3>التصميم الداخلي</h3> <p>أساسيات التصميم والألوان والمساحات.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/pe-g10-salwa/" style="--c1:#F4E9DA;--c2:#E2CEB4;--ac:#8C5A2B" aria-label="افتح كتاب الكرة الطائرة – التربية البدنية" data-g="pe" data-search="PE101 التربية البدنية 09 الكرة الطائرة مهارات وقواعد وتدريب. رياضه بدني بدنيه طائره كره PE"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">PE101</span> <span class="subj">التربية البدنية</span></div> <span class="num">09</span> <h3>الكرة الطائرة</h3> <p>مهارات وقواعد وتدريب.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/bonjour-france/" style="--c1:#E5EEF7;--c2:#CADBEB;--ac:#2C4E73" aria-label="افتح كتاب Bonjour la France – اللغة الفرنسية" data-g="el" data-search="FRE101 اللغة الفرنسية 10 Bonjour la France فرنسية للمبتدئين بصوتيات وألعاب. فرنسي فرنسيه فرنسا french francais FRE اختياري"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">FRE101</span> <span class="subj">اللغة الفرنسية</span></div> <span class="num">10</span> <h3 class="lat" lang="fr">Bonjour la France</h3> <p>فرنسية للمبتدئين بصوتيات وألعاب.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/music-mus101/" style="--c1:#EFE7F2;--c2:#DBCBE2;--ac:#5D3B6B" aria-label="افتح كتاب آلة البيانو · مبتدئ – الموسيقى" data-g="el" data-search="MUS101 الموسيقى 11 آلة البيانو · مبتدئ نوتات وإيقاعات للمبتدئين. موسيقي بيانو MUS اختياري"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">MUS101</span> <span class="subj">الموسيقى</span></div> <span class="num">11</span> <h3>آلة البيانو · مبتدئ</h3> <p>نوتات وإيقاعات للمبتدئين.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/home-management/" style="--c1:#E5EFE8;--c2:#C9DDD0;--ac:#2D5A40" aria-label="افتح كتاب أهلاً بك في بيت الإدارة – إدارة المنزل" data-g="el" data-search="HOS101 إدارة المنزل 12 أهلاً بك في بيت الإدارة إدارة المنزل تفاعلياً. اداره منزل منزليه اقتصاد منزلي HOS اختياري"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">HOS101</span> <span class="subj">إدارة المنزل</span></div> <span class="num">12</span> <h3>أهلاً بك في بيت الإدارة</h3> <p>إدارة المنزل تفاعلياً.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/math-g10-salwa/" style="--c1:#E8ECF5;--c2:#CBD4E8;--ac:#1D2E52" aria-label="افتح كتاب الرياضيات – الرياضيات" data-g="sci" data-search="MA101 الرياضيات 13 الرياضيات جبر ومصفوفات ومتتاليات تفاعلياً. رياضيات حساب جبر math"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">MA101</span> <span class="subj">الرياضيات</span></div> <span class="num">13</span> <h3>الرياضيات</h3> <p>جبر ومصفوفات ومتتاليات تفاعلياً.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/digital-computing-g10-salwa/" style="--c1:#E7E9F7;--c2:#CDD2EE;--ac:#3B3F8C" aria-label="افتح كتاب الحوسبة الرقمية 1 – الحاسوب" data-g="sci" data-search="DC101 الحاسوب 14 الحوسبة الرقمية 1 دروس تفاعلية ومختبر افتراضي وألعاب وبنك أسئلة. حاسوب حاسب حوسبه كمبيوتر برمجه DC"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">DC101</span> <span class="subj">الحاسوب</span></div> <span class="num">14</span> <h3>الحوسبة الرقمية 1</h3> <p>دروس تفاعلية ومختبر افتراضي وألعاب وبنك أسئلة.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/art-g10-salwa/" style="--c1:#F3E8FF;--c2:#DDD0F5;--ac:#6D28D9" aria-label="افتح كتاب فن التصميم – مبتدئ – التربية الفنية" data-g="el" data-search="ART101 التربية الفنية 15 فن التصميم – مبتدئ دروس الكتاب الرسمي واستوديوهات تصميم تفاعلية. فن فنون فنيه رسم ART اختياري"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">ART101</span> <span class="subj">التربية الفنية</span></div> <span class="num">15</span> <h3>فن التصميم – مبتدئ</h3> <p>دروس الكتاب الرسمي واستوديوهات تصميم تفاعلية.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/ex102-science-tech-salwa/" style="--c1:#E7F0F7;--c2:#C8DCEB;--ac:#1E4F7A" aria-label="افتح كتاب الاستكشاف 2: العلمي والتقني – الاستكشاف" data-g="sci" data-search="EX102 الاستكشاف 16 الاستكشاف 2: العلمي والتقني دروس الكتاب الرسمي ومختبرات ومحاكاة تفاعلية. استكشاف علمي تقني"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">EX102</span> <span class="subj">الاستكشاف</span></div> <span class="num">16</span> <h3>الاستكشاف 2: العلمي والتقني</h3> <p>دروس الكتاب الرسمي ومختبرات ومحاكاة تفاعلية.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/flex-salwa/" style="--c1:#FDEBDD;--c2:#F6C9A8;--ac:#B4532A" aria-label="افتح كتاب الحصة المرنة – Flex – الحصة المرنة" data-g="el" data-search="FLEX الحصة المرنة 17 الحصة المرنة – Flex 100 حصة إبداعية 45 دقيقة: مسابقات وقصص ودورات ومناظرات وسينما. فليكس فلكس flex مرنه مرن الحصه المرنه ذكاء اصطناعي AI حصص"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">FLEX</span> <span class="subj">الحصة المرنة</span></div> <span class="num">17</span> <h3>الحصة المرنة – Flex</h3> <p>100 حصة إبداعية 45 دقيقة: مسابقات وقصص ودورات ومناظرات وسينما.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
 </div>
     <p class="empty" id="empty" hidden>لا يوجد كتاب يطابق بحثك.</p>
   </div>
@@ -450,14 +340,14 @@ body{background:#FBF8F2}
     </div>
     <div class="tr-grid">
       <ul class="tr-list" id="trList" role="tablist" aria-label="المسارات الثمانية">
-<li class="tr-item"><button type="button" role="tab" id="tab0" aria-controls="panel" aria-selected="true" data-i="0"><span class="n">01</span> <span class="t">مسار الرياضيات</span> <span class="ar" aria-hidden="true">←</span></button></li>
-<li class="tr-item"><button type="button" role="tab" id="tab1" aria-controls="panel" aria-selected="false" data-i="1"><span class="n">02</span> <span class="t">مسار العلوم</span> <span class="ar" aria-hidden="true">←</span></button></li>
-<li class="tr-item"><button type="button" role="tab" id="tab2" aria-controls="panel" aria-selected="false" data-i="2"><span class="n">03</span> <span class="t">مسار اللغات</span> <span class="ar" aria-hidden="true">←</span></button></li>
-<li class="tr-item"><button type="button" role="tab" id="tab3" aria-controls="panel" aria-selected="false" data-i="3"><span class="n">04</span> <span class="t">المسار التجاري</span> <span class="ar" aria-hidden="true">←</span></button></li>
-<li class="tr-item"><button type="button" role="tab" id="tab4" aria-controls="panel" aria-selected="false" data-i="4"><span class="n">05</span> <span class="t">المسار الصناعي</span> <span class="ar" aria-hidden="true">←</span></button></li>
-<li class="tr-item"><button type="button" role="tab" id="tab5" aria-controls="panel" aria-selected="false" data-i="5"><span class="n">06</span> <span class="t">مسار التكنولوجيا والذكاء الاصطناعي</span> <span class="ar" aria-hidden="true">←</span></button></li>
-<li class="tr-item"><button type="button" role="tab" id="tab6" aria-controls="panel" aria-selected="false" data-i="6"><span class="n">07</span> <span class="t">مسار القانون</span> <span class="ar" aria-hidden="true">←</span></button></li>
-<li class="tr-item"><button type="button" role="tab" id="tab7" aria-controls="panel" aria-selected="false" data-i="7"><span class="n">08</span> <span class="t">مسار العلوم الاجتماعية</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab0" data-desc="الهندسة والرياضيات والعلوم الاكتوارية والاقتصاد الكمي." aria-controls="panel" aria-selected="true" data-i="0"><span class="n">01</span> <span class="t">مسار الرياضيات</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab1" data-desc="الطب والعلوم الصحية والعلوم الطبيعية والبيئية." aria-controls="panel" aria-selected="false" data-i="1"><span class="n">02</span> <span class="t">مسار العلوم</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab2" data-desc="اللغات والترجمة والآداب والإعلام والتواصل والتعليم." aria-controls="panel" aria-selected="false" data-i="2"><span class="n">03</span> <span class="t">مسار اللغات</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab3" data-desc="المحاسبة والإدارة والتمويل والتسويق." aria-controls="panel" aria-selected="false" data-i="3"><span class="n">04</span> <span class="t">المسار التجاري</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab4" data-desc="الهندسة التطبيقية والتقنية الصناعية والصيانة والتصنيع." aria-controls="panel" aria-selected="false" data-i="4"><span class="n">05</span> <span class="t">المسار الصناعي</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab5" data-desc="علوم الحاسب والذكاء الاصطناعي والأمن السيبراني وعلم البيانات." aria-controls="panel" aria-selected="false" data-i="5"><span class="n">06</span> <span class="t">مسار التكنولوجيا والذكاء الاصطناعي</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab6" data-desc="القانون والعلوم السياسية والعلوم الإدارية." aria-controls="panel" aria-selected="false" data-i="6"><span class="n">07</span> <span class="t">مسار القانون</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item" role="presentation"><button type="button" role="tab" id="tab7" data-desc="العلوم الاجتماعية والتاريخ والجغرافيا والخدمة الاجتماعية." aria-controls="panel" aria-selected="false" data-i="7"><span class="n">08</span> <span class="t">مسار العلوم الاجتماعية</span> <span class="ar" aria-hidden="true">←</span></button></li>
 </ul>
       <article class="panel" id="panel" role="tabpanel" aria-live="polite">
         <div class="swap">
@@ -510,80 +400,25 @@ body{background:#FBF8F2}
 
 <script>
 (function(){
-var BOOKS=[
- {n:1,t:'محراب التلاوة',s:'الدراسات الإسلامية',c:'QI101',g:'qi',u:'https://masarat-salwa.github.io/quran-g10-salwa/',d:'تلاوة وتدريبات تفاعلية.',p:['#E5EFE8','#C9DDD0','#2D5A40']},
- {n:2,t:'اللغة العربية',s:'اللغة العربية',c:'AR101',g:'lang',u:'https://masarat-salwa.github.io/arabic-ar101/',d:'دروس وألعاب ومحاكاة اختبار.',p:['#F4E9DA','#E2CEB4','#8C5A2B']},
- {n:3,t:'Origin to Outlook',s:'اللغة الإنجليزية',c:'EN101',g:'lang',u:'https://masarat-salwa.github.io/english-en101/',d:'صوتيات وألعاب وتدريبات.',p:['#E5EEF7','#CADBEB','#2C4E73'],lat:'en'},
- {n:4,t:'العلوم المتكاملة',s:'العلوم المتكاملة',c:'SC101',g:'sci',u:'https://masarat-salwa.github.io/int-science-g10-salwa/',d:'تجارب ومحاكاة وألعاب.',p:['#E2F0EE','#C5DFDC','#225D57']},
- {n:5,t:'دولة الكويت المسيرة والكيان',s:'الدراسات الاجتماعية',c:'SS101',g:'ss',u:'https://masarat-salwa.github.io/geo-kuwait-g10-salwa/',d:'جغرافيا وتاريخ الكويت تفاعلياً.',p:['#F4EEDB','#E3D7B6','#856523']},
- {n:6,t:'الاستكشاف 1: الإنساني والاجتماعي',s:'الاستكشاف',c:'EX101',g:'sci',u:'https://masarat-salwa.github.io/ex101-human-social-salwa/',d:'استكشاف يجمع العلوم والاجتماعيات والفنون.',p:['#EFE7F2','#DBCBE2','#5D3B6B']},
- {n:7,t:'الثقافة المرورية',s:'الثقافة المرورية',c:'TRF101',g:'el',u:'https://masarat-salwa.github.io/traffic-culture/',d:'قواعد وإشارات السلامة على الطريق.',p:['#ECEFE3','#D6DEC5','#4F5D2F']},
- {n:8,t:'التصميم الداخلي',s:'التصميم الداخلي',c:'DES101',g:'el',u:'https://masarat-salwa.github.io/interior-design-salwa/',d:'أساسيات التصميم والألوان والمساحات.',p:['#E5EEF7','#CADBEB','#2C4E73']},
- {n:9,t:'الكرة الطائرة',s:'التربية البدنية',c:'PE101',g:'pe',u:'https://masarat-salwa.github.io/pe-g10-salwa/',d:'مهارات وقواعد وتدريب.',p:['#F4E9DA','#E2CEB4','#8C5A2B']},
- {n:10,t:'Bonjour la France',s:'اللغة الفرنسية',c:'FRE101',g:'el',u:'https://masarat-salwa.github.io/bonjour-france/',d:'فرنسية للمبتدئين بصوتيات وألعاب.',p:['#E5EEF7','#CADBEB','#2C4E73'],lat:'fr'},
- {n:11,t:'آلة البيانو · مبتدئ',s:'الموسيقى',c:'MUS101',g:'el',u:'https://masarat-salwa.github.io/music-mus101/',d:'نوتات وإيقاعات للمبتدئين.',p:['#EFE7F2','#DBCBE2','#5D3B6B']},
- {n:12,t:'أهلاً بك في بيت الإدارة',s:'إدارة المنزل',c:'HOS101',g:'el',u:'https://masarat-salwa.github.io/home-management/',d:'إدارة المنزل تفاعلياً.',p:['#E5EFE8','#C9DDD0','#2D5A40']},
- {n:13,t:'الرياضيات',s:'الرياضيات',c:'MA101',g:'sci',u:'https://masarat-salwa.github.io/math-g10-salwa/',d:'جبر ومصفوفات ومتتاليات تفاعلياً.',p:['#E8ECF5','#CBD4E8','#1D2E52']},
- {n:14,t:'الحوسبة الرقمية 1',s:'الحاسوب',c:'DC101',g:'sci',u:'https://masarat-salwa.github.io/digital-computing-g10-salwa/',d:'دروس تفاعلية ومختبر افتراضي وألعاب وبنك أسئلة.',p:['#E7E9F7','#CDD2EE','#3B3F8C']},
- {n:15,t:'فن التصميم – مبتدئ',s:'التربية الفنية',c:'ART101',g:'el',u:'https://masarat-salwa.github.io/art-g10-salwa/',d:'التربية الفنية ART 101: دروس الكتاب الرسمي واستوديوهات تصميم تفاعلية وعارض الكتاب.',p:['#F3E8FF','#DDD0F5','#6D28D9']},
-{n:16,t:'الاستكشاف 2: العلمي والتقني',s:'الاستكشاف',c:'EX102',g:'sci',u:'https://masarat-salwa.github.io/ex102-science-tech-salwa/',d:'الاستكشاف 2: العلمي والتقني EX102 — دروس الكتاب الرسمي ومختبرات ومحاكاة تفاعلية وعارض الكتاب.',p:['#E7F0F7','#C8DCEB','#1E4F7A']},
-{n:17,t:'الحصة المرنة – Flex',s:'الحصة المرنة',c:'FLEX',g:'el',u:'https://masarat-salwa.github.io/flex-salwa/',d:'الحصة المرنة (Flex) — 100 حصة إبداعية 45 دقيقة: مسابقات وقصص متشعبة ودورات ومناظرات وهل تعلم وسينما فليكس، مع بوربوينت وتحضير ومفاتيح لكل حصة.',p:['#FDEBDD','#F6C9A8','#B4532A']}
-];
-var SOON=[];
-var GROUPS=[['all','الكل'],['qi','الدراسات الإسلامية'],['lang','اللغات'],['sci','العلوم والاستكشاف'],['ss','الدراسات الاجتماعية'],['pe','التربية البدنية'],['el','الاختيار الحر']];
-var TRACKS=[
- ['مسار الرياضيات','الهندسة والرياضيات والعلوم الاكتوارية والاقتصاد الكمي.'],
- ['مسار العلوم','الطب والعلوم الصحية والعلوم الطبيعية والبيئية.'],
- ['مسار اللغات','اللغات والترجمة والآداب والإعلام والتواصل والتعليم.'],
- ['المسار التجاري','المحاسبة والإدارة والتمويل والتسويق.'],
- ['المسار الصناعي','الهندسة التطبيقية والتقنية الصناعية والصيانة والتصنيع.'],
- ['مسار التكنولوجيا والذكاء الاصطناعي','علوم الحاسب والذكاء الاصطناعي والأمن السيبراني وعلم البيانات.'],
- ['مسار القانون','القانون والعلوم السياسية والعلوم الإدارية.'],
- ['مسار العلوم الاجتماعية','العلوم الاجتماعية والتاريخ والجغرافيا والخدمة الاجتماعية.']
-];
 function pad(n){return (n<10?'0':'')+n}
-function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-var KW={
- 'quran-g10-salwa/':'القران قران قرآن اسلام اسلاميه اسلاميات تلاوه تجويد QI',
- 'arabic-ar101/':'عربي عربيه لغتي AR',
- 'english-en101/':'انجليزي انجليزيه انقلش english',
- 'int-science-g10-salwa/':'علوم علم احياء فيزياء كيمياء science',
- 'geo-kuwait-g10-salwa/':'اجتماعيات اجتماعيه اجتماعي تاريخ كويت جغرافيا',
- 'ex101-human-social-salwa/':'استكشاف انساني اجتماعي',
- 'traffic-culture/':'مرور مروريه مروري اشارات TR TRF اختياري',
- 'interior-design-salwa/':'ديكور ديكورات تصميم داخلي DES اختياري',
- 'pe-g10-salwa/':'رياضه بدني بدنيه طائره كره PE',
- 'bonjour-france/':'فرنسي فرنسيه فرنسا french francais FRE اختياري',
- 'music-mus101/':'موسيقي بيانو MUS اختياري',
- 'home-management/':'اداره منزل منزليه اقتصاد منزلي HOS اختياري',
- 'math-g10-salwa/':'رياضيات حساب جبر math',
- 'digital-computing-g10-salwa/':'حاسوب حاسب حوسبه كمبيوتر برمجه DC',
- 'art-g10-salwa/':'فن فنون فنيه رسم ART اختياري',
- 'ex102-science-tech-salwa/':'استكشاف علمي تقني',
- 'flex-salwa/':'فليكس فلكس flex مرنه مرن الحصه المرنه ذكاء اصطناعي AI حصص'
-};
-function kw(b){for(var k in KW){if(b.u.indexOf('/'+k)>-1)return KW[k]}return ''}
 function norm(s){return String(s).toLowerCase().replace(/[\u0660-\u0669]/g,function(d){return String(d.charCodeAt(0)-0x0660)}).replace(/[\u06F0-\u06F9]/g,function(d){return String(d.charCodeAt(0)-0x06F0)}).replace(/[\u064B-\u065F\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/\s+/g,' ').trim()}
-function card(b,soon){
-  var inner='<span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner">'+
-   '<div class="top"><span class="code">'+esc(b.c)+'</span> <span class="subj">'+esc(b.s)+'</span></div> '+
-   '<span class="num">'+pad(b.n)+'</span> '+
-   '<h3'+(b.lat?' class="lat" lang="'+b.lat+'"':'')+'>'+esc(b.t)+'</h3> '+
-   (soon?'<p>قيد التجهيز.</p>':'<p>'+esc(b.d)+'</p>')+' '+
-   '<span class="open">'+(soon?'<span>قريباً</span> <span>—</span>':'<span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span>')+'</span></div>';
-  if(soon) return '<div class="book soon rv" aria-label="'+esc(b.t)+' — قريباً">'+inner+'</div>';
-  return '<a class="book rv" href="'+b.u+'" style="--c1:'+b.p[0]+';--c2:'+b.p[1]+';--ac:'+b.p[2]+'" aria-label="افتح كتاب '+esc(b.t)+' – '+esc(b.s)+'">'+inner+'</a>';
-}
 var state={g:'all',q:''};
 var grid=document.getElementById('grid'),pills=document.getElementById('pills'),q=document.getElementById('q');
-pills.innerHTML=GROUPS.map(function(g){var c=g[0]==='all'?BOOKS.length:BOOKS.filter(function(b){return b.g===g[0]}).length;return '<button class="pill" type="button" data-g="'+g[0]+'" aria-pressed="'+(g[0]==='all')+'">'+g[1]+' <span class="c">'+c+'</span></button>'}).join('');
-function match(b){var hay=norm(b.t+' '+b.s+' '+b.c+' '+b.c.replace(/ · /g,' ')+' '+b.c.replace(/\s+/g,'')+' '+(b.d||'')+' '+kw(b));var qq=norm(state.q),hc=hay.replace(/\s+/g,''),qc=qq.replace(/\s+/g,'');return (state.g==='all'||b.g===state.g)&&(!qq||qq.split(' ').every(function(w){return hay.indexOf(w)>-1})||hc.indexOf(qc)>-1)}
+var cards=[].slice.call(grid.querySelectorAll('a.book'));
+function cardMatch(c){var hay=norm(c.dataset.search||c.textContent);var qq=norm(state.q),hc=hay.replace(/\s+/g,''),qc=qq.replace(/\s+/g,'');return (state.g==='all'||c.dataset.g===state.g)&&(!qq||qq.split(' ').every(function(w){return hay.indexOf(w)>-1})||(!!qc&&hc.indexOf(qc)>-1))}
+function plural(n){
+  if(n===0) return 'لا توجد موارد مطابقة';
+  if(n===1) return 'مورد تفاعلي واحد متاح';
+  if(n===2) return 'موردان تفاعليان متاحان';
+  if(n<=10) return 'موارد تفاعلية متاحة';
+  return 'مورداً تفاعلياً متاحاً';
+}
 function render(){
-  var L=BOOKS.filter(match),S=SOON.filter(match);
-  grid.innerHTML=L.map(function(b){return card(b,0)}).join('');
-  var emp=document.getElementById('empty');emp.hidden=!!(L.length||S.length);emp.style.display=emp.hidden?'none':'block';
-  document.getElementById('count').innerHTML='<b>'+L.length+'</b> '+(L.length===BOOKS.length?'موقعاً تفاعلياً: 16 كتاباً دراسياً + الحصة المرنة Flex':(L.length>2&&L.length<11?'موارد تفاعلية متاحة':'مورداً تفاعلياً متاحاً'))+(S.length?' · '+S.length+' قريباً':'');
-  bindTilt();observe();
+  var n=0;
+  cards.forEach(function(c){var ok=cardMatch(c);c.hidden=!ok;if(ok)n++});
+  var emp=document.getElementById('empty');emp.hidden=n>0;emp.style.display=emp.hidden?'none':'block';
+  document.getElementById('count').innerHTML=(n===0||n===1||n===2?'':'<b>'+n+'</b> ')+plural(n);
+  bindTilt();
 }
 pills.addEventListener('click',function(e){var b=e.target.closest('.pill');if(!b)return;state.g=b.dataset.g;[].forEach.call(pills.children,function(x){x.setAttribute('aria-pressed',x===b)});render()});
 q.addEventListener('input',function(){state.q=q.value;render()});
@@ -596,28 +431,36 @@ function bindTilt(){
 }
 /* tracks */
 var list=document.getElementById('trList'),panel=document.getElementById('panel');
-list.innerHTML=TRACKS.map(function(t,i){return '<li class="tr-item"><button type="button" role="tab" id="tab'+i+'" aria-controls="panel" aria-selected="'+(i===0)+'" data-i="'+i+'"><span class="n">'+pad(i+1)+'</span> <span class="t">'+t[0]+'</span> <span class="ar" aria-hidden="true">←</span></button></li>'}).join('');
+var trackTimer=null;
+function trackData(i){var b=document.getElementById('tab'+i);return {name:b.querySelector('.t').textContent,desc:b.dataset.desc||''}}
 function showTrack(i,anim){
-  var set=function(){document.getElementById('pLbl').textContent='المسار '+pad(i+1)+' من 08';document.getElementById('pName').textContent=TRACKS[i][0];document.getElementById('pDesc').textContent='يؤهل هذا المسار للتخصصات الجامعية في: '+TRACKS[i][1];document.getElementById('pBig').textContent=pad(i+1);panel.setAttribute('aria-labelledby','tab'+i);panel.classList.remove('out')};
-  if(!anim){set();return}panel.classList.add('out');setTimeout(set,260);
+  var set=function(){var d=trackData(i);document.getElementById('pLbl').textContent='المسار '+pad(i+1)+' من 08';document.getElementById('pName').textContent=d.name;document.getElementById('pDesc').textContent='يؤهل هذا المسار للتخصصات الجامعية في: '+d.desc;document.getElementById('pBig').textContent=pad(i+1);panel.setAttribute('aria-labelledby','tab'+i);panel.classList.remove('out')};
+  clearTimeout(trackTimer);
+  if(!anim){set();return}panel.classList.add('out');trackTimer=setTimeout(set,260);
 }
 list.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(list.querySelectorAll('button'),function(x){x.setAttribute('aria-selected',x===b)});showTrack(+b.dataset.i,true)});
 list.addEventListener('keydown',function(e){if(e.key!=='ArrowDown'&&e.key!=='ArrowUp')return;var bs=[].slice.call(list.querySelectorAll('button')),i=bs.indexOf(document.activeElement);if(i<0)return;e.preventDefault();var n=bs[(i+(e.key==='ArrowDown'?1:-1)+bs.length)%bs.length];n.focus();n.click()});
 showTrack(0,false);
 /* header, parallax, search, menu */
 var hdr=document.getElementById('hdr'),hm=document.getElementById('heroMedia'),tick=false;
-function onScroll(){var y=window.scrollY;hdr.classList.toggle('solid',y>40);if(y<window.innerHeight*1.2)hm.style.transform='translate3d(0,'+(y*.28)+'px,0)';tick=false}
+var reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+function onScroll(){var y=window.scrollY;hdr.classList.toggle('solid',y>40);if(y<window.innerHeight*1.2&&!reduceMotion.matches)hm.style.transform='translate3d(0,'+(y*.28)+'px,0)';tick=false}
 window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
 function goSearch(){document.getElementById('library').scrollIntoView({behavior:'smooth'});setTimeout(function(){q.focus({preventScroll:true})},500)}
 document.getElementById('qs').addEventListener('click',goSearch);
-document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement!==q){e.preventDefault();goSearch()}});
+document.addEventListener('keydown',function(e){if(e.key!=='/'||e.ctrlKey||e.metaKey||e.altKey)return;var a=document.activeElement;if(a&&(a.tagName==='INPUT'||a.tagName==='TEXTAREA'||a.tagName==='SELECT'||a.isContentEditable))return;e.preventDefault();goSearch()});
 var mb=document.getElementById('menuBtn');
 mb.addEventListener('click',function(){var o=hdr.classList.toggle('open');mb.setAttribute('aria-expanded',o);hdr.classList.add('solid')});
 [].forEach.call(document.querySelectorAll('.nav a'),function(a){a.addEventListener('click',function(){hdr.classList.remove('open');mb.setAttribute('aria-expanded','false')})});
+function closeMenu(focusBtn){if(!hdr.classList.contains('open'))return;hdr.classList.remove('open');mb.setAttribute('aria-expanded','false');if(focusBtn)mb.focus()}
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&hdr.classList.contains('open')){closeMenu(true)}});
+document.addEventListener('click',function(e){if(hdr.classList.contains('open')&&!hdr.contains(e.target))closeMenu(false)});
+window.addEventListener('resize',function(){if(window.innerWidth>980)closeMenu(false)});
 /* reveal */
 var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{rootMargin:'0px 0px -6% 0px'}):null;
 function observe(){[].forEach.call(document.querySelectorAll('.rv:not(.in)'),function(el,i){if(io){el.style.transitionDelay=(el.classList.contains('book')?(i%4)*70:0)+'ms';io.observe(el)}else el.classList.add('in')})}
 render();
+observe();
 })();
 </script>
 </body>
