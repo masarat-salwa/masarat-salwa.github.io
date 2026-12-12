@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>بوابة ثانوية سلوى · نظام المسارات</title>
+<title>بوابة ثانوية سلوى – نظام المسارات</title>
 <meta name="description" content="المكتبة التفاعلية لثانوية سلوى – نظام المسارات: كتب تفاعلية للسنة التأسيسية المشتركة ونظام المسارات · منطقة حولي التعليمية.">
-<meta property="og:title" content="بوابة ثانوية سلوى · نظام المسارات">
+<meta property="og:title" content="بوابة ثانوية سلوى – نظام المسارات">
 <meta property="og:description" content="المكتبة التفاعلية لثانوية سلوى – نظام المسارات: كتب تفاعلية للسنة التأسيسية المشتركة ونظام المسارات.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://masarat-salwa.github.io/">
 <meta property="og:locale" content="ar_KW">
-<meta property="og:site_name" content="بوابة ثانوية سلوى · نظام المسارات">
+<meta property="og:site_name" content="بوابة ثانوية سلوى – نظام المسارات">
 <meta property="og:image" content="https://masarat-salwa.github.io/assets/hero-atrium.jpg">
 <link rel="canonical" href="https://masarat-salwa.github.io/">
 <meta name="theme-color" content="#FCF9F3">
@@ -70,7 +70,7 @@ button,input{font:inherit;color:inherit}
 .hero .wrap{height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:0}
 .hero-copy{max-width:720px;padding-bottom:clamp(36px,6vh,72px)}
 .hero h1{font-family:var(--display);font-weight:700;font-size:clamp(54px,8.2vw,128px);line-height:1.02;margin:22px 0 22px;letter-spacing:-.005em}
-.hero h1 em{font-style:normal;color:var(--gold)}
+.hero h1 em{font-style:normal;font-weight:700;color:var(--gold)}
 .manifesto{font-size:clamp(16px,1.35vw,19px);color:rgba(244,239,230,.8);max-width:560px;font-weight:400}
 .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
 .btn{display:inline-flex;align-items:center;gap:12px;height:54px;padding:0 28px;border-radius:999px;font-size:15px;font-weight:600;transition:transform .35s var(--ease),background .35s,color .35s,border-color .35s}
@@ -356,16 +356,19 @@ body{background:#FBF8F2}
 }
 .skip-link{position:fixed;top:-80px;inset-inline-start:16px;z-index:200;background:#1B2228;color:#FBF8F2;padding:12px 20px;border-radius:10px;font-size:15px;font-weight:600;min-height:44px;transition:top .2s}
 .skip-link:focus{top:12px}
+.soon-badge{display:inline-block;border:1px solid rgba(124,90,30,.45);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:600;color:#7C5A1E;background:rgba(198,155,75,.12)}
+[hidden]{display:none!important}
+@media (hover:none),(pointer:coarse){.qs kbd{display:none}}
 </style>
 </head>
 <body>
-<a class="skip-link" href="#library">تخطٍ إلى المحتوى</a>
+<a class="skip-link" href="#library">الانتقال إلى المحتوى</a>
 
 <header class="hdr" id="hdr">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="بوابة ثانوية سلوى — الرئيسية">
-      <span class="emblem"><img src="assets/logo.png" alt="شعار ثانوية سلوى بنات · نظام المسارات" width="44" height="45"></span>
-      <span><b>ثانوية سلوى</b><small>نظام المسارات</small></span>
+    <a class="brand" href="#top" aria-label="بوابة ثانوية سلوى – الرئيسية">
+      <span class="emblem"><img src="assets/logo.png" alt="شعار ثانوية سلوى بنات – نظام المسارات" width="44" height="45"></span>
+      <span><b>ثانوية سلوى</b> <small>نظام المسارات</small></span>
     </a>
     <nav class="nav" id="nav" aria-label="التنقل الرئيسي">
       <a href="#library">المكتبة</a>
@@ -379,10 +382,10 @@ body{background:#FBF8F2}
 
 <main id="top">
 <section class="hero" aria-label="الواجهة">
-  <div class="hero-media" id="heroMedia"><img src="assets/hero-atrium.jpg" alt="" width="1280" height="720"></div>
+  <div class="hero-media" id="heroMedia" aria-hidden="true"><img src="assets/hero-atrium.jpg" alt="" aria-hidden="true" width="1280" height="720"></div>
   <div class="wrap">
     <div class="hero-copy">
-      <p class="eyebrow">نظام المسارات · منطقة حولي التعليمية · 2026–2027</p>
+      <p class="eyebrow">نظام المسارات · منطقة حولي التعليمية · 2026/2027</p>
       <h1>بوابة <em>ثانوية سلوى</em></h1>
       <p class="manifesto">مكتبة تفاعلية واحدة تجمع كتب السنة التأسيسية المشتركة، وطريقٌ واضح نحو المسارات التخصصية.</p>
       <div class="ctas">
@@ -391,9 +394,9 @@ body{background:#FBF8F2}
       </div>
     </div>
     <div class="stats">
-      <div class="stat"><b>17</b><span>موقعاً تفاعلياً: 16 كتاباً دراسياً + الحصة المرنة Flex</span></div>
-      <div class="stat"><b>8</b><span>مسارات تخصصية</span></div>
-      <div class="stat"><b>✓</b><span>مصمّمة للهاتف والسبورة التفاعلية</span></div>
+      <div class="stat"><b>17</b> <span>موقعاً تفاعلياً: 16 كتاباً دراسياً + الحصة المرنة Flex</span></div>
+      <div class="stat"><b>8</b> <span>مسارات تخصصية</span></div>
+      <div class="stat"><b>✓</b> <span>مصمّمة للهاتف والسبورة التفاعلية</span></div>
     </div>
   </div>
   <div class="scroll-cue" aria-hidden="true">مرّر للأسفل</div>
@@ -404,21 +407,37 @@ body{background:#FBF8F2}
     <div class="lib-head">
       <div class="rv">
         <span class="sec-no">01 — المكتبة التفاعلية</span>
-        <h2 class="h2" id="libTitle">كتب السنة التأسيسية<br>المشتركة</h2>
+        <h2 class="h2" id="libTitle">كتب السنة التأسيسية <br>المشتركة</h2>
         <p class="lede">المكتبة التفاعلية لثانوية سلوى – نظام المسارات. اختر المقرر أو ابحث بالاسم أو الرمز، ثم افتح الكتاب التفاعلي مباشرةً.</p>
       </div>
       <figure class="lib-figure rv"><img src="assets/library-editorial.jpg" alt="رفوف مكتبة حجرية هادئة بإضاءة دافئة" loading="lazy" width="1280" height="720"><figcaption>الصف العاشر · العام الدراسي 2026/2027</figcaption></figure>
     </div>
 
     <div class="toolbar" role="search">
-      <div class="pills" id="pills" role="toolbar" aria-label="تصفية حسب المقرر"></div>
+      <div class="pills" id="pills" role="toolbar" aria-label="تصفية حسب المقرر"><button class="pill" type="button" data-g="all" aria-pressed="true">الكل <span class="c">17</span></button><button class="pill" type="button" data-g="qi" aria-pressed="false">الدراسات الإسلامية <span class="c">1</span></button><button class="pill" type="button" data-g="lang" aria-pressed="false">اللغات <span class="c">2</span></button><button class="pill" type="button" data-g="sci" aria-pressed="false">العلوم والاستكشاف <span class="c">5</span></button><button class="pill" type="button" data-g="ss" aria-pressed="false">الدراسات الاجتماعية <span class="c">1</span></button><button class="pill" type="button" data-g="pe" aria-pressed="false">التربية البدنية <span class="c">1</span></button><button class="pill" type="button" data-g="el" aria-pressed="false">الاختيار الحر <span class="c">7</span></button></div>
       <label class="search"><span class="sr">ابحث في المكتبة</span><input id="q" type="search" placeholder="ابحث بالعنوان أو المقرر أو الرمز…" autocomplete="off"><span class="glyph mag" aria-hidden="true"></span></label>
     </div>
-    <p class="count" id="count" aria-live="polite"></p>
-    <div class="grid" id="grid"></div>
-    <div class="soon-head" id="soonHead" style="display:none">قريباً — كتب قيد التجهيز</div>
-    <div class="grid" id="soonGrid" style="display:none"></div>
-    <p class="empty" id="empty">لا يوجد كتاب يطابق بحثك.</p>
+    <p class="count" id="count" aria-live="polite"><b>17</b> موقعاً تفاعلياً: 16 كتاباً دراسياً + الحصة المرنة Flex</p>
+    <div class="grid" id="grid">
+<a class="book" href="https://masarat-salwa.github.io/quran-g10-salwa/" style="--c1:#E5EFE8;--c2:#C9DDD0;--ac:#2D5A40" aria-label="افتح كتاب محراب التلاوة – الدراسات الإسلامية"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">QI101</span> <span class="subj">الدراسات الإسلامية</span></div> <span class="num">01</span> <h3>محراب التلاوة</h3> <p>تلاوة وتدريبات تفاعلية.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/arabic-ar101/" style="--c1:#F4E9DA;--c2:#E2CEB4;--ac:#8C5A2B" aria-label="افتح كتاب اللغة العربية – اللغة العربية"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">AR101</span> <span class="subj">اللغة العربية</span></div> <span class="num">02</span> <h3>اللغة العربية</h3> <p>دروس وألعاب ومحاكاة اختبار.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/english-en101/" style="--c1:#E5EEF7;--c2:#CADBEB;--ac:#2C4E73" aria-label="افتح كتاب Origin to Outlook – اللغة الإنجليزية"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">EN101</span> <span class="subj">اللغة الإنجليزية</span></div> <span class="num">03</span> <h3 class="lat" lang="en">Origin to Outlook</h3> <p>صوتيات وألعاب وتدريبات.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/int-science-g10-salwa/" style="--c1:#E2F0EE;--c2:#C5DFDC;--ac:#225D57" aria-label="افتح كتاب العلوم المتكاملة – العلوم المتكاملة"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">SC101</span> <span class="subj">العلوم المتكاملة</span></div> <span class="num">04</span> <h3>العلوم المتكاملة</h3> <p>تجارب ومحاكاة وألعاب.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/geo-kuwait-g10-salwa/" style="--c1:#F4EEDB;--c2:#E3D7B6;--ac:#856523" aria-label="افتح كتاب دولة الكويت المسيرة والكيان – الدراسات الاجتماعية"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">SS101</span> <span class="subj">الدراسات الاجتماعية</span></div> <span class="num">05</span> <h3>دولة الكويت المسيرة والكيان</h3> <p>جغرافيا وتاريخ الكويت تفاعلياً.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/ex101-human-social-salwa/" style="--c1:#EFE7F2;--c2:#DBCBE2;--ac:#5D3B6B" aria-label="افتح كتاب الاستكشاف 1: الإنساني والاجتماعي – الاستكشاف"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">EX101</span> <span class="subj">الاستكشاف</span></div> <span class="num">06</span> <h3>الاستكشاف 1: الإنساني والاجتماعي</h3> <p>استكشاف يجمع العلوم والاجتماعيات والفنون.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/traffic-culture/" style="--c1:#ECEFE3;--c2:#D6DEC5;--ac:#4F5D2F" aria-label="افتح كتاب الثقافة المرورية – الثقافة المرورية"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">TRF101</span> <span class="subj">الثقافة المرورية</span></div> <span class="num">07</span> <h3>الثقافة المرورية</h3> <p>قواعد وإشارات السلامة على الطريق.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/interior-design-salwa/" style="--c1:#E5EEF7;--c2:#CADBEB;--ac:#2C4E73" aria-label="افتح كتاب التصميم الداخلي – التصميم الداخلي"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">DES101</span> <span class="subj">التصميم الداخلي</span></div> <span class="num">08</span> <h3>التصميم الداخلي</h3> <p>أساسيات التصميم والألوان والمساحات.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/pe-g10-salwa/" style="--c1:#F4E9DA;--c2:#E2CEB4;--ac:#8C5A2B" aria-label="افتح كتاب الكرة الطائرة – التربية البدنية"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">PE101</span> <span class="subj">التربية البدنية</span></div> <span class="num">09</span> <h3>الكرة الطائرة</h3> <p>مهارات وقواعد وتدريب.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/bonjour-france/" style="--c1:#E5EEF7;--c2:#CADBEB;--ac:#2C4E73" aria-label="افتح كتاب Bonjour la France – اللغة الفرنسية"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">FRE101</span> <span class="subj">اللغة الفرنسية</span></div> <span class="num">10</span> <h3 class="lat" lang="fr">Bonjour la France</h3> <p>فرنسية للمبتدئين بصوتيات وألعاب.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/music-mus101/" style="--c1:#EFE7F2;--c2:#DBCBE2;--ac:#5D3B6B" aria-label="افتح كتاب آلة البيانو · مبتدئ – الموسيقى"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">MUS101</span> <span class="subj">الموسيقى</span></div> <span class="num">11</span> <h3>آلة البيانو · مبتدئ</h3> <p>نوتات وإيقاعات للمبتدئين.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/home-management/" style="--c1:#E5EFE8;--c2:#C9DDD0;--ac:#2D5A40" aria-label="افتح كتاب أهلاً بك في بيت الإدارة – إدارة المنزل"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">HOS101</span> <span class="subj">إدارة المنزل</span></div> <span class="num">12</span> <h3>أهلاً بك في بيت الإدارة</h3> <p>إدارة المنزل تفاعلياً.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/math-g10-salwa/" style="--c1:#E8ECF5;--c2:#CBD4E8;--ac:#1D2E52" aria-label="افتح كتاب الرياضيات – الرياضيات"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">MA101</span> <span class="subj">الرياضيات</span></div> <span class="num">13</span> <h3>الرياضيات</h3> <p>جبر ومصفوفات ومتتاليات تفاعلياً.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/digital-computing-g10-salwa/" style="--c1:#E7E9F7;--c2:#CDD2EE;--ac:#3B3F8C" aria-label="افتح كتاب الحوسبة الرقمية 1 – الحاسوب"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">DC101</span> <span class="subj">الحاسوب</span></div> <span class="num">14</span> <h3>الحوسبة الرقمية 1</h3> <p>دروس تفاعلية ومختبر افتراضي وألعاب وبنك أسئلة.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/art-g10-salwa/" style="--c1:#F3E8FF;--c2:#DDD0F5;--ac:#6D28D9" aria-label="افتح كتاب فن التصميم – مبتدئ – التربية الفنية"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">ART101</span> <span class="subj">التربية الفنية</span></div> <span class="num">15</span> <h3>فن التصميم – مبتدئ</h3> <p>التربية الفنية ART 101: دروس الكتاب الرسمي واستوديوهات تصميم تفاعلية وعارض الكتاب.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/ex102-science-tech-salwa/" style="--c1:#E7F0F7;--c2:#C8DCEB;--ac:#1E4F7A" aria-label="افتح كتاب الاستكشاف 2: العلمي والتقني – الاستكشاف"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">EX102</span> <span class="subj">الاستكشاف</span></div> <span class="num">16</span> <h3>الاستكشاف 2: العلمي والتقني</h3> <p>الاستكشاف 2: العلمي والتقني EX102 — دروس الكتاب الرسمي ومختبرات ومحاكاة تفاعلية وعارض الكتاب.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+<a class="book" href="https://masarat-salwa.github.io/flex-salwa/" style="--c1:#FDEBDD;--c2:#F6C9A8;--ac:#B4532A" aria-label="افتح كتاب الحصة المرنة – Flex – الحصة المرنة"><span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner"><div class="top"><span class="code">FLEX</span> <span class="subj">الحصة المرنة</span></div> <span class="num">17</span> <h3>الحصة المرنة – Flex</h3> <p>الحصة المرنة (Flex) — 100 حصة إبداعية 45 دقيقة: مسابقات وقصص متشعبة ودورات ومناظرات وهل تعلم وسينما فليكس، مع بوربوينت وتحضير ومفاتيح لكل حصة.</p> <span class="open"><span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span></span></div></a>
+</div>
+    <p class="empty" id="empty" hidden>لا يوجد كتاب يطابق بحثك.</p>
   </div>
 </section>
 
@@ -426,22 +445,31 @@ body{background:#FBF8F2}
   <div class="wrap">
     <div class="rv">
       <span class="sec-no">02 — نظام المسارات</span>
-      <h2 class="h2" id="trTitle">ثمانية مسارات<br>نحو المستقبل</h2>
+      <h2 class="h2" id="trTitle">ثمانية مسارات <br>نحو المستقبل</h2>
       <p class="lede">تبدأ المسارات من الصف الحادي عشر (الفصل الثالث)، بعد اجتياز السنة التأسيسية المشتركة. اختر مساراً لعرض تفاصيله.</p>
     </div>
     <div class="tr-grid">
-      <ul class="tr-list" id="trList" role="tablist" aria-label="المسارات الثمانية"></ul>
+      <ul class="tr-list" id="trList" role="tablist" aria-label="المسارات الثمانية">
+<li class="tr-item"><button type="button" role="tab" id="tab0" aria-controls="panel" aria-selected="true" data-i="0"><span class="n">01</span> <span class="t">مسار الرياضيات</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item"><button type="button" role="tab" id="tab1" aria-controls="panel" aria-selected="false" data-i="1"><span class="n">02</span> <span class="t">مسار العلوم</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item"><button type="button" role="tab" id="tab2" aria-controls="panel" aria-selected="false" data-i="2"><span class="n">03</span> <span class="t">مسار اللغات</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item"><button type="button" role="tab" id="tab3" aria-controls="panel" aria-selected="false" data-i="3"><span class="n">04</span> <span class="t">المسار التجاري</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item"><button type="button" role="tab" id="tab4" aria-controls="panel" aria-selected="false" data-i="4"><span class="n">05</span> <span class="t">المسار الصناعي</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item"><button type="button" role="tab" id="tab5" aria-controls="panel" aria-selected="false" data-i="5"><span class="n">06</span> <span class="t">مسار التكنولوجيا والذكاء الاصطناعي</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item"><button type="button" role="tab" id="tab6" aria-controls="panel" aria-selected="false" data-i="6"><span class="n">07</span> <span class="t">مسار القانون</span> <span class="ar" aria-hidden="true">←</span></button></li>
+<li class="tr-item"><button type="button" role="tab" id="tab7" aria-controls="panel" aria-selected="false" data-i="7"><span class="n">08</span> <span class="t">مسار العلوم الاجتماعية</span> <span class="ar" aria-hidden="true">←</span></button></li>
+</ul>
       <article class="panel" id="panel" role="tabpanel" aria-live="polite">
         <div class="swap">
-          <span class="lbl" id="pLbl"></span>
-          <h3 id="pName"></h3>
-          <p class="desc" id="pDesc"></p>
+          <span class="lbl" id="pLbl">المسار 01 من 08</span>
+          <h3 id="pName">مسار الرياضيات</h3>
+          <p class="desc" id="pDesc">يؤهل هذا المسار للتخصصات الجامعية في: الهندسة والرياضيات والعلوم الاكتوارية والاقتصاد الكمي.</p>
         </div>
         <dl class="facts swap">
-          <div><dt>بداية المسار</dt><dd>الصف الحادي عشر · الفصل الثالث</dd></div>
-          <div><dt>كتب المسار</dt><dd>قريباً — قيد التجهيز</dd></div>
+          <div><dt>بداية المسار</dt> <dd>الصف الحادي عشر · الفصل الثالث</dd></div>
+          <div><dt>كتب المسار</dt> <dd><span class="soon-badge">تُضاف قريباً – الصف الحادي عشر</span></dd></div>
         </dl>
-        <span class="big" id="pBig" aria-hidden="true"></span>
+        <span class="big" id="pBig" aria-hidden="true">01</span>
       </article>
     </div>
   </div>
@@ -454,28 +482,28 @@ body{background:#FBF8F2}
       <div class="rv">
         <span class="sec-no">03 — عن ثانوية سلوى والتواصل</span>
         <div class="f-brand" style="margin-top:28px">
-          <span class="emblem"><img src="assets/logo.png" alt="شعار ثانوية سلوى بنات · نظام المسارات" width="100" height="102"></span>
+          <span class="emblem"><img src="assets/logo.png" alt="شعار ثانوية سلوى بنات – نظام المسارات" width="100" height="102"></span>
           <div><h2 id="aboutTitle">ثانوية سلوى بنات</h2><p>نظام المسارات · منطقة حولي التعليمية · دولة الكويت</p></div>
         </div>
         <p class="mission">بوابة الكتب والمقررات التفاعلية للسنة التأسيسية المشتركة، تفتح لكل طالب طريقه إلى المسار الذي يناسب طموحه.</p>
       </div>
       <div class="rv">
         <dl class="lead">
-          <div><dt>الإدارة</dt><dd>المديرة: أ. شريفة الصقر</dd></div>
-          <div><dt>المديرتان المساعدتان</dt><dd>أ. إيمان عبدالوهاب<br>أ. معالي</dd></div>
-          <div><dt>إعداد وتطوير</dt><dd>أ. بروج م. شعيب</dd></div>
+          <div><dt>الإدارة</dt> <dd>المديرة: أ. شريفة الصقر</dd></div>
+          <div><dt>المديرتان المساعدتان</dt> <dd>أ. إيمان عبدالوهاب <br>أ. معالي</dd></div>
+          <div><dt>إعداد وتطوير</dt> <dd>أ. بروج م. شعيب</dd></div>
         </dl>
         <dl class="contact">
-          <div><dt>هاتف المدرسة</dt><dd><a href="tel:+96525623900"><span class="ltr">2562 3900</span></a> · <a href="tel:+96525624877"><span class="ltr">2562 4877</span></a></dd></div>
-          <div><dt>إنستغرام المدرسة الرسمي</dt><dd><a href="https://www.instagram.com/salwa.highschool/" target="_blank" rel="noopener"><span class="ltr">@salwa.highschool</span></a></dd></div>
-          <div><dt>قناة التيليقرام</dt><dd><a href="https://t.me/salwahighschool" target="_blank" rel="noopener"><span class="ltr">@salwahighschool</span></a></dd></div>
-          <div><dt>موقع المدرسة</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=29.286084,48.076104" target="_blank" rel="noopener">موقع المدرسة على خرائط جوجل ↗</a></dd></div>
-          <div><dt>العنوان</dt><dd>سلوى، قطعة 10، شارع 1، محافظة حولي، الكويت (مقابل سفارة جنوب أفريقيا)</dd></div>
+          <div><dt>هاتف المدرسة</dt> <dd><a href="tel:+96525623900"><span class="ltr" dir="ltr">2562 3900</span></a> · <a href="tel:+96525624877"><span class="ltr" dir="ltr">2562 4877</span></a></dd></div>
+          <div><dt>إنستغرام المدرسة الرسمي</dt> <dd><a href="https://www.instagram.com/salwa.highschool/" target="_blank" rel="noopener"><span class="ltr">@salwa.highschool</span></a></dd></div>
+          <div><dt>قناة التيليجرام</dt> <dd><a href="https://t.me/salwahighschool" target="_blank" rel="noopener"><span class="ltr">@salwahighschool</span></a></dd></div>
+          <div><dt>موقع المدرسة</dt> <dd><a href="https://www.google.com/maps/search/?api=1&amp;query=29.286084,48.076104" target="_blank" rel="noopener">موقع المدرسة على خرائط جوجل ↗</a></dd></div>
+          <div><dt>العنوان</dt> <dd>سلوى، قطعة 10، شارع 1، محافظة حولي، الكويت (مقابل سفارة جنوب أفريقيا)</dd></div>
         </dl>
       </div>
     </div>
     <div class="f-bottom">
-      <span>بوابة ثانوية سلوى — نظام المسارات · العام الدراسي 2026/2027</span>
+      <span>بوابة ثانوية سلوى – نظام المسارات · العام الدراسي 2026/2027</span>
     </div>
   </div>
 </footer>
@@ -538,24 +566,22 @@ function kw(b){for(var k in KW){if(b.u.indexOf('/'+k)>-1)return KW[k]}return ''}
 function norm(s){return String(s).toLowerCase().replace(/[\u0660-\u0669]/g,function(d){return String(d.charCodeAt(0)-0x0660)}).replace(/[\u06F0-\u06F9]/g,function(d){return String(d.charCodeAt(0)-0x06F0)}).replace(/[\u064B-\u065F\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/\s+/g,' ').trim()}
 function card(b,soon){
   var inner='<span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner">'+
-   '<div class="top"><span class="code">'+esc(b.c)+'</span><span class="subj">'+esc(b.s)+'</span></div>'+
-   '<span class="num">'+pad(b.n)+'</span>'+
-   '<h3'+(b.lat?' class="lat" lang="'+b.lat+'"':'')+'>'+esc(b.t)+'</h3>'+
-   (soon?'<p>قيد التجهيز.</p>':'<p>'+esc(b.d)+'</p>')+
-   '<span class="open">'+(soon?'<span>قريباً</span><span>—</span>':'<span>افتح الكتاب</span><span class="ar" aria-hidden="true">↗</span>')+'</span></div>';
+   '<div class="top"><span class="code">'+esc(b.c)+'</span> <span class="subj">'+esc(b.s)+'</span></div> '+
+   '<span class="num">'+pad(b.n)+'</span> '+
+   '<h3'+(b.lat?' class="lat" lang="'+b.lat+'"':'')+'>'+esc(b.t)+'</h3> '+
+   (soon?'<p>قيد التجهيز.</p>':'<p>'+esc(b.d)+'</p>')+' '+
+   '<span class="open">'+(soon?'<span>قريباً</span> <span>—</span>':'<span>افتح الكتاب</span> <span class="ar" aria-hidden="true">↗</span>')+'</span></div>';
   if(soon) return '<div class="book soon rv" aria-label="'+esc(b.t)+' — قريباً">'+inner+'</div>';
-  return '<a class="book rv" href="'+b.u+'" style="--c1:'+b.p[0]+';--c2:'+b.p[1]+';--ac:'+b.p[2]+'" aria-label="افتح كتاب '+esc(b.t)+' — '+esc(b.s)+'">'+inner+'</a>';
+  return '<a class="book rv" href="'+b.u+'" style="--c1:'+b.p[0]+';--c2:'+b.p[1]+';--ac:'+b.p[2]+'" aria-label="افتح كتاب '+esc(b.t)+' – '+esc(b.s)+'">'+inner+'</a>';
 }
 var state={g:'all',q:''};
-var grid=document.getElementById('grid'),soonGrid=document.getElementById('soonGrid'),pills=document.getElementById('pills'),q=document.getElementById('q');
-pills.innerHTML=GROUPS.map(function(g){var c=g[0]==='all'?BOOKS.length:BOOKS.filter(function(b){return b.g===g[0]}).length;return '<button class="pill" type="button" data-g="'+g[0]+'" aria-pressed="'+(g[0]==='all')+'">'+g[1]+'<span class="c">'+c+'</span></button>'}).join('');
+var grid=document.getElementById('grid'),pills=document.getElementById('pills'),q=document.getElementById('q');
+pills.innerHTML=GROUPS.map(function(g){var c=g[0]==='all'?BOOKS.length:BOOKS.filter(function(b){return b.g===g[0]}).length;return '<button class="pill" type="button" data-g="'+g[0]+'" aria-pressed="'+(g[0]==='all')+'">'+g[1]+' <span class="c">'+c+'</span></button>'}).join('');
 function match(b){var hay=norm(b.t+' '+b.s+' '+b.c+' '+b.c.replace(/ · /g,' ')+' '+b.c.replace(/\s+/g,'')+' '+(b.d||'')+' '+kw(b));var qq=norm(state.q),hc=hay.replace(/\s+/g,''),qc=qq.replace(/\s+/g,'');return (state.g==='all'||b.g===state.g)&&(!qq||qq.split(' ').every(function(w){return hay.indexOf(w)>-1})||hc.indexOf(qc)>-1)}
 function render(){
   var L=BOOKS.filter(match),S=SOON.filter(match);
   grid.innerHTML=L.map(function(b){return card(b,0)}).join('');
-  soonGrid.innerHTML=S.map(function(b){return card(b,1)}).join('');
-  document.getElementById('soonHead').style.display=S.length?'':'none';soonGrid.style.display=S.length?'':'none';
-  document.getElementById('empty').style.display=(L.length||S.length)?'none':'block';
+  var emp=document.getElementById('empty');emp.hidden=!!(L.length||S.length);emp.style.display=emp.hidden?'none':'block';
   document.getElementById('count').innerHTML='<b>'+L.length+'</b> '+(L.length===BOOKS.length?'موقعاً تفاعلياً: 16 كتاباً دراسياً + الحصة المرنة Flex':(L.length>2&&L.length<11?'موارد تفاعلية متاحة':'مورداً تفاعلياً متاحاً'))+(S.length?' · '+S.length+' قريباً':'');
   bindTilt();observe();
 }
@@ -570,7 +596,7 @@ function bindTilt(){
 }
 /* tracks */
 var list=document.getElementById('trList'),panel=document.getElementById('panel');
-list.innerHTML=TRACKS.map(function(t,i){return '<li class="tr-item"><button type="button" role="tab" id="tab'+i+'" aria-controls="panel" aria-selected="'+(i===0)+'" data-i="'+i+'"><span class="n">'+pad(i+1)+'</span><span class="t">'+t[0]+'</span><span class="ar" aria-hidden="true">←</span></button></li>'}).join('');
+list.innerHTML=TRACKS.map(function(t,i){return '<li class="tr-item"><button type="button" role="tab" id="tab'+i+'" aria-controls="panel" aria-selected="'+(i===0)+'" data-i="'+i+'"><span class="n">'+pad(i+1)+'</span> <span class="t">'+t[0]+'</span> <span class="ar" aria-hidden="true">←</span></button></li>'}).join('');
 function showTrack(i,anim){
   var set=function(){document.getElementById('pLbl').textContent='المسار '+pad(i+1)+' من 08';document.getElementById('pName').textContent=TRACKS[i][0];document.getElementById('pDesc').textContent='يؤهل هذا المسار للتخصصات الجامعية في: '+TRACKS[i][1];document.getElementById('pBig').textContent=pad(i+1);panel.setAttribute('aria-labelledby','tab'+i);panel.classList.remove('out')};
   if(!anim){set();return}panel.classList.add('out');setTimeout(set,260);
