@@ -34,10 +34,10 @@
    "title": "الرياضيات",
    "subject": "الرياضيات",
    "grade": "10",
-   "link": "",
+   "link": "https://masarat-salwa.github.io/math-g10-salwa/",
    "image": "math.jpg",
-   "description": "مقرر MA 101، قيد التجهيز.",
-   "status": "soon",
+   "description": "كتاب الرياضيات التفاعلي MA 101 (الجبر والجبر الخطي): دروس وأمثلة محلولة ومختبر وألعاب وبنك أسئلة واختبارات تجريبية وأوراق عمل، ويعمل دون إنترنت.",
+   "status": "published",
    "course": "math"
   },
   {
