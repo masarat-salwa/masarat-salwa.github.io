@@ -277,9 +277,9 @@ button,input{font:inherit;color:inherit}
       </div>
     </div>
     <div class="stats">
-      <div class="stat"><b>13</b><span>كتاباً تفاعلياً حياً</span></div>
+      <div class="stat"><b>17</b><span>كتاباً تفاعلياً وموقعاً</span></div>
       <div class="stat"><b>8</b><span>مسارات تخصصية</span></div>
-      <div class="stat"><b>100%</b><span>متوافق مع الهاتف والسبورة الذكية</span></div>
+      <div class="stat"><b>✓</b><span>مصمّمة للهاتف والسبورة التفاعلية</span></div>
     </div>
   </div>
   <div class="scroll-cue" aria-hidden="true">مرّر للأسفل</div>
@@ -291,7 +291,7 @@ button,input{font:inherit;color:inherit}
       <div class="rv">
         <span class="sec-no">01 — المكتبة التفاعلية</span>
         <h2 class="h2" id="libTitle">كتب السنة التأسيسية<br>المشتركة</h2>
-        <p class="lede">كتب الصف العاشر كاملةً في مكان واحد. اختر المقرر أو ابحث بالاسم أو الرمز، ثم افتح الكتاب التفاعلي مباشرةً.</p>
+        <p class="lede">المكتبة التفاعلية لثانوية سلوى – نظام المسارات. اختر المقرر أو ابحث بالاسم أو الرمز، ثم افتح الكتاب التفاعلي مباشرةً.</p>
       </div>
       <figure class="lib-figure rv"><img src="assets/library-editorial.jpg" alt="رفوف مكتبة حجرية هادئة بإضاءة دافئة" loading="lazy" width="1280" height="720"><figcaption>الصف العاشر · العام الدراسي 2026/2027</figcaption></figure>
     </div>
@@ -302,8 +302,8 @@ button,input{font:inherit;color:inherit}
     </div>
     <p class="count" id="count" aria-live="polite"></p>
     <div class="grid" id="grid"></div>
-    <div class="soon-head" id="soonHead">قريباً — كتب قيد التجهيز</div>
-    <div class="grid" id="soonGrid"></div>
+    <div class="soon-head" id="soonHead" style="display:none">قريباً — كتب قيد التجهيز</div>
+    <div class="grid" id="soonGrid" style="display:none"></div>
     <p class="empty" id="empty">لا يوجد كتاب يطابق بحثك.</p>
   </div>
 </section>
@@ -343,12 +343,12 @@ button,input{font:inherit;color:inherit}
           <span class="emblem"><img src="assets/logo.png" alt="شعار ثانوية سلوى بنات · نظام المسارات" width="100" height="102"></span>
           <div><h2 id="aboutTitle">ثانوية سلوى بنات</h2><p>نظام المسارات · منطقة حولي التعليمية · دولة الكويت</p></div>
         </div>
-        <p class="mission">بوابة الكتب والمقررات التفاعلية للسنة التأسيسية المشتركة، تفتح لكل طالبة طريقها إلى المسار الذي يناسب طموحها.</p>
+        <p class="mission">بوابة الكتب والمقررات التفاعلية للسنة التأسيسية المشتركة، تفتح لكل طالب طريقه إلى المسار الذي يناسب طموحه.</p>
       </div>
       <div class="rv">
         <dl class="lead">
           <div><dt>الإدارة</dt><dd>المديرة: أ. شريفة الصقر</dd></div>
-          <div><dt>المديرة المساعدة</dt><dd>أ. إيمان عبدالوهاب</dd></div>
+          <div><dt>المديرتان المساعدتان</dt><dd>أ. إيمان عبدالوهاب<br>أ. معالي</dd></div>
           <div><dt>إعداد وتطوير</dt><dd>أ. بروج م. شعيب</dd></div>
         </dl>
         <dl class="contact">
@@ -362,7 +362,6 @@ button,input{font:inherit;color:inherit}
     </div>
     <div class="f-bottom">
       <span>بوابة ثانوية سلوى — نظام المسارات · العام الدراسي 2026/2027</span>
-      <span>إعداد وتطوير: <b>أ. بروج م. شعيب</b></span>
     </div>
   </div>
 </footer>
@@ -376,17 +375,17 @@ var BOOKS=[
  {n:4,t:'العلوم المتكاملة',s:'العلوم المتكاملة',c:'SC101 · SC102',g:'sci',u:'https://masarat-salwa.github.io/int-science-g10-salwa/',d:'تجارب ومحاكاة وألعاب.',p:['#0D2526','#215456']},
  {n:5,t:'دولة الكويت المسيرة والكيان',s:'الجغرافيا',c:'SS101 · SS102',g:'ss',u:'https://masarat-salwa.github.io/geo-kuwait-g10-salwa/',d:'جغرافيا وتاريخ الكويت تفاعلياً.',p:['#2E2112','#6B5129']},
  {n:6,t:'الاستكشاف 1: الإنساني والاجتماعي',s:'الاستكشاف',c:'EX101',g:'sci',u:'https://masarat-salwa.github.io/ex101-human-social-salwa/',d:'استكشاف يجمع العلوم والاجتماعيات والفنون.',p:['#2E1020','#62223F']},
- {n:7,t:'الثقافة المرورية',s:'الثقافة المرورية',c:'EL101 · EL102',g:'el',u:'https://masarat-salwa.github.io/traffic-culture/',d:'قواعد وإشارات السلامة على الطريق.',p:['#262016','#5E4C2C']},
- {n:9,t:'التصميم الداخلي',s:'التصميم الداخلي',c:'EL101 · EL102',g:'el',u:'https://masarat-salwa.github.io/interior-design-salwa/',d:'أساسيات التصميم والألوان والمساحات.',p:['#16182C','#353B63']},
- {n:10,t:'الكرة الطائرة',s:'التربية البدنية',c:'PE101 · PE102',g:'pe',u:'https://masarat-salwa.github.io/pe-g10-salwa/',d:'مهارات وقواعد وتدريب.',p:['#331410','#6E2E1E']},
- {n:11,t:'Bonjour la France',s:'اللغة الفرنسية',c:'EL101 · EL102',g:'el',u:'https://masarat-salwa.github.io/bonjour-france/',d:'فرنسية للمبتدئين بصوتيات وألعاب.',p:['#0F1A30','#253F6A'],lat:1},
- {n:12,t:'آلة البيانو · مبتدئ',s:'الموسيقى',c:'EL101 · EL102',g:'el',u:'https://masarat-salwa.github.io/music-mus101/',d:'نوتات وإيقاعات للمبتدئين.',p:['#121214','#3A3630']},
- {n:13,t:'أهلاً بك في بيت الإدارة',s:'إدارة المنزل',c:'EL101 · EL102',g:'el',u:'https://masarat-salwa.github.io/home-management/',d:'إدارة المنزل تفاعلياً.',p:['#122318','#2E5136']},
- {n:14,t:'الرياضيات',s:'الرياضيات',c:'MA101 · MA102',g:'sci',u:'https://masarat-salwa.github.io/math-g10-salwa/',d:'جبر ومصفوفات ومتتاليات تفاعلياً.',p:['#0F1D36','#2B4A82']},
- {n:15,t:'الحوسبة الرقمية 1',s:'الحاسوب',c:'DC101',g:'sci',u:'https://masarat-salwa.github.io/digital-computing-g10-salwa/',d:'دروس تفاعلية ومختبر افتراضي وألعاب وبنك أسئلة.',p:['#14163A','#33378A']},
- {n:17,t:'فن التصميم – مبتدئ',s:'التربية الفنية',c:'ART 101',g:'el',u:'https://masarat-salwa.github.io/art-g10-salwa/',d:'التربية الفنية ART 101: دروس الكتاب الرسمي واستوديوهات تصميم تفاعلية وعارض الكتاب.',p:['#2A1245','#5B21B6']},
-{n:18,t:'الاستكشاف 2: العلمي والتقني',s:'الاستكشاف',c:'EX102',g:'sci',u:'https://masarat-salwa.github.io/ex102-science-tech-salwa/',d:'الاستكشاف 2: العلمي والتقني EX102 — دروس الكتاب الرسمي ومختبرات ومحاكاة تفاعلية وعارض الكتاب.',p:['#0B2233','#1D4E70']},
-{n:19,t:'الحصة المرنة – Flex',s:'الحصة المرنة',c:'FLEX',g:'el',u:'https://masarat-salwa.github.io/flex-salwa/',d:'الحصة المرنة (Flex) — 100 حصة إبداعية 45 دقيقة: مسابقات وقصص متشعبة ودورات ومناظرات وهل تعلم وسينما فليكس، مع بوربوينت وتحضير ومفاتيح لكل حصة.',p:['#3A1E12','#8A3E1E']}
+ {n:7,t:'الثقافة المرورية',s:'الثقافة المرورية',c:'TRF101',g:'el',u:'https://masarat-salwa.github.io/traffic-culture/',d:'قواعد وإشارات السلامة على الطريق.',p:['#262016','#5E4C2C']},
+ {n:8,t:'التصميم الداخلي',s:'التصميم الداخلي',c:'DES101',g:'el',u:'https://masarat-salwa.github.io/interior-design-salwa/',d:'أساسيات التصميم والألوان والمساحات.',p:['#16182C','#353B63']},
+ {n:9,t:'الكرة الطائرة',s:'التربية البدنية',c:'PE101',g:'pe',u:'https://masarat-salwa.github.io/pe-g10-salwa/',d:'مهارات وقواعد وتدريب.',p:['#331410','#6E2E1E']},
+ {n:10,t:'Bonjour la France',s:'اللغة الفرنسية',c:'FRE101',g:'el',u:'https://masarat-salwa.github.io/bonjour-france/',d:'فرنسية للمبتدئين بصوتيات وألعاب.',p:['#0F1A30','#253F6A'],lat:1},
+ {n:11,t:'آلة البيانو · مبتدئ',s:'الموسيقى',c:'MUS101',g:'el',u:'https://masarat-salwa.github.io/music-mus101/',d:'نوتات وإيقاعات للمبتدئين.',p:['#121214','#3A3630']},
+ {n:12,t:'أهلاً بك في بيت الإدارة',s:'إدارة المنزل',c:'HOS101',g:'el',u:'https://masarat-salwa.github.io/home-management/',d:'إدارة المنزل تفاعلياً.',p:['#122318','#2E5136']},
+ {n:13,t:'الرياضيات',s:'الرياضيات',c:'MA101 · MA102',g:'sci',u:'https://masarat-salwa.github.io/math-g10-salwa/',d:'جبر ومصفوفات ومتتاليات تفاعلياً.',p:['#0F1D36','#2B4A82']},
+ {n:14,t:'الحوسبة الرقمية 1',s:'الحاسوب',c:'DC101',g:'sci',u:'https://masarat-salwa.github.io/digital-computing-g10-salwa/',d:'دروس تفاعلية ومختبر افتراضي وألعاب وبنك أسئلة.',p:['#14163A','#33378A']},
+ {n:15,t:'فن التصميم – مبتدئ',s:'التربية الفنية',c:'ART 101',g:'el',u:'https://masarat-salwa.github.io/art-g10-salwa/',d:'التربية الفنية ART 101: دروس الكتاب الرسمي واستوديوهات تصميم تفاعلية وعارض الكتاب.',p:['#2A1245','#5B21B6']},
+{n:16,t:'الاستكشاف 2: العلمي والتقني',s:'الاستكشاف',c:'EX102',g:'sci',u:'https://masarat-salwa.github.io/ex102-science-tech-salwa/',d:'الاستكشاف 2: العلمي والتقني EX102 — دروس الكتاب الرسمي ومختبرات ومحاكاة تفاعلية وعارض الكتاب.',p:['#0B2233','#1D4E70']},
+{n:17,t:'الحصة المرنة – Flex',s:'الحصة المرنة',c:'FLEX',g:'el',u:'https://masarat-salwa.github.io/flex-salwa/',d:'الحصة المرنة (Flex) — 100 حصة إبداعية 45 دقيقة: مسابقات وقصص متشعبة ودورات ومناظرات وهل تعلم وسينما فليكس، مع بوربوينت وتحضير ومفاتيح لكل حصة.',p:['#3A1E12','#8A3E1E']}
 ];
 var SOON=[];
 var GROUPS=[['all','الكل'],['qi','الدراسات الإسلامية'],['lang','اللغات'],['sci','العلوم والاستكشاف'],['ss','الدراسات الاجتماعية'],['pe','التربية البدنية'],['el','الاختيار الحر']];
@@ -402,7 +401,27 @@ var TRACKS=[
 ];
 function pad(n){return (n<10?'0':'')+n}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function norm(s){return String(s).toLowerCase().replace(/[\u064B-\u065F\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/\s+/g,' ').trim()}
+var KW={
+ 'quran-g10-salwa/':'قران قرآن اسلام اسلاميه اسلاميات تلاوه تجويد QI',
+ 'arabic-ar101/':'عربي عربيه لغتي AR',
+ 'english-en101/':'انجليزي انجليزيه انقلش english',
+ 'int-science-g10-salwa/':'علوم علم احياء فيزياء كيمياء science',
+ 'geo-kuwait-g10-salwa/':'اجتماعيات اجتماعيه اجتماعي تاريخ كويت جغرافيا',
+ 'ex101-human-social-salwa/':'استكشاف انساني اجتماعي',
+ 'traffic-culture/':'مرور مروريه مروري اشارات TR TRF اختياري',
+ 'interior-design-salwa/':'ديكور ديكورات تصميم داخلي DES اختياري',
+ 'pe-g10-salwa/':'رياضه بدني بدنيه طائره كره PE',
+ 'bonjour-france/':'فرنسي فرنسيه فرنسا french francais FRE اختياري',
+ 'music-mus101/':'موسيقي بيانو MUS اختياري',
+ 'home-management/':'اداره منزل منزليه اقتصاد منزلي HOS اختياري',
+ 'math-g10-salwa/':'رياضيات حساب جبر math',
+ 'digital-computing-g10-salwa/':'حاسوب حاسب حوسبه كمبيوتر برمجه DC',
+ 'art-g10-salwa/':'فن فنون فنيه رسم ART اختياري',
+ 'ex102-science-tech-salwa/':'استكشاف علمي تقني',
+ 'flex-salwa/':'فليكس فلكس flex مرنه مرن الحصه المرنه ذكاء اصطناعي AI حصص'
+};
+function kw(b){for(var k in KW){if(b.u.indexOf('/'+k)>-1)return KW[k]}return ''}
+function norm(s){return String(s).toLowerCase().replace(/[\u0660-\u0669]/g,function(d){return String(d.charCodeAt(0)-0x0660)}).replace(/[\u06F0-\u06F9]/g,function(d){return String(d.charCodeAt(0)-0x06F0)}).replace(/[\u064B-\u065F\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/\s+/g,' ').trim()}
 function card(b,soon){
   var inner='<span class="spine"></span><span class="sheen"></span><span class="frame"></span><div class="inner">'+
    '<div class="top"><span class="code">'+esc(b.c)+'</span><span class="subj">'+esc(b.s)+'</span></div>'+
@@ -411,12 +430,12 @@ function card(b,soon){
    (soon?'<p>قيد التجهيز.</p>':'<p>'+esc(b.d)+'</p>')+
    '<span class="open">'+(soon?'<span>قريباً</span><span>—</span>':'<span>افتح الكتاب</span><span class="ar" aria-hidden="true">↗</span>')+'</span></div>';
   if(soon) return '<div class="book soon rv" aria-label="'+esc(b.t)+' — قريباً">'+inner+'</div>';
-  return '<a class="book rv" href="'+b.u+'" target="_blank" rel="noopener" style="--c1:'+b.p[0]+';--c2:'+b.p[1]+'" aria-label="افتح كتاب '+esc(b.t)+' — '+esc(b.s)+'">'+inner+'</a>';
+  return '<a class="book rv" href="'+b.u+'" style="--c1:'+b.p[0]+';--c2:'+b.p[1]+'" aria-label="افتح كتاب '+esc(b.t)+' — '+esc(b.s)+'">'+inner+'</a>';
 }
 var state={g:'all',q:''};
 var grid=document.getElementById('grid'),soonGrid=document.getElementById('soonGrid'),pills=document.getElementById('pills'),q=document.getElementById('q');
 pills.innerHTML=GROUPS.map(function(g){var c=g[0]==='all'?BOOKS.length:BOOKS.filter(function(b){return b.g===g[0]}).length;return '<button class="pill" type="button" data-g="'+g[0]+'" aria-pressed="'+(g[0]==='all')+'">'+g[1]+'<span class="c">'+c+'</span></button>'}).join('');
-function match(b){var hay=norm(b.t+' '+b.s+' '+b.c+' '+b.c.replace(/ · /g,' ')+' '+(b.d||''));return (state.g==='all'||b.g===state.g)&&(!state.q||hay.indexOf(norm(state.q))>-1)}
+function match(b){var hay=norm(b.t+' '+b.s+' '+b.c+' '+b.c.replace(/ · /g,' ')+' '+b.c.replace(/\s+/g,'')+' '+(b.d||'')+' '+kw(b));var qq=norm(state.q);return (state.g==='all'||b.g===state.g)&&(!qq||qq.split(' ').every(function(w){return hay.indexOf(w)>-1}))}
 function render(){
   var L=BOOKS.filter(match),S=SOON.filter(match);
   grid.innerHTML=L.map(function(b){return card(b,0)}).join('');
