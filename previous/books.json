@@ -159,6 +159,16 @@
    "description": "كتاب فن التصميم – مبتدئ ART 101 التفاعلي: دروس الكتاب الرسمي واستوديوهات تصميم تفاعلية وأنشطة وعارض الكتاب، ويعمل دون إنترنت.",
    "status": "published",
    "course": "elective"
+  },
+  {
+   "title": "الحصة المرنة – Flex",
+   "subject": "الحصة المرنة",
+   "grade": "10",
+   "link": "https://masarat-salwa.github.io/flex-salwa/",
+   "image": "flex.jpg",
+   "description": "الحصة المرنة (Flex) — 100 حصة إبداعية 45 دقيقة: مسابقات وقصص متشعبة ودورات ومناظرات وهل تعلم وسينما فليكس، مع بوربوينت وتحضير ومفاتيح لكل حصة.",
+   "status": "published",
+   "course": "exploration"
   }
  ]
 }
