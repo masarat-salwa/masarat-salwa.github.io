@@ -225,10 +225,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 <article class="cell" data-g="el" data-s="الحصة المرنة – Flex الحصة المرنة FLEX الحصة المرنة (Flex) — 100 حصة إبداعية 45 دقيقة: مسابقات وقصص متشعبة ودورات ومناظرات وهل تعلم وسينما فليكس، مع بوربوينت وتحضير ومفاتيح لكل حصة."><div class="c-top"><span>FLEX</span><span>الحصة المرنة</span></div><span class="c-num">19</span><h3>الحصة المرنة – Flex</h3><p>الحصة المرنة (Flex) — 100 حصة إبداعية 45 دقيقة: مسابقات وقصص متشعبة ودورات ومناظرات وهل تعلم وسينما فليكس، مع بوربوينت وتحضير ومفاتيح لكل حصة.</p><a class="pill open" href="https://masarat-salwa.github.io/flex-salwa/" target="_blank" rel="noopener" aria-label="افتح الكتاب: الحصة المرنة – Flex">افتح الكتاب ↗</a></article>
  </div>
  <p class="none" id="none">لا توجد كتب مطابقة لبحثك.</p>
- <div class="soonh" id="soon">قريباً — كتب قيد التجهيز</div>
- <div class="soon">
-<div class="s-cell"><span class="s-num">16</span><div><h3>الاستكشاف 2: العلمي والتقني</h3><p>الاستكشاف · EX101 · EX102</p></div><span class="tag">قريباً</span></div>
- </div>
 </section>
 
 <section class="band b1" id="tracks" aria-labelledby="trT">
@@ -305,7 +301,7 @@ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es
 var cells=[].slice.call(document.querySelectorAll('.cell')),fb=[].slice.call(document.querySelectorAll('.f')),q=document.getElementById('q'),cur='all';
 cells.forEach(function(c){c._s=norm(c.dataset.s)});
 function apply(){var t=norm(q.value),n=0;cells.forEach(function(c){var ok=(cur==='all'||c.dataset.g===cur)&&(!t||c._s.indexOf(t)>-1);c.hidden=!ok;if(ok)n++});
- document.getElementById('count').textContent=n+' '+(n>2&&n<11?'كتب تفاعلية متاحة':'كتاباً تفاعلياً متاحاً')+' · 1 قريباً';
+ document.getElementById('count').textContent=n+' '+(n>2&&n<11?'كتب تفاعلية متاحة':'كتاباً تفاعلياً متاحاً');
  document.getElementById('none').style.display=n?'none':'block'}
 fb.forEach(function(b){b.onclick=function(){cur=b.dataset.f;fb.forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});apply()}});
 q.addEventListener('input',apply);apply();

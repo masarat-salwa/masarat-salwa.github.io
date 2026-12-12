@@ -478,9 +478,7 @@ var BOOKS=[
 {n:18,t:'الاستكشاف 2: العلمي والتقني',s:'الاستكشاف',c:'EX102',g:'sci',u:'https://masarat-salwa.github.io/ex102-science-tech-salwa/',d:'الاستكشاف 2: العلمي والتقني EX102 — دروس الكتاب الرسمي ومختبرات ومحاكاة تفاعلية وعارض الكتاب.',p:['#E7F0F7','#C8DCEB','#1E4F7A']},
 {n:19,t:'الحصة المرنة – Flex',s:'الحصة المرنة',c:'FLEX',g:'el',u:'https://masarat-salwa.github.io/flex-salwa/',d:'الحصة المرنة (Flex) — 100 حصة إبداعية 45 دقيقة: مسابقات وقصص متشعبة ودورات ومناظرات وهل تعلم وسينما فليكس، مع بوربوينت وتحضير ومفاتيح لكل حصة.',p:['#FDEBDD','#F6C9A8','#B4532A']}
 ];
-var SOON=[
- {n:16,t:'الاستكشاف 2: العلمي والتقني',s:'الاستكشاف',c:'EX101 · EX102',g:'sci'}
-];
+var SOON=[];
 var GROUPS=[['all','الكل'],['qi','الدراسات الإسلامية'],['lang','اللغات'],['sci','العلوم والاستكشاف'],['ss','الدراسات الاجتماعية'],['pe','التربية البدنية'],['el','الاختيار الحر']];
 var TRACKS=[
  ['مسار الرياضيات','الهندسة والرياضيات والعلوم الاكتوارية والاقتصاد الكمي.'],
@@ -513,7 +511,7 @@ function render(){
   var L=BOOKS.filter(match),S=SOON.filter(match);
   grid.innerHTML=L.map(function(b){return card(b,0)}).join('');
   soonGrid.innerHTML=S.map(function(b){return card(b,1)}).join('');
-  document.getElementById('soonHead').style.display=S.length?'':'none';
+  document.getElementById('soonHead').style.display=S.length?'':'none';soonGrid.style.display=S.length?'':'none';
   document.getElementById('empty').style.display=(L.length||S.length)?'none':'block';
   document.getElementById('count').innerHTML='<b>'+L.length+'</b> '+(L.length>2&&L.length<11?'كتب تفاعلية متاحة':'كتاباً تفاعلياً متاحاً')+(S.length?' · '+S.length+' قريباً':'');
   bindTilt();observe();
