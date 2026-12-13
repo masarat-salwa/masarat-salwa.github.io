@@ -1,0 +1,1432 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>اللائحة التنظيمية لنظام المسارات — دليل المتعلم | بوابة ثانوية سلوى</title>
+<meta name="description" content="اللائحة التنظيمية الشاملة لنظام المسارات: القبول، تحديد المسار، الغياب والحرمان، التخرج، والتيسيرات — دليل المتعلم في ثانوية سلوى - نظام المسارات.">
+<link rel="canonical" href="https://masarat-salwa.github.io/regulation.html">
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ivory:#FBF6EC; --paper:#FFFDF8; --ink:#241423; --ink2:#4A3A44;
+    --pink:#A4134F; --pink-deep:#6E0B36; --pink-bright:#D81B6A;
+    --gold:#B98A2F; --gold-pale:#F4EAD2; --line:#E9DCC4;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--ivory);color:var(--ink);
+    font-family:"Cairo",system-ui,sans-serif;font-size:16.5px;line-height:1.85;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+    overflow-x:hidden;
+  }
+  h1,h2,h3{font-family:"Amiri",serif;margin:0}
+  button{font-family:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  ::selection{background:var(--pink);color:#fff}
+
+  .preview-bar{
+    position:sticky;top:0;z-index:60;background:#150A14;color:#F7EDD8;
+    padding:11px 16px;display:flex;align-items:center;justify-content:center;gap:10px;
+    text-align:center;font-weight:700;font-size:15px;line-height:1.6;
+    box-shadow:0 4px 24px rgba(21,10,20,.35);
+  }
+  .preview-bar .dot{flex:none;width:9px;height:9px;border-radius:50%;background:#E9B949;
+    box-shadow:0 0 0 4px rgba(233,185,73,.22);animation:pulse 2.2s ease-in-out infinite}
+  .preview-bar b{color:#F0D08A}
+  @keyframes pulse{0%,100%{box-shadow:0 0 0 3px rgba(233,185,73,.25)}50%{box-shadow:0 0 0 7px rgba(233,185,73,.08)}}
+
+  .hero{
+    position:relative;overflow:hidden;color:#FBF3E2;
+    background:
+      radial-gradient(900px 480px at 85% -10%,rgba(216,27,106,.34),transparent 60%),
+      radial-gradient(760px 460px at 8% 110%,rgba(185,138,47,.28),transparent 60%),
+      linear-gradient(165deg,#2C1229 0%,#1D0E1C 55%,#150A14 100%);
+    padding:64px 20px 0;text-align:center;
+  }
+  .hero-path{position:absolute;inset:0;width:100%;height:100%;opacity:.55;pointer-events:none}
+  .hero-path .flow{stroke-dasharray:3 14;animation:flow 26s linear infinite}
+  @keyframes flow{to{stroke-dashoffset:-680}}
+  .hero-inner{position:relative;max-width:880px;margin:0 auto}
+  .place-pill{
+    display:inline-block;font-size:13px;font-weight:800;color:#F0D08A;
+    border:1px solid rgba(240,208,138,.45);border-radius:999px;padding:3px 16px;
+    background:rgba(240,208,138,.08);line-height:1.9;
+  }
+  .hero h1{margin-top:22px;font-size:clamp(38px,8.6vw,74px);font-weight:700;line-height:1.35;text-wrap:balance}
+  .hero h1 .grad{
+    background:linear-gradient(92deg,#F0D08A,#E9B949 38%,#F27CA7 78%,#D81B6A);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero .lede{max-width:700px;margin:20px auto 0;color:#EADFCB;font-size:17px;line-height:2.05}
+  .hero-notice{
+    max-width:680px;margin:28px auto 0;text-align:start;
+    background:rgba(251,246,236,.07);border:1px solid rgba(240,208,138,.35);
+    border-radius:18px;padding:16px 20px;display:flex;gap:14px;align-items:flex-start;
+  }
+  .hero-notice .badge{flex:none;margin-top:3px;font-size:12.5px;font-weight:900;color:#2C1229;
+    background:linear-gradient(120deg,#F0D08A,#E9B949);border-radius:999px;padding:2px 12px;white-space:nowrap;line-height:1.8}
+  .hero-notice p{margin:0;font-size:15px;line-height:1.95;color:#F3E9D4}
+  .hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+  .cta{
+    display:inline-flex;align-items:center;gap:9px;text-decoration:none;
+    font-weight:900;font-size:16px;border-radius:999px;padding:12px 28px;line-height:1.7;
+    transition:transform .25s ease,box-shadow .25s ease;
+  }
+  .cta:active{transform:scale(.97)}
+  .cta-main{color:#fff;background:linear-gradient(120deg,var(--pink-bright),var(--pink-deep));
+    box-shadow:0 12px 34px rgba(216,27,106,.45)}
+  .cta-ghost{color:#F0D08A;border:1.5px solid rgba(240,208,138,.55);background:rgba(240,208,138,.06)}
+  .cta svg{width:18px;height:18px}
+  .hero-stations{
+    position:relative;max-width:980px;margin:52px auto 0;padding:0 4px 34px;
+    display:flex;justify-content:space-between;align-items:flex-start;
+  }
+  .hero-stations::before{
+    content:"";position:absolute;top:9px;right:4%;left:4%;height:2px;
+    background:linear-gradient(90deg,transparent,rgba(240,208,138,.65),rgba(216,27,106,.75),rgba(240,208,138,.65),transparent);
+  }
+  .hs{position:relative;flex:1;text-align:center;min-width:0}
+  .hs i{
+    display:block;width:18px;height:18px;margin:0 auto;border-radius:50%;
+    background:#2C1229;border:2px solid #E9B949;
+    box-shadow:0 0 14px rgba(233,185,73,.75),inset 0 0 6px rgba(233,185,73,.6);
+    animation:twinkle 3.4s ease-in-out infinite;
+  }
+  .hs:nth-child(2n) i{border-color:#F27CA7;box-shadow:0 0 14px rgba(216,27,106,.8),inset 0 0 6px rgba(216,27,106,.6);animation-delay:.7s}
+  .hs:nth-child(3n) i{animation-delay:1.4s}
+  @keyframes twinkle{0%,100%{transform:scale(1)}50%{transform:scale(1.28)}}
+  .hs span{display:block;margin-top:9px;font-size:11.5px;font-weight:800;color:#DCC9A8;line-height:1.55;padding:0 2px}
+  @media(max-width:640px){.hs span{display:none}.hs i{width:14px;height:14px}}
+
+  .numbers{max-width:1080px;margin:0 auto;padding:58px 18px 8px}
+  .numbers-head{text-align:center;max-width:640px;margin:0 auto 34px}
+  .numbers-head h2{font-size:clamp(27px,5.6vw,40px);line-height:1.5}
+  .numbers-head h2 .pink{color:var(--pink)}
+  .numbers-head p{margin:10px 0 0;color:var(--ink2);font-size:15.5px;line-height:1.95}
+  .num-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(min-width:820px){.num-grid{grid-template-columns:repeat(4,1fr);gap:18px}}
+  .num-card{
+    position:relative;overflow:hidden;background:var(--paper);border:1px solid var(--line);
+    border-radius:22px;padding:26px 16px 20px;text-align:center;
+    box-shadow:0 14px 36px rgba(110,11,54,.06);
+  }
+  .num-card::before{content:"";position:absolute;inset-inline:0;top:0;height:4px;
+    background:linear-gradient(90deg,var(--gold),var(--pink-bright))}
+  .num-big{
+    font-family:"Amiri",serif;font-weight:700;line-height:1.05;
+    font-size:clamp(58px,11vw,92px);
+    background:linear-gradient(160deg,var(--pink-deep),var(--pink-bright) 55%,var(--gold));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .num-label{font-weight:900;font-size:16.5px;margin-top:4px;line-height:1.7}
+  .num-sub{color:var(--ink2);font-size:13.5px;font-weight:600;line-height:1.8;margin-top:2px}
+  .ref{
+    display:inline-block;vertical-align:baseline;font-size:12px;font-weight:900;color:var(--pink-deep);
+    background:#FBEAF2;border:1px solid #F3CBDC;border-radius:7px;padding:0 8px;
+    margin-inline-start:4px;line-height:1.75;white-space:nowrap;
+  }
+  .num-card .ref{margin:8px 0 0;background:var(--gold-pale);border-color:var(--line);color:#7C5A1E}
+
+  .search-zone{max-width:820px;margin:0 auto;padding:52px 18px 6px;text-align:center}
+  .search-zone h2{font-size:clamp(26px,5.4vw,38px);line-height:1.5}
+  .search-zone h2 .pink{color:var(--pink)}
+  .search-zone>p{margin:8px auto 0;color:var(--ink2);font-size:15.5px;max-width:560px;line-height:1.95}
+  .search-box{
+    margin:24px auto 0;display:flex;align-items:center;gap:10px;
+    background:var(--paper);border:2px solid var(--line);border-radius:999px;
+    padding:6px 20px 6px 8px;box-shadow:0 16px 40px rgba(110,11,54,.09);
+    transition:border-color .25s ease,box-shadow .25s ease;
+  }
+  .search-box:focus-within{border-color:var(--pink-bright);box-shadow:0 16px 44px rgba(216,27,106,.18)}
+  .search-box svg{flex:none;width:21px;height:21px;color:var(--pink)}
+  .search-box input{
+    flex:1;min-width:0;border:0;outline:0;background:none;font-family:inherit;
+    font-size:17px;font-weight:700;color:var(--ink);line-height:1.8;
+  }
+  .search-box input::placeholder{color:#A68F97;font-weight:600}
+  .search-clear{
+    flex:none;border:0;border-radius:999px;background:var(--gold-pale);color:#7C5A1E;
+    font-weight:900;font-size:13.5px;padding:7px 16px;line-height:1.7;display:none;
+  }
+  .search-box.has-q .search-clear{display:block}
+  .search-status{margin:14px 0 0;font-size:14px;font-weight:800;color:#8A6D3B;min-height:26px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:6px}
+  .chip{
+    border:1.5px solid var(--line);background:var(--paper);color:var(--ink2);
+    border-radius:999px;padding:5px 16px;font-size:14px;font-weight:800;line-height:1.8;
+    transition:all .2s ease;
+  }
+  .chip:active{transform:scale(.96)}
+  .chip.on{background:var(--pink);border-color:var(--pink);color:#fff}
+
+  .journey{max-width:1060px;margin:0 auto;padding:30px 18px 30px;position:relative}
+  .path-track{
+    position:absolute;top:40px;bottom:60px;inset-inline-start:41px;width:4px;border-radius:4px;
+    background:repeating-linear-gradient(180deg,#E3D2AC 0 8px,transparent 8px 16px);
+  }
+  .path-fill{
+    position:absolute;top:0;right:0;left:0;height:0%;border-radius:4px;
+    background:linear-gradient(180deg,var(--gold),var(--pink-bright),var(--pink-deep));
+    box-shadow:0 0 16px rgba(216,27,106,.55);
+  }
+  .station{position:relative;padding-inline-start:72px;margin-bottom:34px}
+  .station.hidden{display:none}
+  .node{
+    position:absolute;inset-inline-start:8px;top:26px;width:52px;height:52px;border-radius:50%;
+    display:grid;place-items:center;z-index:2;
+    font-family:"Amiri",serif;font-size:24px;font-weight:700;color:#8A6D3B;
+    background:var(--ivory);border:2.5px solid #DCC48E;
+    transition:all .5s ease;
+  }
+  .station.lit .node{
+    color:#fff;border-color:transparent;
+    background:radial-gradient(circle at 32% 28%,#F27CA7,var(--pink) 58%,var(--pink-deep));
+    box-shadow:0 0 0 6px rgba(216,27,106,.14),0 0 30px rgba(216,27,106,.55);
+  }
+  .station-card{
+    background:var(--paper);border:1px solid var(--line);border-radius:24px;
+    padding:24px 22px 20px;box-shadow:0 16px 42px rgba(110,11,54,.06);
+    transition:border-color .4s ease,box-shadow .4s ease;
+  }
+  .station.lit .station-card{border-color:#EBC3D4;box-shadow:0 22px 54px rgba(164,19,79,.13)}
+  .st-top{display:flex;align-items:flex-start;gap:12px;flex-wrap:wrap}
+  .st-kicker{font-size:13px;font-weight:900;color:var(--gold);line-height:1.8}
+  .station-card h3{font-size:clamp(23px,4.8vw,30px);line-height:1.5;flex:1;min-width:200px}
+  .mats{
+    flex:none;font-size:12.5px;font-weight:900;color:#7C5A1E;background:var(--gold-pale);
+    border:1px solid var(--line);border-radius:999px;padding:2px 13px;line-height:1.9;margin-top:6px;
+  }
+  ul.focus{margin:14px 0 0;padding:0;list-style:none}
+  ul.focus li{
+    position:relative;padding-inline-start:24px;margin-bottom:9px;
+    font-size:16px;line-height:1.95;color:#33222E;font-weight:600;
+  }
+  ul.focus li::before{
+    content:"";position:absolute;inset-inline-start:3px;top:13px;width:8px;height:8px;
+    background:linear-gradient(135deg,var(--gold),var(--pink-bright));transform:rotate(45deg);
+  }
+  .read-btn{
+    margin-top:16px;display:inline-flex;align-items:center;gap:9px;
+    border:0;border-radius:999px;padding:10px 24px;line-height:1.7;
+    font-weight:900;font-size:15.5px;color:#fff;
+    background:linear-gradient(120deg,var(--pink),var(--pink-deep));
+    box-shadow:0 10px 26px rgba(164,19,79,.32);transition:transform .2s ease;
+  }
+  .read-btn:active{transform:scale(.97)}
+  .read-btn svg{width:16px;height:16px;transition:transform .35s ease}
+  .station.open .read-btn svg{transform:rotate(180deg)}
+  .panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s cubic-bezier(.4,0,.2,1)}
+  .station.open .panel,.q.open .panel{grid-template-rows:1fr}
+  .panel-inner{overflow:hidden;min-height:0}
+  .panel-body{border-top:1px dashed #E3D2AC;margin-top:18px;padding-top:6px}
+  .subhead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:20px 0 8px}
+  .subhead h4{font-family:"Amiri",serif;font-size:20px;margin:0;color:var(--pink-deep);line-height:1.6}
+  .subhead .mats{margin-top:0;font-size:11.5px;padding:0 10px}
+  ul.points{margin:0;padding:0;list-style:none}
+  ul.points li{position:relative;padding-inline-start:22px;margin-bottom:8px;
+    color:#3A2A34;font-size:15.5px;line-height:1.95}
+  ul.points li::before{content:"";position:absolute;inset-inline-start:2px;top:13px;
+    width:7px;height:7px;border-radius:50%;background:var(--gold)}
+  ol.points{margin:0;padding-inline-start:26px}
+  ol.points li{margin-bottom:8px;color:#3A2A34;font-size:15.5px;line-height:1.95}
+  ol.points li::marker{color:var(--pink);font-weight:900}
+  .rows{border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:6px 0 4px}
+  .row{display:flex;gap:12px;align-items:baseline;padding:10px 16px;background:#FFFDF8;
+    border-bottom:1px solid #F0E4CB;font-size:15px;line-height:1.9}
+  .row:last-child{border-bottom:0}
+  .row:nth-child(even){background:#FBF3E0}
+  .row .r-main{flex:1;min-width:0}
+  .row .r-val{flex:none;font-weight:900;color:var(--pink-deep);white-space:nowrap}
+  .track-names{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+  .track-names span{background:#FBEAF2;border:1px solid #F0C9DA;color:var(--pink-deep);
+    font-weight:800;font-size:14px;border-radius:999px;padding:3px 15px;line-height:1.85}
+  .no-results{display:none;text-align:center;padding:44px 20px;color:var(--ink2)}
+  .no-results.show{display:block}
+  .no-results .big{font-family:"Amiri",serif;font-size:26px;color:var(--pink-deep);margin-bottom:6px}
+  @media(min-width:900px){
+    .path-track{inset-inline-start:auto;left:calc(50% - 2px)}
+    .station{padding-inline-start:0;margin-bottom:52px}
+    .station-card{width:calc(50% - 56px)}
+    .station:nth-child(even) .station-card{margin-inline-start:auto}
+    .node{inset-inline-start:auto;left:50%;transform:translateX(-50%);top:34px}
+  }
+
+  .sim{
+    margin-top:44px;color:#FBF3E2;position:relative;overflow:hidden;
+    background:
+      radial-gradient(820px 420px at 90% -6%,rgba(216,27,106,.30),transparent 60%),
+      radial-gradient(700px 420px at 4% 108%,rgba(185,138,47,.24),transparent 60%),
+      linear-gradient(170deg,#2C1229,#180B17 70%);
+    padding:64px 18px 70px;
+  }
+  .sim-inner{max-width:920px;margin:0 auto;position:relative}
+  .sim h2{font-size:clamp(30px,6.4vw,46px);text-align:center;line-height:1.5}
+  .sim h2 .grad{background:linear-gradient(92deg,#F0D08A,#F27CA7);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .sim .sim-lede{text-align:center;color:#EADFCB;max-width:640px;margin:14px auto 0;font-size:16px;line-height:2}
+  .sim .ref{background:rgba(240,208,138,.14);border-color:rgba(240,208,138,.4);color:#F0D08A}
+  .vessels{display:grid;grid-template-columns:1fr;gap:12px;margin-top:36px}
+  @media(min-width:760px){.vessels{grid-template-columns:repeat(3,1fr)}}
+  .vessel{
+    text-align:start;border:1.5px solid rgba(240,208,138,.28);border-radius:20px;
+    background:rgba(251,246,236,.05);color:#FBF3E2;padding:18px 20px;line-height:1.8;
+    transition:all .3s ease;
+  }
+  .vessel .v-name{display:block;font-family:"Amiri",serif;font-size:21px;font-weight:700;line-height:1.55}
+  .vessel .v-range{display:block;font-size:13.5px;font-weight:800;color:#DCC9A8;margin-top:3px}
+  .vessel.on{
+    border-color:#F27CA7;background:linear-gradient(150deg,rgba(216,27,106,.30),rgba(216,27,106,.10));
+    box-shadow:0 0 34px rgba(216,27,106,.35);
+  }
+  .vessel.on .v-range{color:#F6C6DA}
+  .sim-stage{
+    margin-top:22px;background:rgba(251,246,236,.06);border:1px solid rgba(240,208,138,.25);
+    border-radius:26px;padding:28px 22px 24px;
+  }
+  .sim-top{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .sim-pct{font-family:"Amiri",serif;font-weight:700;line-height:1;font-size:clamp(64px,14vw,104px);
+    background:linear-gradient(160deg,#F0D08A,#F27CA7 70%,#D81B6A);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .sim-pct small{font-size:.42em}
+  .sim-verdict{text-align:end;max-width:340px}
+  .sim-verdict .v-title{font-family:"Amiri",serif;font-size:clamp(24px,5vw,32px);font-weight:700;line-height:1.5}
+  .sim-verdict .v-note{font-size:14.5px;color:#EADFCB;line-height:1.9;margin-top:4px}
+  .gauge{position:relative;height:18px;border-radius:999px;margin:40px 6px 8px;background:rgba(251,246,236,.13)}
+  .gauge-fill{position:absolute;top:0;bottom:0;inset-inline-start:0;width:0%;border-radius:999px;
+    background:linear-gradient(90deg,#E9B949,#F27CA7,#D81B6A);
+    box-shadow:0 0 22px rgba(216,27,106,.65);transition:width .18s ease}
+  .mark{position:absolute;top:-7px;width:3px;height:32px;border-radius:3px;background:#F0D08A;
+    transform:translateX(50%);box-shadow:0 0 10px rgba(240,208,138,.8)}
+  .mark span{position:absolute;top:-30px;right:50%;transform:translateX(50%);
+    font-size:12.5px;font-weight:900;color:#F0D08A;white-space:nowrap;line-height:1.6}
+  .gauge-labels{display:flex;justify-content:space-between;font-size:12.5px;font-weight:800;color:#C9B18C}
+  input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:none;margin:14px 0 2px;direction:rtl}
+  input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:999px;background:rgba(251,246,236,.22)}
+  input[type=range]::-webkit-slider-thumb{
+    -webkit-appearance:none;width:34px;height:34px;border-radius:50%;margin-top:-13px;
+    background:radial-gradient(circle at 34% 30%,#F6C6DA,#D81B6A 62%,#6E0B36);
+    border:2.5px solid #F0D08A;box-shadow:0 0 24px rgba(216,27,106,.75);cursor:pointer;
+  }
+  input[type=range]::-moz-range-track{height:8px;border-radius:999px;background:rgba(251,246,236,.22)}
+  input[type=range]::-moz-range-thumb{width:30px;height:30px;border-radius:50%;
+    background:radial-gradient(circle at 34% 30%,#F6C6DA,#D81B6A 62%,#6E0B36);
+    border:2.5px solid #F0D08A;box-shadow:0 0 24px rgba(216,27,106,.75);cursor:pointer}
+  .sim-controls{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:14px}
+  .grad-toggle{
+    border:1.5px solid rgba(240,208,138,.45);background:none;color:#F0D08A;border-radius:999px;
+    padding:8px 20px;font-weight:900;font-size:14.5px;line-height:1.8;transition:all .25s ease;
+  }
+  .grad-toggle.on{background:linear-gradient(120deg,#E9B949,#B98A2F);color:#2C1229;border-color:transparent;
+    box-shadow:0 8px 26px rgba(233,185,73,.4)}
+  .sim-min{font-size:14px;font-weight:800;color:#EADFCB;line-height:1.9}
+  .protect{margin-top:34px}
+  .protect h3{font-size:24px;text-align:center;line-height:1.6}
+  .protect .p-note{text-align:center;color:#EADFCB;font-size:15px;margin:8px auto 0;max-width:620px;line-height:1.95}
+  .steps{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:24px}
+  .step{
+    display:flex;align-items:center;gap:9px;border:1.5px solid rgba(240,208,138,.26);
+    border-radius:999px;padding:8px 18px 8px 14px;font-weight:800;font-size:14.5px;
+    color:#CDBB96;line-height:1.8;transition:all .45s ease;background:rgba(251,246,236,.04);
+  }
+  .step i{flex:none;width:11px;height:11px;border-radius:50%;background:rgba(240,208,138,.3);transition:all .45s ease}
+  .step.on{border-color:#F27CA7;color:#fff;background:linear-gradient(130deg,rgba(216,27,106,.38),rgba(216,27,106,.14));
+    box-shadow:0 0 26px rgba(216,27,106,.4)}
+  .step.on i{background:#F27CA7;box-shadow:0 0 14px rgba(242,124,167,.95)}
+  .sim-foot{margin:30px auto 0;text-align:center;color:#DCC9A8;font-size:14.5px;line-height:2;max-width:700px}
+
+  .whatif{max-width:920px;margin:0 auto;padding:66px 18px 10px}
+  .whatif h2{font-size:clamp(30px,6.4vw,46px);text-align:center;line-height:1.5}
+  .whatif h2 .pink{color:var(--pink)}
+  .whatif .w-lede{text-align:center;color:var(--ink2);margin:12px auto 0;max-width:580px;font-size:16px;line-height:2}
+  .q-list{margin-top:36px;display:flex;flex-direction:column;gap:14px}
+  .q{border:1px solid var(--line);border-radius:22px;background:var(--paper);overflow:hidden;
+    transition:border-color .35s ease,box-shadow .35s ease}
+  .q.open{border-color:#EBC3D4;box-shadow:0 20px 48px rgba(164,19,79,.13)}
+  .q-btn{width:100%;display:flex;align-items:center;gap:14px;text-align:start;
+    background:none;border:0;padding:18px 22px;color:inherit;line-height:1.7}
+  .q-mark{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+    font-family:"Amiri",serif;font-size:24px;font-weight:700;color:var(--pink-deep);
+    background:#FBEAF2;border:1px solid #F0C9DA;transition:all .35s ease}
+  .q.open .q-mark{color:#fff;background:radial-gradient(circle at 32% 28%,#F27CA7,var(--pink) 60%,var(--pink-deep));
+    box-shadow:0 0 22px rgba(216,27,106,.5);border-color:transparent}
+  .q-text{flex:1;font-family:"Amiri",serif;font-size:clamp(20px,4.6vw,25px);font-weight:700;line-height:1.55}
+  .q-chev{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+    color:var(--pink-deep);background:var(--gold-pale);transition:transform .35s ease}
+  .q-chev svg{width:16px;height:16px}
+  .q.open .q-chev{transform:rotate(180deg)}
+  .q .panel-body{margin:0 22px 20px;padding-top:16px}
+  .q .panel-body ul.points li{font-size:16px}
+
+  .closing{max-width:820px;margin:0 auto;padding:58px 18px 70px;text-align:center}
+  .ornament{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:20px}
+  .ornament .rule{height:1px;width:70px;background:linear-gradient(90deg,transparent,var(--gold))}
+  .ornament .rule.flip{background:linear-gradient(90deg,var(--gold),transparent)}
+  .ornament .diamond{width:9px;height:9px;background:var(--pink);transform:rotate(45deg)}
+  .closing h2{font-size:clamp(26px,5.6vw,38px);line-height:1.55}
+  .closing ul{list-style:none;margin:26px auto 0;padding:0;max-width:680px;text-align:start}
+  .closing li{position:relative;padding-inline-start:24px;margin-bottom:12px;font-size:16px;line-height:2;color:#33222E}
+  .closing li::before{content:"";position:absolute;inset-inline-start:3px;top:14px;width:8px;height:8px;
+    background:linear-gradient(135deg,var(--gold),var(--pink-bright));transform:rotate(45deg)}
+  .closing .last{margin-top:30px;font-family:"Amiri",serif;font-size:21px;color:var(--pink-deep);line-height:1.9}
+  .placement{
+    margin-top:44px;border:1.5px dashed #D8C39A;border-radius:18px;padding:16px 20px;
+    color:#8A6D3B;font-weight:800;font-size:14.5px;line-height:2;background:rgba(255,253,248,.55);
+  }
+  .placement b{color:var(--pink-deep)}
+
+  .reveal{transform:translateY(30px);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{transform:none}
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+    .hero-path .flow,.hs i,.preview-bar .dot{animation:none}
+    .panel,.q-chev,.read-btn svg,.node,.station-card,.step,.step i,.gauge-fill{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="hero-path" viewBox="0 0 1200 560" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M-40 470 C 220 380, 300 520, 520 400 S 860 190, 1240 250" fill="none" stroke="rgba(240,208,138,.35)" stroke-width="2"/>
+    <path class="flow" d="M-40 470 C 220 380, 300 520, 520 400 S 860 190, 1240 250" fill="none" stroke="rgba(242,124,167,.85)" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M-40 120 C 260 200, 520 40, 800 130 S 1120 300, 1240 240" fill="none" stroke="rgba(240,208,138,.16)" stroke-width="1.5"/>
+  </svg>
+  <div class="hero-inner">
+    <span class="place-pill">موضعه المقترح: بعد «المسارات الثمانية» وقبل «الإدارة والتواصل»</span>
+    <h1>اللائحة التنظيمية لنظام المسارات<br /><span class="grad">رحلة المتعلم في تسع محطات</span></h1>
+    <p class="lede">في هذا القسم أهم ما يخص المتعلم في اللائحة التنظيمية الشاملة لنظام المسارات 2026: القبول والالتحاق، مرحلة ما قبل تحديد المسار، تحديد المسار وتغييره، الحضور والغياب والحرمان، التسجيل والانسحاب، الدور الثاني والإعادة والتحسين، ومتطلبات التخرج. كل فقرة مرقّمة برقم مادتها في اللائحة للرجوع إليها.</p>
+    <div class="hero-notice">
+      <span class="badge">المادة 38/3</span>
+      <p>يُسلَّم للمتعلم ولولي أمره ملخص ميسَّر معتمد لا يغني عن نص اللائحة ولا يعارضه، ويُقدَّم النص عند الاختلاف.</p>
+    </div>
+    <div class="hero-cta">
+      <a class="cta cta-main" href="#journey">ابدأ الرحلة
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m0 0 6-6m-6 6-6-6"/></svg>
+      </a>
+      <a class="cta cta-ghost" href="#sim">شنو يصير لو غبت؟</a>
+    </div>
+  </div>
+  <div class="hero-stations" aria-hidden="true">
+    <div class="hs"><i></i><span>القبول</span></div>
+    <div class="hs"><i></i><span>التأسيسية</span></div>
+    <div class="hs"><i></i><span>تحديد المسار</span></div>
+    <div class="hs"><i></i><span>تغيير المسار</span></div>
+    <div class="hs"><i></i><span>الغياب</span></div>
+    <div class="hs"><i></i><span>التسجيل</span></div>
+    <div class="hs"><i></i><span>الدور الثاني</span></div>
+    <div class="hs"><i></i><span>التخرج</span></div>
+    <div class="hs"><i></i><span>الحماية</span></div>
+  </div>
+</header>
+
+<section class="numbers" aria-labelledby="numbers-title">
+  <div class="numbers-head reveal">
+    <h2 id="numbers-title">أربعة أرقام <span class="pink">تحكم الرحلة</span></h2>
+    <p>من القبول إلى التخرج، هذه هي الحدود المنصوصة في اللائحة.</p>
+  </div>
+  <div class="num-grid">
+    <div class="num-card reveal">
+      <div class="num-big"><span class="count" data-count="18">18</span></div>
+      <div class="num-label">وحدة للانتقال إلى مرحلة المسار</div>
+      <div class="num-sub">مع استيفاء جميع متطلبات ما قبل تحديد المسار</div>
+      <span class="ref">المادة 91/1</span>
+    </div>
+    <div class="num-card reveal">
+      <div class="num-big"><span class="count" data-count="8">8</span></div>
+      <div class="num-label">مسارات معتمدة</div>
+      <div class="num-sub">المسارات المعتمدة في النظام ثمانية دون غيرها</div>
+      <span class="ref">المادة 107/1</span>
+    </div>
+    <div class="num-card reveal">
+      <div class="num-big"><span class="count" data-count="36">36</span></div>
+      <div class="num-label">وحدة في مرحلة المسار</div>
+      <div class="num-sub">تُستكمل في أربعة فصول دراسية منتظمة</div>
+      <span class="ref">المادة 108/1</span>
+    </div>
+    <div class="num-card reveal">
+      <div class="num-big"><span class="count" data-count="54">54</span></div>
+      <div class="num-label">وحدة للتخرج</div>
+      <div class="num-sub">اجتياز ما لا يقل عن 54 وحدة دراسية</div>
+      <span class="ref">المادة 288</span>
+    </div>
+  </div>
+</section>
+
+<section class="search-zone" aria-labelledby="search-title">
+  <h2 id="search-title" class="reveal">ابحث في <span class="pink">المحطات التسع</span></h2>
+  <p class="reveal">اكتب كلمة — غياب، تخرج، تغيير، عذر — وتظهر المحطات التي ترد فيها فوراً.</p>
+  <div class="search-box reveal" id="searchBox">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+    <input id="searchInput" type="search" placeholder="ابحث هنا…" aria-label="بحث في محطات اللائحة" autocomplete="off" />
+    <button class="search-clear" id="searchClear" type="button">مسح</button>
+  </div>
+  <div class="chips reveal" id="searchChips">
+    <button class="chip" type="button" data-q="غياب">غياب</button>
+    <button class="chip" type="button" data-q="عذر">عذر</button>
+    <button class="chip" type="button" data-q="تحديد المسار">تحديد المسار</button>
+    <button class="chip" type="button" data-q="تخرج">تخرج</button>
+    <button class="chip" type="button" data-q="انسحاب">انسحاب</button>
+    <button class="chip" type="button" data-q="تظلم">تظلم</button>
+  </div>
+  <p class="search-status" id="searchStatus" role="status" aria-live="polite"></p>
+</section>
+
+<!-- ===== رحلة المحطات ===== -->
+<main class="journey" id="journey">
+  <div class="path-track" aria-hidden="true"><div class="path-fill" id="pathFill"></div></div>
+
+  <!-- المحطة ١ -->
+  <article class="station reveal">
+    <div class="node" aria-hidden="true">١</div>
+    <div class="station-card">
+      <div class="st-kicker">المحطة الأولى</div>
+      <div class="st-top"><h3>القبول والالتحاق والتهيئة</h3><span class="mats">المواد 25–41</span></div>
+      <ul class="focus">
+        <li>يُقبل المتقدم في نظام المسارات ولا يُقبل في مسار تخصصي.<span class="ref">25/1</span></li>
+        <li>لا يُعتد بشرط قبول أو عنصر مفاضلة أو وزن لم يُعلَن قبل فتح باب التقديم.<span class="ref">27/2</span></li>
+        <li>يُعقد قبل بدء الفصل الدراسي الأول لقاء تعريفي إلزامي للمتعلم وولي أمره.<span class="ref">38/1</span></li>
+        <li>يُحظر تقاضي أي رسوم لقاء طلب القبول أو التسجيل أو دراسة المقررات.<span class="ref">41/2</span></li>
+      </ul>
+      <button class="read-btn" type="button" aria-expanded="false">اقرأ النص الكامل
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="panel"><div class="panel-inner"><div class="panel-body">
+        <div class="subhead"><h4>طبيعة القبول</h4><span class="mats">المادة 25</span></div>
+        <ul class="points">
+          <li>لا يقترن القبول باختيار مسار ولا بتحديده، ويدخل المقبول بعد قبوله مرحلة ما قبل تحديد المسار.<span class="ref">25/2</span></li>
+          <li>يُحظر أي إجراء أو إعلان أو نموذج يوهم بأن المتعلم يُقبل في مسار بعينه عند التحاقه.<span class="ref">25/3</span></li>
+        </ul>
+        <div class="subhead"><h4>شروط الأهلية للتقدم</h4><span class="mats">المادة 26</span></div>
+        <ul class="points">
+          <li>إتمام المرحلة المتوسطة أو ما يعادلها بشهادة معتمدة.<span class="ref">26/1</span></li>
+          <li>استيفاء الحد الأدنى للنسبة العامة المعلَن قبل فتح باب التقديم، حيث يكون مقرراً.<span class="ref">26/2</span></li>
+          <li>استيفاء شرط السن المقرر في القواعد النافذة للمرحلة الثانوية.<span class="ref">26/3</span></li>
+          <li>عدم التسجيل في نظام دراسي آخر في الوقت ذاته.<span class="ref">26/4</span></li>
+          <li>تقديم الطلب في المواعيد المعلَنة مستوفياً مستنداته، ولا يُعتد بشرط لم يُعلَن.<span class="ref">26/5</span></li>
+        </ul>
+        <div class="subhead"><h4>إعلان قواعد القبول وامتحان القبول</h4><span class="mats">المادتان 27 و28</span></div>
+        <ul class="points">
+          <li>تعلن الوزارة قبل فتح باب التقديم بمدة كافية شروط الأهلية والحد الأدنى وعناصر المفاضلة وأوزانها وعدد المقاعد ومواعيد التقديم والتيسيرات وإجراءات إعلان النتائج والتظلم وقواعد كسر التعادل.<span class="ref">27/1</span></li>
+          <li>لا يجوز للمدرسة ولا للمنطقة التعليمية إضافة شرط ولا تغيير وزن ولا تجاوز ترتيب القبول المعتمد.<span class="ref">27/3</span></li>
+          <li>لا يُختبر المتقدم في مقررات تخصصية لم يسبق له دراستها، ويقتصر امتحان القبول المركزي على نواتج تعلم المرحلة السابقة والكفايات الأساسية.<span class="ref">28/2</span></li>
+          <li>تُتاح فرصة أخرى معتمدة لمن تغيّب عن الامتحان بعذر مقبول مصدَّق، ولا يُحرم من المفاضلة بسبب الغياب بعذر.<span class="ref">28/5</span></li>
+          <li>لا يُتخذ امتحان القبول أساساً لتحديد مسار المتعلم، ولا يُستعمل في مرحلة تحديد المسار بأي صورة.<span class="ref">28/6</span></li>
+        </ul>
+        <div class="subhead"><h4>المفاضلة وكسر التعادل والطاقة الاستيعابية</h4><span class="mats">المواد 29–31</span></div>
+        <ul class="points">
+          <li>تُجرى المفاضلة مركزياً عند تجاوز عدد المستوفين للشروط عدد المقاعد المتاحة، وفق العناصر والأوزان المعلَنة.<span class="ref">29/1</span></li>
+          <li>يُتاح لكل متقدم بيان درجته في كل عنصر وترتيبه، وسبب عدم قبوله عند الاقتضاء.<span class="ref">29/4</span></li>
+          <li>لا تُدخَل البيانات الصحية أو النفسية أو تقارير التيسيرات في أي خوارزمية ترتيب أو مفاضلة.<span class="ref">29/5</span></li>
+          <li>عند التساوي تُطبَّق قواعد كسر التعادل بالترتيب: الأعلى في امتحان القبول حيث يكون مقرراً، ثم الأعلى في النسبة العامة، ثم الأعلى في مجموع العربية والرياضيات والعلوم، ثم الأقرب سكناً، ثم الأصغر سناً.<span class="ref">30/1–5</span></li>
+          <li>لا يتجاوز عدد المتعلمين في الشعبة الواحدة خمسة وعشرين متعلماً في المقررات النظرية، ولا عشرين في المقررات المختبرية أو العملية التطبيقية.<span class="ref">31/1</span></li>
+        </ul>
+        <div class="subhead"><h4>النتائج والتظلم والتيسيرات</h4><span class="mats">المواد 33–36</span></div>
+        <ul class="points">
+          <li>تُعلَن نتائج القبول في الموعد المعلَن، ويُخطَر كل متقدم بنتيجته وبترتيبه وبمدة التظلم وجهته.<span class="ref">33/1</span></li>
+          <li>يجوز للمقبول العدول عن القبول خلال المدة المعلَنة، وتُشغَل المقاعد الشاغرة بالترتيب من قائمة الانتظار المعلَنة.<span class="ref">33/2 و33/3</span></li>
+          <li>يجوز التظلم من نتيجة امتحان القبول وخطأ احتساب درجة المفاضلة ومخالفة ترتيب القبول ورفض الطلب وعدم توفير تيسير معتمد، ولا يُرتَّب على التظلم أثر سلبي.<span class="ref">34/1 و34/4</span></li>
+          <li>تُوفر لذوي الإعاقة والحالات الصحية الموثَّقة التيسيرات المعقولة في إجراءات القبول واختباراته، دون تغيير الكفايات الأساسية المقيسة.<span class="ref">35/1</span></li>
+          <li>لا يُقبل القادم من خارج الدولة أو من نظام آخر دون جدول معادلة معتمد لوحداته السابقة، ولا يُلزَم بإعادة مقرر معادَل.<span class="ref">36/2 و36/3</span></li>
+        </ul>
+        <div class="subhead"><h4>الملف الأكاديمي واللقاء التعريفي والتهيئة</h4><span class="mats">المواد 37–40</span></div>
+        <ul class="points">
+          <li>يُفتح للمقبول ملف أكاديمي إلكتروني على المنصة، ويُتاح للمتعلم ولولي أمره الاطلاع اللحظي عليه بلغة مفهومة، ولهما طلب التصحيح والتظلم.<span class="ref">37/1–3</span></li>
+          <li>يشمل اللقاء التعريفي فلسفة النظام وبنيته، ومرحلة ما قبل تحديد المسار وشرطي الانتقال منها، والمسارات الثمانية ومآلاتها، والعبء الدراسي، وقواعد المواظبة والحرمان، ونظام التقويم، والدور الثاني والإعادة والتحسين، ومتطلبات التخرج، والتسريع، والحقوق ومسارات التظلم.<span class="ref">38/2</span></li>
+          <li>إذا تعذّر حضور ولي الأمر أُتيح له محتوى اللقاء بوسيلة بديلة معتمدة، ولا يُحرم المتعلم من الالتحاق بسبب ذلك.<span class="ref">38/4</span></li>
+          <li>يُنفَّذ في الأسبوعين الأولين برنامج تهيئة معتمد، ويُجرى تقويم تشخيصي في العربية والرياضيات والإنجليزية لا تُرصد له درجة ولا يُتخذ في تحديد المسار ولا في المفاضلة ولا في التصنيف.<span class="ref">39/1 و39/3–5</span></li>
+          <li>يُخطَر المتعلم وولي أمره قبل بدء الدراسة بمركزه الأكاديمي الابتدائي وموعد تخرجه المتوقع وفق الخطة الاعتيادية.<span class="ref">40/1</span></li>
+        </ul>
+        <div class="subhead"><h4>حظر التمييز والرسوم</h4><span class="mats">المادة 41</span></div>
+        <ul class="points">
+          <li>يُحظر التمييز في القبول أو المفاضلة بسبب الجنس أو الإعاقة أو الحالة الصحية أو النفسية أو المنطقة أو المدرسة السابقة أو الأصل الاجتماعي أو أي اعتبار غير عناصر المفاضلة المعلَنة.<span class="ref">41/1</span></li>
+          <li>يُحظر تقاضي أي رسوم لقاء طلب القبول أو التسجيل أو دراسة المقررات أو استخدام المنصة أو إصدار الوثائق المقررة، إلا إذا أجاز قانون نافذ ذلك صراحة.<span class="ref">41/2</span></li>
+        </ul>
+      </div></div></div>
+    </div>
+  </article>
+
+  <!-- المحطة ٢ -->
+  <article class="station reveal">
+    <div class="node" aria-hidden="true">٢</div>
+    <div class="station-card">
+      <div class="st-kicker">المحطة الثانية</div>
+      <div class="st-top"><h3>المرحلة التأسيسية المشتركة</h3><span class="mats">المواد 42 و85–94 و108</span></div>
+      <ul class="focus">
+        <li>مرحلة تأسيس واستكشاف مشتركة، يدخلها كل مقبول في النظام، ويدرس فيها المتعلمون المقررات ذاتها.<span class="ref">85/1</span></li>
+        <li>وزن السنة التأسيسية المشتركة ثماني عشرة وحدة دراسية، تسع وحدات في كل فصل.<span class="ref">86/1 و86/2</span></li>
+        <li>لا تبدأ المقررات التخصصية قبل تحديد المسار.<span class="ref">85/3</span></li>
+        <li>وزن مرحلة المسار ست وثلاثون وحدة دراسية في أربعة فصول منتظمة.<span class="ref">108/1</span></li>
+      </ul>
+      <button class="read-btn" type="button" aria-expanded="false">اقرأ النص الكامل
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="panel"><div class="panel-inner"><div class="panel-body">
+        <div class="subhead"><h4>بنية النظام</h4><span class="mats">المادة 42</span></div>
+        <ul class="points">
+          <li>تتكون المرحلة الثانوية من ثلاث سنوات دراسية، وتتكون كل سنة دراسية من فصلين دراسيين منتظمين.<span class="ref">42/1</span></li>
+          <li>المدة الاعتيادية لاستكمال متطلبات التخرج ستة فصول دراسية منتظمة.<span class="ref">42/2</span></li>
+          <li>الفصل الصيفي فصل غير منتظم اختياري، لا يُحتسب ضمن الفصول الستة المنتظمة، ولا يُلزَم به المتعلم.<span class="ref">42/3</span></li>
+          <li>يجوز للمتعلم المؤهل أكاديمياً استكمال متطلبات تخرجه بنهاية الفصل الدراسي الخامس، ولا يجوز التخرج قبل استكمال خمسة فصول دراسية منتظمة بأي حال.<span class="ref">42/4</span></li>
+          <li>لا يترتب على قصر المدة تخفيض في الحد الأدنى للوحدات ولا في أي من متطلبات التخرج.<span class="ref">42/5</span></li>
+        </ul>
+        <div class="subhead"><h4>طبيعة المرحلة وغايتها</h4><span class="mats">المادة 85</span></div>
+        <ul class="points">
+          <li>تسميها اللائحة «مرحلة ما قبل تحديد المسار»، وغايتها بناء الأساس المعرفي والمهاري المشترك، وتعريف المتعلم بالمسارات الثمانية تعريفاً عملياً، وتمكينه من بناء قرار مساره على تجربة وقياس وإرشاد.<span class="ref">85/1 و85/2</span></li>
+          <li>لا يُسجَّل متعلم في مقرر تخصصي وهو في هذه المرحلة.<span class="ref">85/3</span></li>
+          <li>لا تُربط هذه المرحلة بصف دراسي، وإنما بعدد الوحدات المجتازة واستيفاء متطلباتها.<span class="ref">85/4</span></li>
+        </ul>
+        <div class="subhead"><h4>وزن السنة التأسيسية والمقرر الاستكشافي</h4><span class="mats">المادتان 86 و87</span></div>
+        <ul class="points">
+          <li>جميع مقررات السنة التأسيسية مشتركة لجميع المتعلمين.<span class="ref">86/2</span></li>
+          <li>لا محل للتسريع داخل الفصلين المنتظمين للسنة التأسيسية، ويبدأ التسريع من الفصل الصيفي وفق شروط أهليته.<span class="ref">86/3</span></li>
+          <li>يدرس المتعلم في كل فصل من فصلي السنة التأسيسية تسعة مقررات، فيكون مجموع الحصص الأسبوعية خمساً وثلاثين حصة.<span class="ref">86/5</span></li>
+          <li>المقررات الاستكشافية مقرران مستقلان في الفصلين الأول والثاني، يشملان وحدات تعريفية بالمسارات الثمانية كافة بزمن متكافئ لكل مسار، وأنشطة تطبيقية وزيارات ومقابلات مهنية موثَّقة.<span class="ref">87/1 و87/2</span></li>
+          <li>لا يُتخذ أداء المتعلم في المقرر الاستكشافي معياراً منفرداً في تحديد المسار، ويُعد أحد عناصر قرار المسار.<span class="ref">87/4</span></li>
+        </ul>
+        <div class="subhead"><h4>التقدم داخل المرحلة ومدة البقاء فيها</h4><span class="mats">المادتان 89 و90</span></div>
+        <ul class="points">
+          <li>يتقدم المتعلم داخل المرحلة بالمقرر، فيسجل في كل فصل ما يستوفي شروط تسجيله.<span class="ref">89/1</span></li>
+          <li>لا يُعيد المتعلم مقرراً اجتازه بسبب تعثره في مقرر آخر، ويعالج المقرر المتعثر وحده.<span class="ref">89/2</span></li>
+          <li>يجوز للمتعلم الذي بقي عليه مقرر أو أكثر أن يستمر في تسجيل بقية مقرراتها، ولا يُوقَف تقدمه.<span class="ref">89/3</span></li>
+          <li>لا يُحدَّد لهذه المرحلة سقف زمني بذاتها، وإنما تنتهي باستيفاء شرطي المادة 91.<span class="ref">90/1</span></li>
+          <li>إذا لم يستوفِ المتعلم الشرطين بعد ثلاثة فصول منتظمة عُرضت حالته على لجنة الدعم المدرسية، وبعد أربعة فصول على لجنة المنطقة التعليمية بقرار مكتوب مسبَّب قابل للتظلم.<span class="ref">90/2 و90/3</span></li>
+          <li>لا يترتب على طول البقاء في المرحلة إنهاء قيد ولا تحويل آلي من النظام.<span class="ref">90/4</span></li>
+        </ul>
+        <div class="subhead"><h4>بنية مرحلة المسار</h4><span class="mats">المادة 108</span></div>
+        <div class="rows">
+          <div class="row"><span class="r-main">المتطلبات العامة المشتركة</span><span class="r-val">16 وحدة</span></div>
+          <div class="row"><span class="r-main">مقررات المسار الإلزامية والاختيارية</span><span class="r-val">16 وحدة</span></div>
+          <div class="row"><span class="r-main">التربية البدنية</span><span class="r-val">وحدتان</span></div>
+          <div class="row"><span class="r-main">الاختيار الحر</span><span class="r-val">وحدتان</span></div>
+          <div class="row"><span class="r-main">الفترة المرنة (FLEX)</span><span class="r-val">صفر وحدة</span></div>
+          <div class="row"><span class="r-main">الإجمالي — تسع وحدات في كل فصل، و35 حصة أسبوعية</span><span class="r-val">36 وحدة</span></div>
+        </div>
+        <ul class="points"><li>توزيع وحدات مرحلة المسار على مكوّناتها كما في الجدول.<span class="ref">108/2</span></li></ul>
+      </div></div></div>
+    </div>
+  </article>
+
+  <!-- المحطة ٣ -->
+  <article class="station reveal">
+    <div class="node" aria-hidden="true">٣</div>
+    <div class="station-card">
+      <div class="st-kicker">المحطة الثالثة</div>
+      <div class="st-top"><h3>تحديد المسار</h3><span class="mats">المواد 88 و91–106</span></div>
+      <ul class="focus">
+        <li>لا يُنقل المتعلم إلى مرحلة المسار إلا بشرطين معاً: اجتياز 18 وحدة على الأقل، واستيفاء جميع متطلبات ما قبل تحديد المسار.<span class="ref">91/1</span></li>
+        <li>يسجل المتعلم رغباته مرتَّبة، بما لا يقل عن ثلاث رغبات ولا يزيد على خمس.<span class="ref">100/1</span></li>
+        <li>رغبة المتعلم تُعمل أولاً، ولا يُنقل عنها إلا لتعذر الاستيعاب.<span class="ref">101</span></li>
+        <li>يصدر قرار تحديد المسار عن إدارة المدرسة مكتوباً مسبَّباً، ولا يُعد مخرج المنصة قراراً.<span class="ref">103/1</span></li>
+      </ul>
+      <button class="read-btn" type="button" aria-expanded="false">اقرأ النص الكامل
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="panel"><div class="panel-inner"><div class="panel-body">
+        <div class="subhead"><h4>متطلبات ما قبل تحديد المسار</h4><span class="mats">المادة 88</span></div>
+        <ul class="points">
+          <li>اجتياز مقرري الدراسات الإسلامية (QI101 وQI102)، واللغة العربية (AR101 وAR102)، واللغة الإنجليزية (EN101 وEN102)، والرياضيات (MA101 وMA102)، والعلوم المتكاملة (SC101 وSC102).</li>
+          <li>اجتياز مقرري الدراسات الاجتماعية (SS101 وSS102).</li>
+          <li>اجتياز مقرري الحوسبة الرقمية (CS101 وCS102).</li>
+          <li>اجتياز مقرري الاستكشاف (EX101 وEX102).</li>
+          <li>رصد P في مقرري التربية البدنية والاختيار الحر (PE101 وPE102) عن الفصلين الأول والثاني.</li>
+          <li>استكمال أدوات القياس الإرشادية المقررة في المادة 98، وحضور الجلسات الإرشادية الإلزامية المقررة في المادة 97 وتوثيقها.</li>
+          <li>لا يُعد المتعلم مستوفياً لهذه المتطلبات إلا باستيفائها كافة.<span class="ref">88</span></li>
+        </ul>
+        <div class="subhead"><h4>شرطا الانتقال إلى مرحلة المسار</h4><span class="mats">المادتان 91 و92</span></div>
+        <ul class="points">
+          <li>لا يكفي تحقق أحد الشرطين دون الآخر.<span class="ref">91/2</span></li>
+          <li>لا يُعلَّق تحديد المسار على نهاية صف دراسي ولا على مضي مدة زمنية معينة.<span class="ref">91/3</span></li>
+          <li>تقع إجراءات تحديد المسار من نهاية الفصل الدراسي الثاني، ولا تبدأ قبل تحقق الشرطين، ويُخطَر المتعلم وولي أمره فور تحققهما ببدء الإجراءات.<span class="ref">91/4 و91/5</span></li>
+          <li>من بلغ 18 وحدة أو أكثر ولم يستوفِ جميع المتطلبات لا تبدأ في حقه إجراءات تحديد المسار، ويستمر في تسجيل ما بقي عليه، وتُعدّ له خطة استكمال موثَّقة.<span class="ref">92/1–3</span></li>
+        </ul>
+        <div class="subhead"><h4>الجلسات الإرشادية وأدوات القياس</h4><span class="mats">المادتان 97 و98</span></div>
+        <ul class="points">
+          <li>ثلاث جلسات إرشادية إلزامية موثَّقة على الأقل: جلسة التعريف بالنظام والمسارات، وجلسة عرض نتائج أدوات القياس وتفسيرها، وجلسة تسجيل الرغبات بحضور ولي الأمر أو بإخطاره الموثَّق.<span class="ref">97/7</span></li>
+          <li>أداتا القياس المعتمدتان: اختبار القدرات، ومقياس الميول المهنية والأكاديمية.<span class="ref">98/1</span></li>
+          <li>لا يُتخذ أيٌّ منهما منفرداً أساساً لمنع متعلم من مسار.<span class="ref">98/3</span></li>
+          <li>تُتاح فرصة أخرى معتمدة لمن تغيّب عنهما بعذر مقبول، وتُتاح نتيجتهما للمتعلم ولولي أمره بلغة مفهومة، ولهما التظلم منها.<span class="ref">98/4 و98/6</span></li>
+        </ul>
+        <div class="subhead"><h4>التوقيت وتسجيل الرغبات</h4><span class="mats">المادتان 99 و100</span></div>
+        <ul class="points">
+          <li>تبدأ إجراءات تحديد المسار من نهاية الفصل الدراسي الثاني عند تحقق شرطي المادة 91، ويسري أثره اعتباراً من الفصل الدراسي الثالث.<span class="ref">99/1 و99/2</span></li>
+          <li>تُعلن قبل بدء الإجراءات بمدة لا تقل عن أربعة أسابيع المسارات المتاحة والطاقة الاستيعابية لكل مسار وعناصر المفاضلة وأوزانها ومواعيد تسجيل الرغبات وإعلان النتائج والتظلم.<span class="ref">99/3</span></li>
+          <li>لا تُقيَّد رغبة المتعلم بأداة قياس واحدة ولا بنتيجة مقرر واحد.<span class="ref">100/2</span></li>
+          <li>يُتاح للمتعلم تعديل ترتيب رغباته حتى إقفال باب التسجيل، ويُقيَّد آخر ترتيب معتمد.<span class="ref">100/3</span></li>
+        </ul>
+        <div class="subhead"><h4>عناصر قرار تحديد المسار وأوزانها</h4><span class="mats">المادة 101</span></div>
+        <div class="rows">
+          <div class="row"><span class="r-main">رغبة المتعلم وترتيبها</span><span class="r-val">تُعمل أولاً</span></div>
+          <div class="row"><span class="r-main">المعدل التراكمي عند تحديد المسار</span><span class="r-val">35٪</span></div>
+          <div class="row"><span class="r-main">متوسط نقاط GPA للمقررات ذات الصلة بالمسار المطلوب</span><span class="r-val">25٪</span></div>
+          <div class="row"><span class="r-main">نتيجة اختبار القدرات</span><span class="r-val">15٪</span></div>
+          <div class="row"><span class="r-main">نتيجة مقياس الميول</span><span class="r-val">10٪</span></div>
+          <div class="row"><span class="r-main">الأداء في المقرر الاستكشافي</span><span class="r-val">10٪</span></div>
+          <div class="row"><span class="r-main">التقرير الإرشادي</span><span class="r-val">5٪</span></div>
+          <div class="row"><span class="r-main">استيفاء المتطلب الأكاديمي السابق للمسار حيث يوجد</span><span class="r-val">شرط لا وزن</span></div>
+          <div class="row"><span class="r-main">الطاقة الاستيعابية</span><span class="r-val">ضابط تنفيذي</span></div>
+        </div>
+        <div class="subhead"><h4>المفاضلة والتسكين وقرار التحديد</h4><span class="mats">المواد 102–105</span></div>
+        <ul class="points">
+          <li>تُطبَّق قواعد المفاضلة عند تجاوز الطلب الطاقة الاستيعابية وحدها، ومن أمكن استيعابه في رغبته الأولى سُكِّن فيها دون مفاضلة.<span class="ref">102/1</span></li>
+          <li>يُحظر استخدام خوارزمية سرية أو غير معلَنة القواعد في المفاضلة أو التسكين.<span class="ref">102/2</span></li>
+          <li>لكل متعلم حق معرفة سبب عدم حصوله على رغبته الأولى تفصيلاً.<span class="ref">102/4</span></li>
+          <li>يُخطَر المتعلم وولي أمره بالقرار ومسوِّغه فور صدوره، ببيان المسار المحدَّد ودرجته في كل عنصر وترتيبه وخطته الدراسية وموعد تخرجه المتوقع ومدة التظلم وجهته.<span class="ref">103/2</span></li>
+          <li>يُفتح باب التظلم ويُبت فيه قبل تثبيت المسار، ويُثبَّت المسار إلكترونياً بعد انقضاء مدة التظلم والبت فيما قُدِّم منه.<span class="ref">103/3 و103/4</span></li>
+          <li>لا يُحرم متعلم من مسار استوفى شروطه بسبب موقع مدرسته أو حجمها، ولا يُجبَر على مسار غير مسار مفاضلته.<span class="ref">104/1 و104/4</span></li>
+          <li>يجوز التظلم من قرار تحديد المسار وخطأ احتساب درجة المفاضلة ومخالفة ترتيب التسكين ورفض الرغبة الأولى دون مسوِّغ وعدم إتاحة مسار متوافر.<span class="ref">105/1</span></li>
+        </ul>
+        <div class="subhead"><h4>المسارات الثمانية وشروط دخولها</h4><span class="mats">المادتان 107 و109</span></div>
+        <div class="track-names">
+          <span>مسار الرياضيات</span><span>مسار العلوم</span><span>مسار اللغات</span><span>المسار التجاري</span>
+          <span>المسار الصناعي</span><span>مسار التكنولوجيا والذكاء الاصطناعي</span><span>مسار القانون</span><span>مسار العلوم الاجتماعية</span>
+        </div>
+        <ul class="points">
+          <li>الشرط العام لدخول المسار: استيفاء شرطي المادة 91.<span class="ref">109/1</span></li>
+          <li>الشرط النوعي: اجتياز المقرر ذي الصلة بالمسار بما لا يقل عن 2.00 نقطة وفق سلّم GPA المعتمد، حيث يوجد متطلب أكاديمي سابق للمسار.<span class="ref">109/2</span></li>
+          <li>لا تُنشئ المدرسة ولا المنطقة التعليمية شرطاً نوعياً ولا تُسقطه، ولا يُعتد بشرط لم يُعلَن قبل بدء إجراءات تحديد المسار.<span class="ref">109/3</span></li>
+        </ul>
+      </div></div></div>
+    </div>
+  </article>
+
+  <!-- المحطة ٤ -->
+  <article class="station reveal">
+    <div class="node" aria-hidden="true">٤</div>
+    <div class="station-card">
+      <div class="st-kicker">المحطة الرابعة</div>
+      <div class="st-top"><h3>تغيير المسار</h3><span class="mats">المواد 112–117</span></div>
+      <ul class="focus">
+        <li>يجوز تغيير المسار مرة واحدة طوال المرحلة.<span class="ref">114/1</span></li>
+        <li>يُقدَّم الطلب في نهاية أول فصل دراسي يقضيه المتعلم في مرحلة المسار.<span class="ref">113/1</span></li>
+        <li>بموافقة ولي الأمر الخطية بعد إحاطته بأثر التغيير في الوحدات وفي موعد التخرج.<span class="ref">112/3</span></li>
+        <li>لا يُفرَض التغيير على المتعلم، ويُوثَّق العرض ورده.<span class="ref">116/5</span></li>
+      </ul>
+      <button class="read-btn" type="button" aria-expanded="false">اقرأ النص الكامل
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="panel"><div class="panel-inner"><div class="panel-body">
+        <div class="subhead"><h4>شروط قبول طلب التغيير</h4><span class="mats">المادة 112</span></div>
+        <ul class="points">
+          <li>أن يكون الطلب مسبَّباً مكتوباً من المتعلم.<span class="ref">112/1</span></li>
+          <li>بتوصية المرشد التعليمي بعد جلسة إرشادية موثَّقة.<span class="ref">112/2</span></li>
+          <li>استيفاء شروط دخول المسار الجديد المقررة في المادة 109، وتوافر الطاقة الاستيعابية فيه.<span class="ref">112/4 و112/5</span></li>
+          <li>إعداد جدول معادلة وخطة استكمال معتمدين قبل البت.<span class="ref">112/6</span></li>
+        </ul>
+        <div class="subhead"><h4>توقيت الطلب وعدد المرات</h4><span class="mats">المادتان 113 و114</span></div>
+        <ul class="points">
+          <li>يجوز تقديم الطلب في نهاية الفصل الثاني من مرحلة المسار بقرار مسبَّب متى ثبت أن أسباب الطلب نشأت بعد الفصل الأول.<span class="ref">113/2</span></li>
+          <li>لا يجوز التغيير بعد قضاء أربعة فصول في مرحلة المسار إلا في حالات استثنائية موثَّقة وبقرار من لجنة المنطقة التعليمية.<span class="ref">113/3</span></li>
+          <li>يجوز التغيير مرة ثانية استثناءً بقرار مسبَّب من لجنة المنطقة التعليمية عند ثبوت خطأ إداري في التسكين الأول، أو نشوء حالة صحية أو خاصة موثَّقة تمنع الاستمرار.<span class="ref">114/2</span></li>
+          <li>لا يُعد التغيير بسبب خطأ إداري استعمالاً لحق التغيير المقرر.<span class="ref">114/3</span></li>
+        </ul>
+        <div class="subhead"><h4>معادلة الوحدات عند التغيير</h4><span class="mats">المادة 115</span></div>
+        <ul class="points">
+          <li>تُعادَل المقررات المجتازة وفق جدول معادلة معتمد، وتُبنى المعادلة على تطابق نواتج التعلم لا على تشابه الأسماء.<span class="ref">115/1 و115/2</span></li>
+          <li>تُحتسب المتطلبات العامة المشتركة ومقررات ما قبل تحديد المسار كاملة في جميع المسارات.<span class="ref">115/3</span></li>
+          <li>ما لا يُعادَل من مقررات المسار السابق يبقى في السجل ويدخل في المعدل التراكمي ولا يُحتسب في وحدات المسار الجديد.<span class="ref">115/4</span></li>
+          <li>لا يُحتسب مقرر واحد أكثر من مرة في وحدات التخرج، ولا يتحمل المتعلم أثر تأخر إصدار جدول المعادلة.<span class="ref">115/5 و115/7</span></li>
+        </ul>
+        <div class="subhead"><h4>قرار التغيير وأثره</h4><span class="mats">المادتان 116 و117</span></div>
+        <ul class="points">
+          <li>يُبيَّن للمتعلم وولي أمره قبل البت الوحدات المعادَلة والمفقودة والمقررات الواجب استكمالها وأثر التغيير في موعد التخرج المتوقع وفي أهلية التسريع.<span class="ref">116/1</span></li>
+          <li>لا يُقبل التغيير إذا ترتب عليه عجز المتعلم عن استكمال متطلبات التخرج ما لم تُعتمد له خطة تمديد موقَّعة منه ومن ولي أمره.<span class="ref">116/2</span></li>
+          <li>لا يُنفَّذ قرار التغيير قبل صدور جدول المعادلة وتوقيع المتعلم وولي أمره على خطة الاستكمال.<span class="ref">116/3</span></li>
+          <li>يصدر قرار التغيير مسبَّباً، وللمتعلم وولي أمره التظلم من رفض التغيير ومن قرار المعادلة، ولا يُنفَّذ التغيير قبل البت في التظلم.<span class="ref">116/7–9</span></li>
+          <li>تبقى مقررات المسار السابق مثبتة في السجل بدرجاتها وتدخل في المعدل التراكمي، ولا يُمحى من السجل قيد بسبب تغيير المسار.<span class="ref">117/1–3</span></li>
+          <li>يُحظر نقل المتعلم من مساره قسراً، ولا يقع إلا بطلبه أو بموافقته الموثَّقة.<span class="ref">117/6</span></li>
+        </ul>
+      </div></div></div>
+    </div>
+  </article>
+
+  <!-- المحطة ٥ -->
+  <article class="station reveal">
+    <div class="node" aria-hidden="true">٥</div>
+    <div class="station-card">
+      <div class="st-kicker">المحطة الخامسة</div>
+      <div class="st-top"><h3>الحضور والغياب والحرمان</h3><span class="mats">المواد 118–154</span></div>
+      <ul class="focus">
+        <li>المواظبة وسيلة لحفظ حق المتعلم في التعلم لا أداة لمعاقبته.<span class="ref">118/1</span></li>
+        <li>وحدة المحاسبة في الحضور والغياب هي المقرر، لا الفصل الدراسي ولا اليوم الدراسي.<span class="ref">118/2</span></li>
+        <li>تُحتسب نسبة الغياب في ثلاثة أوعية مستقلة لكل مقرر، ولكل وعاء عتبته المستقلة.<span class="ref">133/1 و133/2</span></li>
+        <li>يُقدَّم العذر ومستنده خلال خمسة أيام عمل من زوال المانع.<span class="ref">137/3</span></li>
+      </ul>
+      <button class="read-btn" type="button" aria-expanded="false">اقرأ النص الكامل
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="panel"><div class="panel-inner"><div class="panel-body">
+        <div class="subhead"><h4>فلسفة المواظبة ووحدة الرصد</h4><span class="mats">المادتان 118 و119</span></div>
+        <ul class="points">
+          <li>الحرمان أثر أكاديمي في مقرر بعينه، لا عقوبة انضباطية ولا قرار آلي.<span class="ref">118/3</span></li>
+          <li>يُقدَّم التدخل التربوي والدعم على الأثر الأكاديمي، ولا يُصار إلى الحرمان إلا بعد استنفاد التدرج الحامي.<span class="ref">118/5</span></li>
+          <li>يُرصد الحضور والغياب بالحصة لكل مقرر على حدة، ولا تُجمع حصتان في قيد واحد ولو تتابعتا.<span class="ref">119/1 و119/4</span></li>
+          <li>لا تُجمع نسب الغياب بين المقررات، ولا يؤدي الغياب في مقرر إلى إعادة فصل دراسي، ولا يمس ما سبق اجتيازه.<span class="ref">120/1 و120/2</span></li>
+          <li>لا يُدرَج الغياب ولا الحرمان ولا الانقطاع في شهادة إتمام المرحلة ولا في كشف الدرجات.<span class="ref">120/4</span></li>
+        </ul>
+        <div class="subhead"><h4>التأخر والاستئذان والخروج</h4><span class="mats">المواد 126–129</span></div>
+        <ul class="points">
+          <li>من حضر قبل انقضاء نصف زمن الحصة رُصد حاضراً متأخراً، ومن حضر بعد انقضاء نصفها رُصد غائباً عن تلك الحصة، وله تقديم عذر عنها.<span class="ref">126/3</span></li>
+          <li>لا يُحوَّل التأخر إلى غياب بقاعدة عددية، ولا يُمنع المتعلم المتأخر من دخول الحصة، ولا يترتب على التأخر خصم من درجة.<span class="ref">126/2 و126/4 و126/5</span></li>
+          <li>الخروج بإذن من إدارة المدرسة أو للضرورة الصحية الموثقة لا يُحتسب غياباً.<span class="ref">127/2</span></li>
+          <li>لا يُحتسب غياباً خروج المتعلم لاستدعاء من إدارة المدرسة أو المرشد أو الاختصاصي، أو لمراجعة الصحة المدرسية، أو لأداء تقويم، أو لمهمة أو نشاط معتمد، أو لتنفيذ تيسير معتمد.<span class="ref">128</span></li>
+          <li>لا يُحتسب غياباً أصلاً التخلف بسبب تمثيل دولة الكويت أو مهمة رسمية معتمدة أو بطولة رياضية أو مسابقة علمية أو مشاركة ثقافية أو نشاط تربوي معتمد، وتُعوَّض التقويمات الفائتة دون سقف على الدرجة.<span class="ref">129/1 و129/2 و129/4</span></li>
+          <li>لا تُرصد للمواظبة درجة مستقلة، ولا يُترجم الغياب إلى خصم من الدرجة الكلية ولا من أعمال الفصل.<span class="ref">130/1 و130/2</span></li>
+        </ul>
+        <div class="subhead"><h4>أوعية الاحتساب ومعادلة النسبة</h4><span class="mats">المادتان 133 و134</span></div>
+        <ul class="points">
+          <li>الأوعية الثلاثة: الغياب دون عذر، والغياب بعذر مقبول، والمرض الطويل أو المزمن المثبت؛ ولا يُجمع وعاء مع آخر في احتساب واحد.<span class="ref">133/1 و133/2</span></li>
+          <li>نسبة الغياب في الوعاء = (عدد حصص الغياب المحتسبة في ذلك الوعاء ÷ عدد حصص المقرر المنعقدة فعلياً في الفصل) × 100.<span class="ref">134/1</span></li>
+          <li>يُحتسب الناتج بمنزلتين عشريتين دون جبر، وتبلغ النسبة العتبة إذا كانت مساوية لها أو أكبر منها.<span class="ref">134/4</span></li>
+          <li>إذا كان مقام المعادلة أقل من عشر حصص منعقدة فعلاً، امتنع ترتيب أثر التنبيه والإنذار والحرمان، واقتصر على التدخل الداعم.<span class="ref">134/5</span></li>
+        </ul>
+        <div class="subhead"><h4>الأعذار المقبولة ودورتها</h4><span class="mats">المادة 137</span></div>
+        <ul class="points">
+          <li>تُعد أعذاراً مقبولة بمستند رسمي: المرض أو الإصابة أو التنويم، المرض المزمن، العلاج داخل الكويت أو خارجها، وفاة قريب حتى الدرجة الثالثة، الحالة الأسرية الجسيمة، الحادث أو الظرف القاهر، الكارثة أو الظرف العام، تمثيل الدولة أو المدرسة في مهمة معتمدة، الظرف النفسي الموثق، ما تقتضيه حالة الإعاقة، وما تقدّره إدارة المدرسة بقرار مسبَّب في حدود هذه الأنواع.<span class="ref">137/1</span></li>
+          <li>يجوز قبول العذر بعد مدة الخمسة أيام عند استمرار المانع أو الظرف العام أو تأخر الجهة الرسمية في إصدار المستند أو لظرف أسري جسيم.<span class="ref">137/3</span></li>
+          <li>يُقيَّد الطلب برقم وتاريخ وساعة ويُخطَر مقدمه بالاستلام فوراً، وتُحدَّث حالة الغياب إلى غياب بعذر قيد الدراسة، ويُوقف بناء أي أثر جديد عليه.<span class="ref">137/5</span></li>
+          <li>يصدر قرار قبول العذر أو رفضه مسبَّباً خلال خمسة أيام عمل من اكتمال المستند، وخلال يومي عمل متى اتصل الطلب بعتبة أو بموعد تقويم.<span class="ref">137/6 و137/7</span></li>
+          <li>انقضاء مدة البت دون قرار لا يُعد رفضاً في مواجهة حق المتعلم، ويُعامل الغياب معاملة قيد الدراسة ولا يُبنى عليه أثر.<span class="ref">137/8</span></li>
+          <li>لا يُطالب المتعلم بتقديم المستند ذاته أكثر من مرة، ولا يُرفض العذر لنقص شكلي دون إتاحة الاستكمال، ولا لمجرد الشك دون تحقق موثق.<span class="ref">137/9</span></li>
+        </ul>
+        <div class="subhead"><h4>أثر البت في العذر</h4><span class="mats">المادتان 138 و139</span></div>
+        <ul class="points">
+          <li>قبول العذر يغيّر وصف الغياب لا وقوعه، ويُعاد احتساب النسب وبناء التنبيهات والإنذار وقرار الحرمان بأثر رجعي.<span class="ref">138/1 و138/2</span></li>
+          <li>عند الرفض بقرار مسبَّب تُعامل الواقعة معاملة الغياب دون عذر، وللمتعلم ولولي أمره التظلم، ويُوقف تنفيذ قرار الحرمان المبني على رفض العذر إلى حين البت.<span class="ref">138/3</span></li>
+          <li>لا يُعد الغائب بعذر مقصّراً ولا مخالفاً، ولا يُرتَّب على غيابه أثر انضباطي.<span class="ref">138/5</span></li>
+          <li>لا يُرتَّب على المتعلم أثر حرمان بسبب غياب لم يُبت في عذره.<span class="ref">139/1</span></li>
+        </ul>
+        <div class="subhead"><h4>التدرج الحامي قبل الحرمان</h4><span class="mats">المادة 143</span></div>
+        <ul class="points">
+          <li>التدرج ضمانة حامية للمتعلم لا مسار عقوبة، غايته الكشف المبكر عن سبب الغياب ومعالجته قبل بلوغ الأثر الأكاديمي.<span class="ref">143/1</span></li>
+          <li>يجب أن يسبق الحرمانَ التدرجُ الآتي كاملاً: تنبيه أول، تنبيه ثانٍ، جلسة إرشادية موثقة، استدعاء ولي الأمر، إنذار مكتوب بالحرمان، خطة معالجة موثقة.<span class="ref">143/2</span></li>
+          <li>يجري التدرج في كل وعاء على حدة وبنسبه المقررة له، وعلى مستوى المقرر الواحد.<span class="ref">143/3 و143/4</span></li>
+        </ul>
+        <div class="subhead"><h4>مصفوفة النسب والحدود الدنيا</h4><span class="mats">المادة 144</span></div>
+        <div class="rows">
+          <div class="row"><span class="r-main">الوعاء الأول: الغياب دون عذر — تنبيه أول 8٪، تنبيه ثانٍ 12٪، إنذار 16٪</span><span class="r-val">حرمان 20٪</span></div>
+          <div class="row"><span class="r-main">الوعاء الثاني: الغياب بعذر مقبول مصدَّق — تنبيه أول 12٪، تنبيه ثانٍ 18٪، إنذار 24٪</span><span class="r-val">حرمان 30٪</span></div>
+          <div class="row"><span class="r-main">الوعاء الثالث: المرض الطويل أو المزمن المثبت — تنبيه أول 16٪، تنبيه ثانٍ 24٪، إنذار 32٪</span><span class="r-val">حرمان 40٪</span></div>
+          <div class="row"><span class="r-main">المتعلم في فصل التخرج: نسب وعائه ذاتها، وعتبة الحرمان تزيد خمس نقاط مئوية</span><span class="r-val">25٪ أو 35٪ أو 45٪</span></div>
+          <div class="row"><span class="r-main">الحد الأدنى لحصص الحرمان: الأول 5 حصص، الثاني 7 حصص، الثالث 10 حصص</span><span class="r-val">وفي فصل التخرج 6 و8 و11</span></div>
+        </div>
+        <ul class="points">
+          <li>تُعلن النسب للمتعلمين وأولياء الأمور قبل بدء الفصل الدراسي، ولا يُحتج على المتعلم بنسبة لم تُعلن له.<span class="ref">144/5</span></li>
+        </ul>
+        <div class="subhead"><h4>التنبيهان والإنذار وطبيعة الحرمان</h4><span class="mats">المواد 145–151</span></div>
+        <ul class="points">
+          <li>التنبيه الأول إجراء وقائي لا عقوبة، ولا يُعد مخالفة ولا يُدرَج في الشهادة ولا يُعلن.<span class="ref">145/4 و145/5</span></li>
+          <li>يقترن التنبيه الثاني وجوباً بجلسة إرشادية موثقة وباستدعاء ولي الأمر.<span class="ref">146/2</span></li>
+          <li>تُعد خطة معالجة موثقة عند التنبيه الثاني، وتُحدَّث وجوباً عند الإنذار بالحرمان.<span class="ref">147/1</span></li>
+          <li>إذا لم يصدر الإنذار في وقته لسبب راجع إلى المدرسة، امتنع الحرمان.<span class="ref">148/7</span></li>
+          <li>الحرمان أثر أكاديمي يمنع المتعلم من دخول التقويم الختامي في ذلك المقرر، وليس انسحاباً ولا عقوبة ولا رسوباً ولا فصلاً من النظام.<span class="ref">149/1 و149/4</span></li>
+          <li>لا يُعرض اقتراح حرمان إلا بعد التحقق الموثق من قائمة تحقق إلزامية من ثمانية عشر بنداً، وإذا كان بند واحد غير مستوفى امتنع إصدار الحرمان.<span class="ref">150</span></li>
+          <li>يصدر قرار الحرمان مكتوباً مسبَّباً من مجلس إدارة المدرسة، ويُخطَر به المتعلم وولي أمره قبل موعد التقويم الختامي بسبعة أيام تقويمية على الأقل، ولا يُعلن القرار.<span class="ref">151/1 و151/4 و151/5</span></li>
+        </ul>
+        <div class="subhead"><h4>أثر الحرمان وبديله وإلغاؤه</h4><span class="mats">المواد 152–154</span></div>
+        <ul class="points">
+          <li>يترتب على قرار الحرمان النهائي منع دخول التقويم الختامي، ورصد رمز الحرمان، وعدم احتساب وحدات المقرر، وعدم إتاحة الدور الثاني فيه، والالتزام بإعادته.<span class="ref">152/1</span></li>
+          <li>لا يمتد أثر الحرمان في مقرر إلى مقرر آخر ولا إلى وحداته المجتازة، ويبقى قيده قائماً ويواصل حضور مقرراته كافة.<span class="ref">152/3</span></li>
+          <li>لمن تجاوز حده بعذر مقبول أن يُنقَل إلى الانسحاب بعذر بدلاً من الحرمان، ويُعرض هذا البديل عليه وعلى ولي أمره وجوباً قبل عرض اقتراح الحرمان، ولا يُفرض عليه.<span class="ref">152/5</span></li>
+          <li>إذا أُلغي قرار الحرمان أو ثبت خطؤه، أُزيلت آثاره بأثر رجعي دون توقف على طلب من المتعلم.<span class="ref">153/1</span></li>
+          <li>يُحظر استعمال الحرمان أو التلويح به وسيلة ضغط أو ردع أو تأديب.<span class="ref">154/1</span></li>
+        </ul>
+      </div></div></div>
+    </div>
+  </article>
+
+  <!-- المحطة ٦ -->
+  <article class="station reveal">
+    <div class="node" aria-hidden="true">٦</div>
+    <div class="station-card">
+      <div class="st-kicker">المحطة السادسة</div>
+      <div class="st-top"><h3>التسجيل والحذف والانسحاب والعبء الدراسي</h3><span class="mats">المواد 73–79</span></div>
+      <ul class="focus">
+        <li>تُتاح فترة حذف وإضافة مدتها الأسبوع الأول من الفصل الدراسي.<span class="ref">73/1</span></li>
+        <li>الانسحاب حتى نهاية الأسبوع السادس، وبعذر مقبول موثَّق حتى نهاية الأسبوع الحادي عشر.<span class="ref">74</span></li>
+        <li>العبء في الفصل الدراسي المنتظم 9 وحدات، والسعة الأسبوعية 35 حصة.<span class="ref">77</span></li>
+        <li>يقع التسريع في الفصل الصيفي وحده، في حدود تسع وحدات.<span class="ref">78/2</span></li>
+      </ul>
+      <button class="read-btn" type="button" aria-expanded="false">اقرأ النص الكامل
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="panel"><div class="panel-inner"><div class="panel-body">
+        <div class="subhead"><h4>الحذف والإضافة</h4><span class="mats">المادة 73</span></div>
+        <ul class="points">
+          <li>المقرر المحذوف في فترة الحذف والإضافة لا يظهر في السجل الأكاديمي ولا يُرصد له شيء ولا يُحتسب محاولة.<span class="ref">73/2</span></li>
+          <li>يُشترط ألا ينزل العبء بعد الحذف عن الحد الأدنى، وألا يتجاوز بعد الإضافة الحد الأعلى ولا السعة الأسبوعية.<span class="ref">73/3</span></li>
+          <li>لا يُحتسب على المتعلم غياب عن حصص مقرر أضافه في هذه الفترة قبل تاريخ نفاذ إضافته.<span class="ref">73/4</span></li>
+          <li>تُفتح نافذة تعديل تسجيل استثنائية لنتائج الدور الثاني، تبدأ فور اعتماد النتيجة المؤثرة وتُقفل بانقضاء خمسة أيام عمل من إخطار المتعلم بها.<span class="ref">73/5 و73/6</span></li>
+        </ul>
+        <div class="subhead"><h4>الانسحاب من مقرر</h4><span class="mats">المادة 74</span></div>
+        <div class="rows">
+          <div class="row"><span class="r-main">الانسحاب بعد فترة الحذف والإضافة — حتى نهاية الأسبوع السادس، الرمز «م»، لا يدخل المعدل ولا تُحتسب الوحدات</span><span class="r-val">م</span></div>
+          <div class="row"><span class="r-main">الانسحاب بعذر مقبول موثَّق — حتى نهاية الأسبوع الحادي عشر، الرمز «مع»، لا يدخل المعدل ولا تُحتسب الوحدات</span><span class="r-val">مع</span></div>
+          <div class="row"><span class="r-main">الانسحاب دون عذر بعد المدة</span><span class="r-val">غير جائز</span></div>
+        </div>
+        <ul class="points">
+          <li>يقتصر الانسحاب على المقررات الاختيارية ضمن المسار، والمقررات المعادة والمحمولة والمسجَّلة للتحسين وللتسريع، ولا يجوز الانسحاب من مقرر إلزامي إلا بعذر مقبول.<span class="ref">74/1</span></li>
+          <li>الحد الأعلى لمرات الانسحاب طوال المرحلة أربع مرات، ولا يدخل فيه الانسحاب بعذر صحي أو قاهر معتمد.<span class="ref">74/3</span></li>
+          <li>لا يُعفي الانسحاب من دراسة المقرر إذا كان لازماً للتخرج، وتُعَد خطة استكمال موثَّقة.<span class="ref">74/4</span></li>
+          <li>لا يُقبل طلب انسحاب بعد صدور قرار حرمان في المقرر ذاته، مع مراعاة بديل المادة 152.<span class="ref">74/5</span></li>
+          <li>يصدر قرار الانسحاب عن إدارة المدرسة، ويُخطَر به المتعلم وولي أمره، ولهما التظلم من رفضه.<span class="ref">74/6</span></li>
+        </ul>
+        <div class="subhead"><h4>الانسحاب من الفصل الدراسي</h4><span class="mats">المادة 75</span></div>
+        <ul class="points">
+          <li>يجوز الانسحاب من الفصل كاملاً بعذر مقبول موثَّق بقرار من إدارة المدرسة، ويُرصد لمقرراته الرمز «مع».<span class="ref">75/1</span></li>
+          <li>لا يُحتسب الفصل المنسحَب منه بعذر في ترقيم فصول المتعلم ولا في المعدل ولا في مدة البقاء.<span class="ref">75/2</span></li>
+          <li>الحد الأعلى لعدد فصول الانسحاب بعذر طوال المرحلة فصلان.<span class="ref">75/3</span></li>
+          <li>تُعَد للمتعلم عند عودته خطة استكمال، ولا يُطالَب بإعادة مقرر سبق أن اجتازه.<span class="ref">75/4</span></li>
+        </ul>
+        <div class="subhead"><h4>التسجيل المتأخر وأخطاء التسجيل</h4><span class="mats">المادة 76</span></div>
+        <ul class="points">
+          <li>يجوز التسجيل المتأخر بعذر مقبول خلال الأسبوعين الأولين من الفصل، بقرار مسبَّب من إدارة المدرسة.<span class="ref">76/1</span></li>
+          <li>لا يُحتسب على المتعلم غياب عن حصص سابقة على تاريخ نفاذ تسجيله، وتُعاد جدولة ما فاته دون سقف على درجته.<span class="ref">76/2 و76/3</span></li>
+          <li>لا يتحمل المتعلم أثر تأخر لم يكن سبباً فيه، ومنه تأخر اعتماد التسجيل أو خطأ التسجيل أو تعطل المنصة.<span class="ref">76/4</span></li>
+          <li>يُصحَّح خطأ التسجيل فور اكتشافه، ويُعوَّض ما فات من تعلم أو تقويم دون سقف على الدرجة.<span class="ref">76/9</span></li>
+        </ul>
+        <div class="subhead"><h4>حدود العبء الدراسي</h4><span class="mats">المواد 77–79</span></div>
+        <ul class="points">
+          <li>لا تجوز الزيادة على العبء المنتظم داخل الفصل المنتظم، والحد الأعلى للعبء في الفصل الصيفي 9 وحدات.<span class="ref">77</span></li>
+          <li>لا يجوز النزول عن العبء المنتظم إلا بقرار موثَّق من إدارة المدرسة بتوصية المرشد التعليمي، ضمن خطة دعم وخطة تعويض تحفظ موعد التخرج المتوقع.<span class="ref">79/1</span></li>
+          <li>لا يكون خفض العبء عقوبة ولا إجراءً انضباطياً.<span class="ref">79/2</span></li>
+          <li>يجوز النزول عن الحد الأدنى دون قيد إذا كان المتبقي من متطلبات التخرج أقل من الحد الأدنى، أو كان الخفض تنفيذاً لتيسير صحي معتمد.<span class="ref">79/3</span></li>
+        </ul>
+      </div></div></div>
+    </div>
+  </article>
+
+  <!-- المحطة ٧ -->
+  <article class="station reveal">
+    <div class="node" aria-hidden="true">٧</div>
+    <div class="station-card">
+      <div class="st-kicker">المحطة السابعة</div>
+      <div class="st-top"><h3>الدور الثاني وإعادة المقرر وتحسين المعدل</h3><span class="mats">المادتان 221 و222</span></div>
+      <ul class="focus">
+        <li>الدور الثاني للراسب المستحق، بحد أقصى ثلاثة مقررات في الفصل، وبسقف 70 درجة.<span class="ref">221</span></li>
+        <li>لا يوجد دور ثالث بأي مسمى، ولا تُنشأ فرصة تقويمية إضافية بعد الدور الثاني.<span class="ref">222/4</span></li>
+        <li>تحسين المعدل حق يُمارَس بطلب، بحد أقصى ستة مقررات ومحاولة واحدة لكل مقرر.<span class="ref">221</span></li>
+        <li>الدور الثاني ليس إعادةً لدراسة المقرر، ولا يستلزم إعادة تسجيله ولا حضوره.<span class="ref">222/2</span></li>
+      </ul>
+      <button class="read-btn" type="button" aria-expanded="false">اقرأ النص الكامل
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="panel"><div class="panel-inner"><div class="panel-body">
+        <div class="subhead"><h4>جدول التمييز الحاكم بين الحالات</h4><span class="mats">المادة 221</span></div>
+        <ol class="points">
+          <li><b>الغياب بعذر طبي مقبول عن التقويم:</b> يُرصد الرمز «غ ت» مؤقتاً، لا درجة حتى الأداء، ولا سقف على الدرجة، ولا يدخل المعدل مؤقتاً ثم يدخل بنتيجته.</li>
+          <li><b>الحالة غير المكتملة:</b> عند عدم البت في العذر، تستمر حتى نهاية الأسبوع الرابع من الفصل التالي، ولا درجة لها ولا تدخل المعدل مؤقتاً.</li>
+          <li><b>الدور الثاني لعذر طبي:</b> لمن قُبل عذره الطبي، بعد ثلاثة أسابيع من إعلان نتيجة الدور الأول وفق التقويم الذي تعتمده الوزارة، دون سقف على الدرجة، ويدخل المعدل بنتيجته.</li>
+          <li><b>الدور الثاني:</b> للراسب المستحق في مقرر مشمول، بحد أقصى ثلاثة مقررات في الفصل، بعد اعتماد نتائج الدور الأول، بسقف 70 درجة، ونتيجة الدور الثاني وحدها تدخل المعدل.</li>
+          <li><b>إعادة المقرر:</b> عند عدم الاجتياز أو الحرمان، إلزامية بحد أقصى ثلاث محاولات إعادة للمقرر، في أول فصل يُطرح فيه، تبقى جميع المحاولات ظاهرة في السجل، لا سقف على الدرجة، والمحاولة الأعلى هي المحتسبة في المعدل.</li>
+          <li><b>تحسين المعدل:</b> عند الاجتياز بتقدير قابل للتحسين، حق يُمارَس بطلب بحد أقصى ستة مقررات ومحاولة واحدة لكل مقرر، قبل إصدار شهادة التخرج، لا سقف على الدرجة، والمحاولة الأعلى هي المحتسبة في المعدل.</li>
+        </ol>
+        <ul class="points">
+          <li>يُحظر توحيد قاعدة الدور الثاني مع قاعدة المحاولة الأعلى.<span class="ref">221</span></li>
+        </ul>
+        <div class="subhead"><h4>تعريف الدور الثاني وطبيعته</h4><span class="mats">المادة 222</span></div>
+        <ul class="points">
+          <li>الدور الثاني فرصة تقويمية إضافية تُتاح للمتعلم الراسب المستحق في مقرر بعينه، وللمتعلم المتغيب عن التقويم الختامي بعذر طبي مقبول وموثق.<span class="ref">222/1</span></li>
+          <li>ليس فصلاً دراسياً مستقلاً، ولا يُحتسب ضمن العبء الدراسي، ولا تُنشأ له وحدات، ولا يُحتسب في ترقيم فصول المتعلم.<span class="ref">222/3</span></li>
+        </ul>
+      </div></div></div>
+    </div>
+  </article>
+
+  <!-- المحطة ٨ -->
+  <article class="station reveal">
+    <div class="node" aria-hidden="true">٨</div>
+    <div class="station-card">
+      <div class="st-kicker">المحطة الثامنة</div>
+      <div class="st-top"><h3>متطلبات التخرج</h3><span class="mats">المواد 284–298</span></div>
+      <ul class="focus">
+        <li>اجتياز ما لا يقل عن 54 وحدة دراسية.<span class="ref">288</span></li>
+        <li>بلوغ الحد الأدنى للمعدل التراكمي وهو 1.00.<span class="ref">288</span></li>
+        <li>من استوفى 54 وحدة وجميع متطلبات التخرج بنهاية الفصل الخامس يتخرج فور استيفائه.<span class="ref">291/1</span></li>
+        <li>مرتبة الشرف لمعدل تراكمي لا يقل عن 3.50 مع بقية شروطها مجتمعة.<span class="ref">297/1</span></li>
+      </ul>
+      <button class="read-btn" type="button" aria-expanded="false">اقرأ النص الكامل
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="panel"><div class="panel-inner"><div class="panel-body">
+        <div class="subhead"><h4>التربية البدنية والاختيار الحر</h4><span class="mats">المادتان 284 و285</span></div>
+        <ul class="points">
+          <li>التربية البدنية والاختيار الحر مقرران مستقلان يُدرَّسان في الفصول الستة كافة، ولا يُدمجان في مكوّن واحد.<span class="ref">284/1</span></li>
+          <li>كلا المقررين متطلب اجتياز محتسب بالوحدات، ولا يدخل أي منهما في المعدل، ويُرصد لكل منهما P عند استيفاء معيار الاجتياز وNP عند عدمه.<span class="ref">284/4 و284/5</span></li>
+          <li>معيار اجتياز التربية البدنية: حضور لا يقل عن 75٪ من حصصه المنعقدة فعلاً، وإنجاز موثق معتمد.<span class="ref">284/6</span></li>
+          <li>من تمنعه حالته الصحية الموثقة من التربية البدنية يستكمل برنامجاً بديلاً معتمداً من الصحة المدرسية ويُرصد له P.<span class="ref">284/8</span></li>
+          <li>من رُصد له NP يُعد المتطلب في حقه معلَّقاً لا راسباً، ولا يمنع تقدمه في مقرراته ولا تحديد مساره، ويُستكمل بخطة استكمال موثقة في فصل تالٍ.<span class="ref">285/2 و285/3</span></li>
+        </ul>
+        <div class="subhead"><h4>متى يصبح المتعلم مؤهلاً للتخرج</h4><span class="mats">المادة 288</span></div>
+        <ol class="points">
+          <li>اجتياز ما لا يقل عن 54 وحدة دراسية.</li>
+          <li>اجتياز جميع مقررات السنة التأسيسية المشتركة.</li>
+          <li>اجتياز جميع المتطلبات العامة المشتركة.</li>
+          <li>اجتياز جميع مقررات المسار الإلزامية.</li>
+          <li>استكمال العدد المطلوب من المقررات الاختيارية ضمن المسار.</li>
+          <li>استيفاء جميع المتطلبات السابقة للمقررات المسجلة.</li>
+          <li>رصد P في مقرري التربية البدنية والاختيار الحر عن الفصول الستة.</li>
+          <li>اجتياز مشروع التخرج.</li>
+          <li>استكمال الخدمة المجتمعية.</li>
+          <li>استكمال التدريب الميداني حيث ينطبق.</li>
+          <li>بلوغ الحد الأدنى للمعدل التراكمي وهو 1.00.</li>
+          <li>ألا يبقى في ذمته مقرر إلزامي راسب أو محروم أو محمول.</li>
+          <li>تسوية جميع الحالات غير المكتملة والرموز غير المحسومة.</li>
+          <li>استيفاء أي متطلبات أخرى منصوص عليها في هذه اللائحة.</li>
+        </ol>
+        <div class="subhead"><h4>المتطلبات النوعية للتخرج</h4><span class="mats">المادة 289</span></div>
+        <div class="rows">
+          <div class="row"><span class="r-main">متطلب اللغة العربية</span><span class="r-val">6 وحدات</span></div>
+          <div class="row"><span class="r-main">متطلب اللغة الإنجليزية</span><span class="r-val">6 وحدات</span></div>
+          <div class="row"><span class="r-main">متطلب الهوية الوطنية والقيم الإسلامية والدستورية</span><span class="r-val">6 وحدات</span></div>
+          <div class="row"><span class="r-main">متطلب التقنية والذكاء الاصطناعي</span><span class="r-val">6 وحدات</span></div>
+          <div class="row"><span class="r-main">متطلب الرياضيات والعلوم</span><span class="r-val">4 وحدات مشتركة</span></div>
+          <div class="row"><span class="r-main">متطلب مقررات المسار، إلزامية واختيارية</span><span class="r-val">16 وحدة</span></div>
+          <div class="row"><span class="r-main">التربية البدنية والاختيار الحر: P في كل فصل من الفصول الستة</span><span class="r-val">6 وحدات خارج المعدل</span></div>
+          <div class="row"><span class="r-main">مشروع التخرج والخدمة المجتمعية والتدريب الميداني حيث ينطبق</span><span class="r-val">P دون وحدات</span></div>
+        </div>
+        <div class="subhead"><h4>القواعد الحاكمة للتخرج ومدته</h4><span class="mats">المادتان 290 و291</span></div>
+        <ul class="points">
+          <li>لا يكفي بلوغ الحد الأدنى للوحدات للتخرج، بل يجب استيفاء المتطلبات النوعية والشروط الحاكمة كافة.<span class="ref">290/1</span></li>
+          <li>لا يُنشأ شرط تخرج غير مقرر في هذا الباب، ولا يُضاف بمستند ولا بقرار ولا بتعميم.<span class="ref">290/2</span></li>
+          <li>لا يُنقص من شهادة المتخرج بنهاية الفصل الخامس ولا من تقديره ولا من استحقاقه لمرتبة الشرف بسبب قصر المدة.<span class="ref">291/4</span></li>
+          <li>من أتم ستة فصول منتظمة ولم يستوفِ متطلبات التخرج يستكمل ما بقي عليه في الفصول التالية، ولا يُلزَم بإعادة مقرر اجتازه، وتُعد له خطة استكمال موثقة.<span class="ref">291/6 و291/7</span></li>
+        </ul>
+        <div class="subhead"><h4>مدة البقاء وفحص المتطلبات والشهادة</h4><span class="mats">المواد 292–295</span></div>
+        <ul class="points">
+          <li>الحد الأقصى لمدة بقاء المتعلم في المرحلة عشرة فصول دراسية منتظمة، أي ما يعادل خمس سنوات دراسية.<span class="ref">292/1</span></li>
+          <li>لا يترتب على تجاوز المدة إنهاء قيد آلي، وتُعرض الحالة على لجنة المنطقة التعليمية بملف الدعم وأثره.<span class="ref">292/4</span></li>
+          <li>يُجرى فحص متطلبات التخرج وجوباً قبل الفصل الأخير بفصلين دراسيين، ويُخطَر المتعلم بنتيجته.<span class="ref">293/2</span></li>
+          <li>لا تُصدَر الشهادة بمخرج آلي، ولا بد من مراجعة بشرية موثقة واعتماد رسمي.<span class="ref">293/4</span></li>
+          <li>تُصدَر شهادة إتمام المرحلة الثانوية «نظام المسارات» متضمنة اسم المسار وإجمالي الوحدات والمعدل التراكمي النهائي وتقدير التخرج ومرتبة الشرف إن استُحقت.<span class="ref">295/1</span></li>
+          <li>لا تُصدَر الشهادة قبل حسم أي طلب مراجعة أو تظلم أو تحسين قائم.<span class="ref">295/5</span></li>
+        </ul>
+        <div class="subhead"><h4>مرتبة الشرف وحظر ربط التخرج بغير متطلباته</h4><span class="mats">المادتان 297 و298</span></div>
+        <ul class="points">
+          <li>تُمنح مرتبة الشرف لمن استوفى الشروط مجتمعة: معدل تراكمي لا يقل عن 3.50، ألا يكون قد رسب في مقرر أو حُرم منه، ألا يكون قد اجتاز مقرراً في الدور الثاني، ألا يكون قد صدر بحقه قرار نهائي في مخالفة نزاهة جسيمة أو منظمة، أن يتخرج في المدة الاعتيادية أو في مدة أقل.<span class="ref">297/1</span></li>
+          <li>لا يُسقط استحقاقها أداء الدور الثاني بسبب عذر طبي مقبول.<span class="ref">297/3</span></li>
+          <li>يُحظر تعليق تخرج المتعلم أو إصدار شهادته على التزام مالي أو إجراء إداري لا يتصل بأهليته الأكاديمية أو متطلب لم يُعلن عند التحاقه.<span class="ref">298/5</span></li>
+          <li>للمتعلم ولولي أمره التظلم من قرار عدم استيفاء متطلبات التخرج وخطأ احتساب الوحدات أو المعدل ورفض مرتبة الشرف وتأخر إصدار الشهادة، ويُعطى التظلم صفة الاستعجال.<span class="ref">298/6</span></li>
+        </ul>
+      </div></div></div>
+    </div>
+  </article>
+
+  <!-- المحطة ٩ -->
+  <article class="station reveal">
+    <div class="node" aria-hidden="true">٩</div>
+    <div class="station-card">
+      <div class="st-kicker">المحطة التاسعة</div>
+      <div class="st-top"><h3>التيسيرات وحماية المتعلم والتظلم</h3><span class="mats">المواد 14 و34 و35 و105 و298–301</span></div>
+      <ul class="focus">
+        <li>لا يتحمل المتعلم أثر تأخر لم يكن سبباً فيه، ومنه تأخر اعتماد التسجيل أو خطأ التسجيل أو تعطل المنصة.<span class="ref">76/4</span></li>
+        <li>لا يجوز افتراض عدم قدرة المتعلم على مسار أو مقرر بسبب نوع إعاقته دون تقييم فردي متخصص مكتوب.<span class="ref">300/1</span></li>
+        <li>لا يغيّر التيسير نواتج التعلم الجوهرية ولا الكفاية المقاسة، وإنما طريقة الوصول إليها أو الاستجابة.<span class="ref">301/2</span></li>
+        <li>لا يُرتَّب على تقديم التظلم أثر سلبي على مقدِّمه.<span class="ref">34/4</span></li>
+      </ul>
+      <button class="read-btn" type="button" aria-expanded="false">اقرأ النص الكامل
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="panel"><div class="panel-inner"><div class="panel-body">
+        <div class="subhead"><h4>حماية المتعلم من القصور الإداري والتقني</h4><span class="mats">المادة 14 وبنود متفرقة</span></div>
+        <ul class="points">
+          <li>لا يتحمل المتعلم أثر تأخر إصدار جدول معادلة تغيير المسار، ولا أثر تأخر إصدار جدول معادلة القادم من نظام آخر.<span class="ref">115/7 و36/3</span></li>
+          <li>إذا أُلغي قرار حرمان أو ثبت خطؤه أُزيلت آثاره بأثر رجعي دون توقف على طلب من المتعلم.<span class="ref">153/1</span></li>
+        </ul>
+        <div class="subhead"><h4>الحقوق المكفولة في التيسيرات</h4><span class="mats">المادة 299</span></div>
+        <ul class="points">
+          <li>القبول دون تمييز، الوصول إلى المسارات الثمانية متى استوفى المتطلبات الأكاديمية، التهيئة المكانية والتقنية، المواد بصيغ ميسَّرة، وسائل تواصل بديلة، مترجم لغة إشارة عند الحاجة، قارئ أو كاتب أو تقنية مساعدة، وقت إضافي وفق تقييم مختص، مكان مناسب للتقويم، تكييف طريقة الاستجابة، بدائل آمنة للمختبر أو التدريب عند الضرورة، إتاحة المنصة إلكترونياً، السرية، التظلم من عدم توفير التيسير أو عدم كفايته أو عدم تنفيذه.<span class="ref">299</span></li>
+        </ul>
+        <div class="subhead"><h4>منع الافتراض المسبق</h4><span class="mats">المادة 300</span></div>
+        <ul class="points">
+          <li>كل استبعاد يجب أن يكون معلَّلاً ومسنداً إلى تقييم فردي وقابلاً للتظلم.<span class="ref">300/2</span></li>
+          <li>لا تُدخَل بيانات الإعاقة في أي خوارزمية ترتيب أو تسكين أو مفاضلة.<span class="ref">300/3</span></li>
+        </ul>
+        <div class="subhead"><h4>ضوابط التيسير</h4><span class="mats">المادة 301</span></div>
+        <ul class="points">
+          <li>يزيل التيسير العائق الناشئ عن الحالة ولا يعالج ضعفاً أكاديمياً عاماً، ولا يمنح ميزة غير عادلة.<span class="ref">301/1</span></li>
+          <li>يُعتمد التيسير بتقرير جهة مختصة، ويُوثَّق قبل التقويم أو المهمة، ويُراجَع كل فصل دراسي.<span class="ref">301/3 و301/5</span></li>
+          <li>لا تُعد الوسيلة المساعدة المعتمدة أداة غش.<span class="ref">301/6</span></li>
+          <li>التيسير ليس إعفاءً من مقرر ولا من متطلب تخرج، ولا يُدرَج في الشهادة.<span class="ref">301/7</span></li>
+        </ul>
+        <div class="subhead"><h4>مواضع التظلم</h4><span class="mats">مواد متفرقة</span></div>
+        <ul class="points">
+          <li>التظلم من إجراءات القبول.<span class="ref">34/1</span></li>
+          <li>التظلم من قرار تحديد المسار، ويُبت فيه قبل تثبيت المسار.<span class="ref">105/1 و105/3</span></li>
+          <li>التظلم من رفض تغيير المسار ومن قرار المعادلة، ولا يُنفَّذ التغيير قبل البت في التظلم.<span class="ref">116/8 و116/9</span></li>
+          <li>التظلم من رفض العذر، ويُوقف تنفيذ قرار الحرمان المبني على رفض العذر إلى حين البت.<span class="ref">138/3</span></li>
+          <li>التظلم في شأن التخرج ومرتبة الشرف وتأخر الشهادة، ويُعطى صفة الاستعجال.<span class="ref">298/6</span></li>
+        </ul>
+      </div></div></div>
+    </div>
+  </article>
+
+  <div class="no-results" id="noResults">
+    <div class="big">ما لقينا محطة بهالكلمة</div>
+    <p>جرّب كلمة ثانية، أو امسح البحث عشان ترجع المحطات التسع كلها.</p>
+  </div>
+</main>
+
+<!-- ===== محاكاة الغياب ===== -->
+<section class="sim" id="sim" aria-labelledby="sim-title">
+  <div class="sim-inner">
+    <h2 id="sim-title" class="reveal">شنو يصير <span class="grad">لو غبت؟</span></h2>
+    <p class="sim-lede reveal">تُحتسب نسبة الغياب في ثلاثة أوعية مستقلة لكل مقرر، ولكل وعاء عتبته المستقلة.<span class="ref">133/1 و133/2</span><br />اختر الوعاء وحرّك النسبة، وشوف وين توصل في مصفوفة المادة 144.</p>
+
+    <div class="vessels reveal" role="group" aria-label="اختيار وعاء الغياب">
+      <button class="vessel on" type="button" data-vessel="0" aria-pressed="true">
+        <span class="v-name">الوعاء الأول: دون عذر</span>
+        <span class="v-range">تنبيه 8٪ · إنذار 16٪ · حرمان 20٪</span>
+      </button>
+      <button class="vessel" type="button" data-vessel="1" aria-pressed="false">
+        <span class="v-name">الوعاء الثاني: بعذر مقبول</span>
+        <span class="v-range">تنبيه 12٪ · إنذار 24٪ · حرمان 30٪</span>
+      </button>
+      <button class="vessel" type="button" data-vessel="2" aria-pressed="false">
+        <span class="v-name">الوعاء الثالث: مرض طويل</span>
+        <span class="v-range">تنبيه 16٪ · إنذار 32٪ · حرمان 40٪</span>
+      </button>
+    </div>
+
+    <div class="sim-stage reveal">
+      <div class="sim-top">
+        <div class="sim-pct"><span id="simPct">0</span><small>٪</small></div>
+        <div class="sim-verdict">
+          <div class="v-title" id="simTitle">قبل التنبيه الأول</div>
+          <div class="v-note" id="simNote">لم تبلغ النسبة عتبة التنبيه الأول في هذا الوعاء.</div>
+        </div>
+      </div>
+      <div class="gauge" aria-hidden="true">
+        <div class="gauge-fill" id="gaugeFill"></div>
+        <div class="mark" id="mark0"><span>8٪</span></div>
+        <div class="mark" id="mark1"><span>12٪</span></div>
+        <div class="mark" id="mark2"><span>16٪</span></div>
+        <div class="mark" id="mark3"><span>20٪</span></div>
+      </div>
+      <div class="gauge-labels" aria-hidden="true"><span>0٪</span><span>نسبة الغياب في المقرر</span><span>50٪</span></div>
+      <input type="range" id="simRange" min="0" max="50" step="1" value="0" aria-label="نسبة الغياب بالمئة" />
+      <div class="sim-controls">
+        <button class="grad-toggle" id="gradToggle" type="button" aria-pressed="false">أنا في فصل التخرج</button>
+        <span class="sim-min" id="simMin"></span>
+      </div>
+    </div>
+
+    <div class="protect reveal">
+      <h3>والتدرج الحامي يسبق الحرمان كاملاً<span class="ref">143/2</span></h3>
+      <p class="p-note">التدرج ضمانة حامية للمتعلم لا مسار عقوبة، غايته الكشف المبكر عن سبب الغياب ومعالجته قبل بلوغ الأثر الأكاديمي.<span class="ref">143/1</span></p>
+      <div class="steps" id="protectSteps">
+        <span class="step"><i></i>تنبيه أول</span>
+        <span class="step"><i></i>تنبيه ثانٍ</span>
+        <span class="step"><i></i>جلسة إرشادية موثقة</span>
+        <span class="step"><i></i>استدعاء ولي الأمر</span>
+        <span class="step"><i></i>إنذار مكتوب بالحرمان</span>
+        <span class="step"><i></i>خطة معالجة موثقة</span>
+      </div>
+    </div>
+
+    <p class="sim-foot reveal">
+      نسبة الغياب في الوعاء = (عدد حصص الغياب المحتسبة في ذلك الوعاء ÷ عدد حصص المقرر المنعقدة فعلياً في الفصل) × 100.<span class="ref">134/1</span>
+      وإذا كان مقام المعادلة أقل من عشر حصص منعقدة فعلاً، امتنع ترتيب أثر التنبيه والإنذار والحرمان، واقتصر على التدخل الداعم.<span class="ref">134/5</span>
+      وفي فصل التخرج تزيد عتبة الحرمان خمس نقاط مئوية.<span class="ref">144</span>
+    </p>
+  </div>
+</section>
+
+<!-- ===== شنو يصير لو ===== -->
+<section class="whatif" aria-labelledby="whatif-title">
+  <h2 id="whatif-title" class="reveal">شنو يصير <span class="pink">لو…؟</span></h2>
+  <p class="w-lede reveal">خمسة أسئلة، وإجاباتها من نص اللائحة برقم المادة. اضغط أي سؤال لفتح إجابته.</p>
+  <div class="q-list">
+
+    <article class="q reveal">
+      <button class="q-btn" type="button" aria-expanded="false">
+        <span class="q-mark" aria-hidden="true">؟</span>
+        <span class="q-text">شنو يصير لو غبت بعذر؟</span>
+        <span class="q-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+      </button>
+      <div class="panel"><div class="panel-inner"><div class="panel-body">
+        <ul class="points">
+          <li>يُقدَّم العذر ومستنده خلال خمسة أيام عمل من زوال المانع، ويجوز قبوله بعد المدة عند استمرار المانع أو الظرف العام أو تأخر الجهة الرسمية في إصدار المستند أو لظرف أسري جسيم.<span class="ref">137/3</span></li>
+          <li>يُقيَّد الطلب برقم وتاريخ وساعة، وتُحدَّث حالة الغياب فور القيد إلى غياب بعذر قيد الدراسة، ويُوقف بناء أي أثر جديد عليه.<span class="ref">137/5</span></li>
+          <li>لا يُرتَّب على المتعلم أثر حرمان بسبب غياب لم يُبت في عذره.<span class="ref">139/1</span></li>
+          <li>لا يُعد الغائب بعذر مقصّراً ولا مخالفاً، ولا يُرتَّب على غيابه أثر انضباطي.<span class="ref">138/5</span></li>
+        </ul>
+      </div></div></div>
+    </article>
+
+    <article class="q reveal">
+      <button class="q-btn" type="button" aria-expanded="false">
+        <span class="q-mark" aria-hidden="true">؟</span>
+        <span class="q-text">شنو يصير لو وصلت 18 وحدة؟</span>
+        <span class="q-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+      </button>
+      <div class="panel"><div class="panel-inner"><div class="panel-body">
+        <ul class="points">
+          <li>لا يُنقل المتعلم من السنة التأسيسية إلى مرحلة المسار إلا بتحقق الشرطين معاً: اجتياز ما لا يقل عن 18 وحدة دراسية، واستيفاء جميع متطلبات ما قبل تحديد المسار المقررة في المادة 88.<span class="ref">91/1</span></li>
+          <li>لا يكفي تحقق أحد الشرطين دون الآخر.<span class="ref">91/2</span></li>
+          <li>يُخطَر المتعلم وولي أمره فور تحقق الشرطين ببدء إجراءات تحديد المسار.<span class="ref">91/5</span></li>
+        </ul>
+      </div></div></div>
+    </article>
+
+    <article class="q reveal">
+      <button class="q-btn" type="button" aria-expanded="false">
+        <span class="q-mark" aria-hidden="true">؟</span>
+        <span class="q-text">شنو يصير لو أبي أغيّر مساري؟</span>
+        <span class="q-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+      </button>
+      <div class="panel"><div class="panel-inner"><div class="panel-body">
+        <ul class="points">
+          <li>يُشترط أن يكون الطلب مسبَّباً مكتوباً، وبتوصية المرشد التعليمي بعد جلسة إرشادية موثَّقة، وبموافقة ولي الأمر الخطية، واستيفاء شروط دخول المسار الجديد، وتوافر الطاقة الاستيعابية فيه، وإعداد جدول معادلة وخطة استكمال قبل البت.<span class="ref">112</span></li>
+          <li>يُقدَّم الطلب في نهاية أول فصل دراسي يقضيه المتعلم في مرحلة المسار.<span class="ref">113/1</span></li>
+          <li>يجوز تغيير المسار مرة واحدة طوال المرحلة.<span class="ref">114/1</span></li>
+        </ul>
+      </div></div></div>
+    </article>
+
+    <article class="q reveal">
+      <button class="q-btn" type="button" aria-expanded="false">
+        <span class="q-mark" aria-hidden="true">؟</span>
+        <span class="q-text">شنو يصير لو رسبت في مقرر؟</span>
+        <span class="q-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+      </button>
+      <div class="panel"><div class="panel-inner"><div class="panel-body">
+        <ul class="points">
+          <li>الدور الثاني للراسب المستحق في مقرر مشمول، بحد أقصى ثلاثة مقررات في الفصل، بعد اعتماد نتائج الدور الأول، بسقف 70 درجة، ونتيجة الدور الثاني وحدها تدخل المعدل.<span class="ref">221</span></li>
+          <li>إعادة المقرر عند عدم الاجتياز إلزامية بحد أقصى ثلاث محاولات إعادة، في أول فصل يُطرح فيه، لا سقف على الدرجة، والمحاولة الأعلى هي المحتسبة في المعدل.<span class="ref">221</span></li>
+          <li>لا يوجد دور ثالث بأي مسمى، ولا تُنشأ فرصة تقويمية إضافية بعد الدور الثاني.<span class="ref">222/4</span></li>
+        </ul>
+      </div></div></div>
+    </article>
+
+    <article class="q reveal">
+      <button class="q-btn" type="button" aria-expanded="false">
+        <span class="q-mark" aria-hidden="true">؟</span>
+        <span class="q-text">شنو يصير لو أبي أتخرج مبكر؟</span>
+        <span class="q-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+      </button>
+      <div class="panel"><div class="panel-inner"><div class="panel-body">
+        <ul class="points">
+          <li>من استوفى 54 وحدة وجميع متطلبات التخرج بنهاية الفصل الخامس يتخرج فور استيفائه، ولا يُلزَم بالبقاء إلى نهاية الفصل السادس.<span class="ref">291/1</span></li>
+          <li>يجوز للمتعلم المؤهل أكاديمياً استكمال متطلبات تخرجه بنهاية الفصل الدراسي الخامس، ولا يجوز التخرج قبل استكمال خمسة فصول دراسية منتظمة بأي حال.<span class="ref">42/4</span></li>
+          <li>لا يُنقص من شهادته ولا من تقديره ولا من استحقاقه لمرتبة الشرف بسبب قصر المدة.<span class="ref">291/4</span></li>
+        </ul>
+      </div></div></div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===== الخاتمة ===== -->
+<footer class="closing">
+  <div class="ornament" aria-hidden="true">
+    <span class="rule flip"></span><span class="diamond"></span><span class="rule"></span>
+  </div>
+  <h2 class="reveal">النص هو المرجع</h2>
+  <ul class="reveal">
+    <li>يُسلَّم للمتعلم ولولي أمره ملخص ميسَّر معتمد لا يغني عن نص اللائحة ولا يعارضه، ويُقدَّم النص عند الاختلاف.<span class="ref">38/3</span></li>
+    <li>يصدر قرار تحديد المسار عن إدارة المدرسة مكتوباً مسبَّباً، ولا يُعد مخرج المنصة قراراً.<span class="ref">103/1</span></li>
+    <li>لا تُصدَر شهادة التخرج بمخرج آلي، ولا بد من مراجعة بشرية موثقة واعتماد رسمي.<span class="ref">293/4</span></li>
+  </ul>
+  <p class="last reveal">لأي حالة فردية، يُرجع إلى نص اللائحة وإلى الجهة المختصة بالمدرسة.</p>
+  </footer>
+
+<script>
+(function () {
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ===== الظهور عند التمرير + إضاءة المحطات ===== */
+  var revealIO = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('in'); revealIO.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(function (el) { revealIO.observe(el); });
+
+  var litIO = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { e.target.classList.toggle('lit', e.isIntersecting); });
+  }, { rootMargin: '-38% 0px -42% 0px' });
+  document.querySelectorAll('.station').forEach(function (el) { litIO.observe(el); });
+
+  /* ===== عدّادات الأرقام الكبيرة ===== */
+  function animateCount(el) {
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    if (reduced) { el.textContent = target; return; }
+    var start = null, dur = 1500;
+    function tick(ts) {
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased);
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+  var countIO = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { animateCount(e.target); countIO.unobserve(e.target); }
+    });
+  }, { threshold: 0.4 });
+  document.querySelectorAll('.count').forEach(function (el) { countIO.observe(el); });
+
+  /* ===== خط الرحلة المضيء مع التمرير ===== */
+  var journey = document.getElementById('journey');
+  var pathFill = document.getElementById('pathFill');
+  var ticking = false;
+  function updatePath() {
+    ticking = false;
+    var r = journey.getBoundingClientRect();
+    var vh = window.innerHeight || document.documentElement.clientHeight;
+    var progress = (vh * 0.62 - r.top) / r.height;
+    progress = Math.max(0, Math.min(1, progress));
+    pathFill.style.height = (progress * 100) + '%';
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(updatePath); }
+  }, { passive: true });
+  window.addEventListener('resize', updatePath);
+  updatePath();
+
+  /* ===== فتح النص الكامل والأسئلة ===== */
+  document.querySelectorAll('.read-btn, .q-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var host = btn.closest('.station, .q');
+      var open = host.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (btn.classList.contains('read-btn')) {
+        btn.firstChild.textContent = open ? 'أغلق النص الكامل\n        ' : 'اقرأ النص الكامل\n        ';
+      }
+      setTimeout(updatePath, 600);
+    });
+  });
+
+  /* ===== البحث الفوري ===== */
+  function normalize(s) {
+    return s.replace(/[\u064B-\u0652\u0640]/g, '')
+      .replace(/[إأآا]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي')
+      .toLowerCase().trim();
+  }
+  var stations = Array.prototype.slice.call(document.querySelectorAll('.station'));
+  var stationText = stations.map(function (st) { return normalize(st.textContent); });
+  var input = document.getElementById('searchInput');
+  var box = document.getElementById('searchBox');
+  var status = document.getElementById('searchStatus');
+  var noResults = document.getElementById('noResults');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#searchChips .chip'));
+
+  function runSearch() {
+    var q = normalize(input.value);
+    box.classList.toggle('has-q', q.length > 0);
+    chips.forEach(function (c) { c.classList.toggle('on', normalize(c.getAttribute('data-q')) === q && q.length > 0); });
+    if (!q) {
+      stations.forEach(function (st) { st.classList.remove('hidden'); });
+      noResults.classList.remove('show');
+      status.textContent = '';
+      updatePath();
+      return;
+    }
+    var words = q.split(/\s+/);
+    var shown = 0;
+    stations.forEach(function (st, i) {
+      var match = words.every(function (w) { return stationText[i].indexOf(w) !== -1; });
+      st.classList.toggle('hidden', !match);
+      if (match) shown++;
+    });
+    noResults.classList.toggle('show', shown === 0);
+    status.textContent = shown === 0
+      ? 'لا محطة تطابق «' + input.value.trim() + '»'
+      : 'ظهرت ' + shown + (shown === 1 ? ' محطة' : ' محطات') + ' من تسع فيها «' + input.value.trim() + '»';
+    updatePath();
+  }
+  input.addEventListener('input', runSearch);
+  document.getElementById('searchClear').addEventListener('click', function () {
+    input.value = ''; runSearch(); input.focus();
+  });
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      input.value = c.classList.contains('on') ? '' : c.getAttribute('data-q');
+      runSearch();
+      document.getElementById('journey').scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+    });
+  });
+
+  /* ===== محاكاة الغياب — مصفوفة المادة 144 ===== */
+  var VESSELS = [
+    { name: 'الوعاء الأول: الغياب دون عذر', t: [8, 12, 16, 20], mins: [2, 3, 4, 5], gradMin: 6 },
+    { name: 'الوعاء الثاني: الغياب بعذر مقبول مصدَّق', t: [12, 18, 24, 30], mins: [3, 4, 5, 7], gradMin: 8 },
+    { name: 'الوعاء الثالث: المرض الطويل أو المزمن المثبت', t: [16, 24, 32, 40], mins: [4, 6, 8, 10], gradMin: 11 }
+  ];
+  var STAGES = [
+    { title: 'قبل التنبيه الأول', note: 'لم تبلغ النسبة عتبة التنبيه الأول في هذا الوعاء.', steps: 0 },
+    { title: 'التنبيه الأول', note: 'إجراء وقائي لا عقوبة، ولا يُعد مخالفة ولا يُدرَج في الشهادة ولا يُعلن. (145/4 و145/5)', steps: 1 },
+    { title: 'التنبيه الثاني', note: 'يقترن وجوباً بجلسة إرشادية موثقة وباستدعاء ولي الأمر، وتُعد خطة معالجة موثقة. (146/2 و147/1)', steps: 4 },
+    { title: 'الإنذار بالحرمان', note: 'إخطار مكتوب سابق على بلوغ نسبة الحرمان، وتُحدَّث خطة المعالجة وجوباً. (148/1 و147/1)', steps: 6 },
+    { title: 'عتبة الحرمان', note: 'الحرمان أثر أكاديمي في مقرر بعينه يمنع دخول تقويمه الختامي، لا عقوبة انضباطية ولا قرار آلي. (118/3 و149/1)', steps: 6 }
+  ];
+  var vesselIdx = 0, gradSem = false;
+  var range = document.getElementById('simRange');
+  var pctEl = document.getElementById('simPct');
+  var titleEl = document.getElementById('simTitle');
+  var noteEl = document.getElementById('simNote');
+  var fillEl = document.getElementById('gaugeFill');
+  var minEl = document.getElementById('simMin');
+  var marks = [0, 1, 2, 3].map(function (i) { return document.getElementById('mark' + i); });
+  var stepEls = Array.prototype.slice.call(document.querySelectorAll('#protectSteps .step'));
+
+  function thresholds() {
+    var t = VESSELS[vesselIdx].t.slice();
+    if (gradSem) t[3] += 5;
+    return t;
+  }
+  function renderSim() {
+    var pct = parseInt(range.value, 10);
+    var t = thresholds();
+    var stage = 0;
+    for (var i = 0; i < 4; i++) { if (pct >= t[i]) stage = i + 1; }
+    pctEl.textContent = pct;
+    titleEl.textContent = STAGES[stage].title;
+    noteEl.textContent = STAGES[stage].note;
+    fillEl.style.width = (pct / 50 * 100) + '%';
+    marks.forEach(function (m, i) {
+      m.style.insetInlineStart = (t[i] / 50 * 100) + '%';
+      m.querySelector('span').textContent = t[i] + '٪';
+    });
+    stepEls.forEach(function (s, i) { s.classList.toggle('on', i < STAGES[stage].steps); });
+    var v = VESSELS[vesselIdx];
+    minEl.textContent = v.name + ' — الحد الأدنى لحصص الحرمان: ' +
+      (gradSem ? v.gradMin + ' حصص في فصل التخرج' : v.mins[3] + ' حصص') + ' (المادة 144)';
+  }
+  range.addEventListener('input', renderSim);
+  document.querySelectorAll('.vessel').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      vesselIdx = parseInt(btn.getAttribute('data-vessel'), 10);
+      document.querySelectorAll('.vessel').forEach(function (b) {
+        var on = b === btn;
+        b.classList.toggle('on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      renderSim();
+    });
+  });
+  var gradBtn = document.getElementById('gradToggle');
+  gradBtn.addEventListener('click', function () {
+    gradSem = !gradSem;
+    gradBtn.classList.toggle('on', gradSem);
+    gradBtn.setAttribute('aria-pressed', gradSem ? 'true' : 'false');
+    renderSim();
+  });
+  renderSim();
+})();
+</script>
+<a href="./" aria-label="العودة إلى بوابة ثانوية سلوى" style="position:fixed;inset-inline-start:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:80;background:#6E0B36;color:#fff;text-decoration:none;font-family:Cairo,system-ui,sans-serif;font-weight:800;font-size:15px;padding:12px 18px;border-radius:999px;box-shadow:0 10px 30px rgba(21,10,20,.35);min-height:48px;display:inline-flex;align-items:center">⌂ بوابة ثانوية سلوى</a>
+<footer style="background:#150A14;color:#E9DCC4;padding:28px 20px 96px;text-align:center;font-family:Cairo,system-ui,sans-serif;font-size:14.5px;line-height:1.9">
+<p style="margin:0 auto;max-width:760px">تنويه: هذا الموقع مكتبة تفاعلية مساندة للتعلم، ولا يحل محل الكتب الدراسية الأساسية ولا مكتبة الوزارة الرسمية. المرجع المعتمد للمحتوى والمنهج هو الكتاب المدرسي ومنصات الوزارة الرسمية.</p>
+<p style="margin:10px 0 0">ثانوية سلوى - نظام المسارات · تصميم وإعداد: أ. بروج شعيب</p>
+</footer>
+</body>
+</html>
