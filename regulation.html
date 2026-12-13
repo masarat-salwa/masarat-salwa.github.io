@@ -10,7 +10,7 @@
 <link rel="canonical" href="https://masarat-salwa.github.io/regulation.html">
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <style>
   :root{
     --ivory:#FBF6EC; --paper:#FFFDF8; --ink:#241423; --ink2:#4A3A44;
@@ -387,6 +387,115 @@
     .hero-path .flow,.hs i,.preview-bar .dot{animation:none}
     .panel,.q-chev,.read-btn svg,.node,.station-card,.step,.step i,.gauge-fill{transition:none}
   }
+
+  /* ===== قراءة سريعة: مربعات وتظليل وألوان وخطوط ===== */
+  .legend{max-width:1060px;margin:26px auto 0;padding:0 18px}
+  .legend-box{background:var(--paper);border:1.5px solid var(--line);border-radius:20px;
+    padding:16px 20px 14px;box-shadow:0 14px 36px rgba(110,11,54,.06);
+    display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+  .legend-title{font-family:"Amiri",serif;font-size:21px;font-weight:700;color:var(--pink-deep);line-height:1.6}
+  .legend-item{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:800;color:var(--ink2);line-height:1.8}
+  .sw{flex:none;width:22px;height:16px;border-radius:5px;border:1.5px solid rgba(36,20,35,.14)}
+  .sw-sum{background:#FDEEF5;border-inline-start:5px solid var(--pink)}
+  .sw-num{background:linear-gradient(transparent 52%,#FFE58A 52%)}
+  .sw-warn{background:#FDE2E2}.sw-must{background:#FEF0C7}.sw-right{background:#DCF3E4}
+  .legend .ref{margin:0}
+
+  /* لون مميز لكل محطة */
+  .station{--acc:#A4134F;--acc-bg:#FDEEF5}
+  .station:nth-of-type(2){--acc:#0E7490;--acc-bg:#E4F3F8}
+  .station:nth-of-type(3){--acc:#4338CA;--acc-bg:#ECEBFB}
+  .station:nth-of-type(4){--acc:#15803D;--acc-bg:#E5F5EB}
+  .station:nth-of-type(5){--acc:#B45309;--acc-bg:#FEF1DE}
+  .station:nth-of-type(6){--acc:#7C3AED;--acc-bg:#F0EAFD}
+  .station:nth-of-type(7){--acc:#0369A1;--acc-bg:#E3F0F9}
+  .station:nth-of-type(8){--acc:#A16207;--acc-bg:#FBF2D5}
+  .station:nth-of-type(9){--acc:#047857;--acc-bg:#DFF4EA}
+
+  .station-card{border-top:7px solid var(--acc);padding-top:20px}
+  .station.lit .station-card{border-color:#EBC3D4;border-top-color:var(--acc)}
+  .st-kicker{display:inline-block;background:var(--acc);color:#fff;border-radius:999px;
+    padding:1px 14px;font-size:12.5px;letter-spacing:.2px}
+  .station-card h3{color:var(--acc);font-size:clamp(26px,5.2vw,34px)}
+  .station-card .mats{background:var(--acc-bg);border-color:var(--acc);color:var(--acc);font-size:13.5px}
+
+  /* مربع الخلاصة المظلل */
+  ul.focus{margin-top:16px;background:var(--acc-bg);border:1.5px solid var(--acc);
+    border-inline-start:7px solid var(--acc);border-radius:18px;padding:34px 18px 12px;position:relative}
+  ul.focus::before{content:"خلاصة سريعة";position:absolute;top:9px;inset-inline-start:16px;
+    font-size:12px;font-weight:900;color:#fff;background:var(--acc);border-radius:999px;
+    padding:0 12px;line-height:1.9}
+  ul.focus li{font-family:"IBM Plex Sans Arabic","Cairo",sans-serif;font-size:17px;
+    font-weight:700;line-height:2;color:#241423;margin-bottom:10px}
+  ul.focus li::before{background:var(--acc);top:15px}
+
+  /* عناوين فرعية كأشرطة مظللة بخط مختلف */
+  .subhead{background:linear-gradient(90deg,var(--acc-bg),transparent 85%);
+    border-inline-start:6px solid var(--acc);border-radius:12px;
+    padding:8px 14px;margin:22px 0 12px}
+  .subhead h4{font-family:"Cairo",sans-serif;font-weight:900;font-size:18.5px;color:var(--acc)}
+  .subhead .mats{background:#fff;border-color:var(--acc);color:var(--acc);font-size:12.5px}
+
+  /* كل نقطة بمربع خفيف */
+  ul.points li,ol.points li{font-family:"IBM Plex Sans Arabic","Cairo",sans-serif;
+    font-size:16px;line-height:2.05;color:#2E1F2A;
+    background:#fff;border:1px solid #EFE3CC;border-radius:13px;
+    padding:9px 16px 9px 12px;padding-inline-start:36px;margin-bottom:9px}
+  ul.points li::before{top:20px;inset-inline-start:15px;background:var(--acc,#B98A2F);
+    width:9px;height:9px;transform:rotate(45deg);border-radius:2px}
+  ol.points{padding-inline-start:0;list-style:none;counter-reset:pts}
+  ol.points li{counter-increment:pts}
+  ol.points li::before{content:counter(pts);position:absolute;inset-inline-start:10px;top:11px;
+    width:24px;height:24px;border-radius:50%;display:grid;place-items:center;
+    background:var(--acc,#A4134F);color:#fff;font-family:"Cairo",sans-serif;
+    font-size:13px;font-weight:900;line-height:1}
+  .q ol.points li::before,.q ul.points li::before{background:var(--pink)}
+  .q .panel-body ul.points li{font-size:16.5px}
+
+  /* شارة المادة أوضح */
+  .ref{font-family:"Cairo",sans-serif;font-size:12.5px;padding:1px 9px;border-width:1.5px}
+  .station .ref{background:#fff;border-color:var(--acc);color:var(--acc)}
+
+  /* تظليل الأرقام والكلمات المفتاحية */
+  .hl-num{font-family:"Cairo",sans-serif;font-weight:900;font-size:1.14em;color:var(--acc,#A4134F);
+    background:linear-gradient(transparent 54%,#FFE58A 54%);padding:0 3px;border-radius:3px;
+    unicode-bidi:plaintext}
+  .q .hl-num,.closing .hl-num{color:var(--pink-deep)}
+  mark.hl-warn{background:#FDE2E2;color:#991B1B;font-weight:800;border-radius:6px;padding:0 5px}
+  mark.hl-must{background:#FEF0C7;color:#92400E;font-weight:800;border-radius:6px;padding:0 5px}
+  mark.hl-right{background:#DCF3E4;color:#065F46;font-weight:800;border-radius:6px;padding:0 5px}
+
+  /* جداول النسب والأوزان */
+  .rows{border:1.5px solid var(--acc,#E9DCC4);border-radius:18px}
+  .row{font-family:"IBM Plex Sans Arabic","Cairo",sans-serif;font-size:15.5px;padding:12px 18px}
+  .row:nth-child(even){background:var(--acc-bg,#FBF3E0)}
+  .row .r-val{font-family:"Cairo",sans-serif;font-size:20px;color:var(--acc,#6E0B36);
+    background:linear-gradient(transparent 54%,#FFE58A 54%);padding:0 4px;border-radius:4px}
+
+  /* بطاقات الأرقام الكبيرة ملوّنة */
+  .num-card:nth-child(1)::before{background:linear-gradient(90deg,#A4134F,#D81B6A)}
+  .num-card:nth-child(2)::before{background:linear-gradient(90deg,#0E7490,#22A7C6)}
+  .num-card:nth-child(3)::before{background:linear-gradient(90deg,#4338CA,#7C6CF0)}
+  .num-card:nth-child(4)::before{background:linear-gradient(90deg,#B98A2F,#E9B949)}
+  .num-label{font-size:18px}
+
+  /* أسئلة شنو يصير لو */
+  .q{border-inline-start:7px solid var(--pink)}
+  .q:nth-child(2){border-inline-start-color:#0E7490}.q:nth-child(3){border-inline-start-color:#B45309}
+  .q:nth-child(4){border-inline-start-color:#15803D}.q:nth-child(5){border-inline-start-color:#4338CA}
+  .closing li{font-family:"IBM Plex Sans Arabic","Cairo",sans-serif;font-size:16.5px;
+    background:var(--paper);border:1px solid var(--line);border-inline-start:6px solid var(--gold);
+    border-radius:14px;padding:12px 18px;padding-inline-start:38px;text-align:start}
+  .closing li::before{top:24px;inset-inline-start:16px}
+  .hero-notice{border-width:1.5px;background:rgba(251,246,236,.12)}
+  .hero-notice p{font-size:16px;font-weight:600}
+  @media(max-width:640px){
+    ul.focus li{font-size:16px}
+    ul.points li,ol.points li{font-size:15.5px;padding-inline-start:32px}
+    .subhead h4{font-size:17px}
+    .legend-box{padding:14px 16px}
+  }
+
 </style>
 </head>
 <body>
@@ -476,6 +585,18 @@
   </div>
   <p class="search-status" id="searchStatus" role="status" aria-live="polite"></p>
 </section>
+
+<div class="legend" aria-label="دليل القراءة السريعة">
+  <div class="legend-box">
+    <span class="legend-title">دليل القراءة السريعة</span>
+    <span class="legend-item"><span class="sw sw-sum"></span>مربع الخلاصة</span>
+    <span class="legend-item"><span class="sw sw-num"></span>رقم مهم</span>
+    <span class="legend-item"><span class="sw sw-warn"></span>حظر وتنبيه</span>
+    <span class="legend-item"><span class="sw sw-must"></span>وجوب وشرط</span>
+    <span class="legend-item"><span class="sw sw-right"></span>حق وتظلم</span>
+    <span class="legend-item"><span class="ref">المادة</span>رقم المادة</span>
+  </div>
+</div>
 
 <!-- ===== رحلة المحطات ===== -->
 <main class="journey" id="journey">
@@ -1428,5 +1549,43 @@
 <p style="margin:0 auto;max-width:760px">تنويه: هذا الموقع مكتبة تفاعلية مساندة للتعلم، ولا يحل محل الكتب الدراسية الأساسية ولا مكتبة الوزارة الرسمية. المرجع المعتمد للمحتوى والمنهج هو الكتاب المدرسي ومنصات الوزارة الرسمية.</p>
 <p style="margin:10px 0 0">ثانوية سلوى - نظام المسارات · تصميم وإعداد: أ. بروج شعيب</p>
 </footer>
+
+<script>
+/* تظليل الأرقام والكلمات المفتاحية للقراءة السريعة — النص نفسه دون تغيير */
+(function(){
+  var warn=['لا يجوز','يُحظر','يحظر','ممنوع','لا يُعتد','لا يعتد','حرمان','يُحرم','يحرم'];
+  var must=['يشترط','يُشترط','يجب','إلزامي','إلزامية','يلزم','لا بد'];
+  var right=['تظلم','التظلم','حق المتعلم','يحق'];
+  function esc(x){return x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}
+  var kw=warn.concat(must,right).sort(function(a,b){return b.length-a.length}).map(esc).join('|');
+  var re=new RegExp('('+kw+')|([0-9٠-٩]+(?:[.,٫][0-9٠-٩]+)?\\s*(?:%|٪)?)','g');
+  function cls(word){
+    if(warn.indexOf(word)>-1)return 'hl-warn';
+    if(must.indexOf(word)>-1)return 'hl-must';
+    return 'hl-right';
+  }
+  function process(node){
+    if(node.nodeType===3){
+      var text=node.nodeValue;
+      if(!re.test(text)){re.lastIndex=0;return}
+      re.lastIndex=0;
+      var frag=document.createDocumentFragment(),last=0,m;
+      while((m=re.exec(text))){
+        if(m.index>last)frag.appendChild(document.createTextNode(text.slice(last,m.index)));
+        var el;
+        if(m[1]){el=document.createElement('mark');el.className=cls(m[1]);}
+        else{el=document.createElement('span');el.className='hl-num';}
+        el.textContent=m[0];frag.appendChild(el);
+        last=m.index+m[0].length;
+      }
+      if(last<text.length)frag.appendChild(document.createTextNode(text.slice(last)));
+      node.parentNode.replaceChild(frag,node);
+    }else if(node.nodeType===1 && !node.classList.contains('ref') && !node.classList.contains('mats')){
+      Array.prototype.slice.call(node.childNodes).forEach(process);
+    }
+  }
+  document.querySelectorAll('.focus li,.points li,.closing li,.row .r-main').forEach(process);
+})();
+</script>
 </body>
 </html>
