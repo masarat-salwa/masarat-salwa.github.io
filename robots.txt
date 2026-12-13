@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://masarat-salwa.github.io/sitemap.xml
