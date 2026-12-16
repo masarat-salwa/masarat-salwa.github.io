@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الخصوصية — بوابة ثانوية سلوى – نظام المسارات</title>
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:"Cairo";src:url(assets/fonts/cairo.woff2);font-weight:200 1000;font-display:swap}@font-face{font-family:"Amiri";src:url(assets/fonts/amiri-bold.woff2);font-weight:700;font-display:swap}
+:root{--ac:#6B2D5B}*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Cairo","Segoe UI",Tahoma,sans-serif;background:#FBF8F2;color:#222;line-height:1.9;font-size:17px;direction:rtl;text-align:right}
+.pv-head{background:var(--ac);color:#fff;padding:18px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.pv-head .lg{width:52px;height:52px;object-fit:contain;background:#fff;border-radius:12px;padding:4px}
+.pv-head h1{margin:0;font-size:clamp(22px,2.8vw,32px);font-family:"Amiri","Cairo",sans-serif}
+.pv-head p{margin:0;opacity:.92;font-size:15px}
+.pv-wrap{max-width:900px;margin:0 auto;padding:18px 16px}
+.pv-bar{display:flex;gap:10px;flex-wrap:wrap;margin:4px 0 16px}
+.pv-bar a{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;background:#fff;color:var(--ac);border:2px solid var(--ac);font-weight:700;text-decoration:none}
+.pv-bar a.p{background:var(--ac);color:#fff}
+.pv-card{background:#fff;border-radius:14px;padding:16px 20px;margin:0 0 16px;box-shadow:0 4px 18px rgba(0,0,0,.07);border-right:5px solid var(--ac)}
+.pv-card h2{margin:0 0 6px;font-size:21px;color:var(--ac);font-family:"Amiri","Cairo",sans-serif}
+.pv-card p{margin:6px 0}.pv-card ul{margin:6px 0;padding-inline-start:22px}
+.pv-btn{font:inherit;font-weight:700;min-height:46px;padding:10px 22px;border-radius:999px;border:2px solid #b42318;background:#b42318;color:#fff;cursor:pointer}
+.pv-btn:focus-visible{outline:3px solid #222;outline-offset:2px}
+.pv-msg{font-weight:700;color:#0b6b32}
+.pv-note{font-size:15px;color:#444}
+.pv-upd{text-align:center;color:#555;font-size:15px}
+footer.pv-foot{text-align:center;font-size:13.5px;color:#444;padding:14px 12px 90px;line-height:1.9}
+@media print{.pv-bar,.pv-btn{display:none}}
+</style></head><body class="pv-page">
+<header class="pv-head"><img src="assets/logo.png" alt="شعار ثانوية سلوى" class="lg"><div><h1>الخصوصية</h1><p>بوابة ثانوية سلوى – نظام المسارات · ثانوية سلوى – نظام المسارات</p></div></header>
+<main class="pv-wrap">
+<div class="pv-bar"><a class="p" href="index.html">↩ العودة إلى البوابة</a></div>
+<section class="pv-card"><h2>باختصار</h2><p>الخصوصية: البوابة لا تطلب اسماً ولا بريداً ولا تحفظ أي بيانات عنك، ولا ترسل أي بيانات.</p><p>لا توجد حسابات ولا تسجيل دخول، ولا إعلانات، ولا ملفات تعريف ارتباط (Cookies) للتتبّع.</p></section>
+<section class="pv-card"><h2>ما يُحفظ على جهازك</h2><p>لا يحفظ هذا الموقع أي بيانات في ذاكرة المتصفح (لا تقدّم ولا إعدادات ولا أسماء).</p><p>لا يستخدم هذا الموقع عامل خدمة (Service Worker) ولا ذاكرة مؤقتة خاصة به للعمل دون إنترنت.</p></section>
+<section class="pv-card"><h2>هل يُرسل شيء؟</h2><p>البوابة لا ترسل أي بيانات إلى أي جهة، ولا تحمّل أي ملفات من خدمات خارجية: الخطوط والصور كلها محفوظة داخل البوابة نفسها. (كانت صفحة اللائحة التنظيمية تحمّل خطوطها من Google Fonts، وأصبحت الآن مستضافة داخل البوابة.)</p><p>تحتوي البوابة على روابط خارجية (إنستغرام المدرسة، وقناة التيليغرام، وخرائط جوجل) لا تُفتح إلا إذا ضغطها الزائر بنفسه، وتسري عليها سياسات تلك المواقع.</p></section>
+<section class="pv-card"><h2>الحسابات والإعلانات</h2><p>لا يطلب الموقع إنشاء حساب ولا تسجيل دخول، ولا يعرض إعلانات، ولا يستخدم أدوات تتبّع.</p></section>
+<section class="pv-card"><h2>كيف تمسح البيانات</h2><p>هذا الموقع لا يحفظ بيانات عنك، لذلك لا يوجد تقدّم لمسحه. يبقى الزر متاحاً للتأكد، وهو لا يمسّ بيانات المواقع الأخرى أو البوابة.</p><p><button type="button" id="pvClear" class="pv-btn">مسح تقدّمي من هذا الجهاز</button></p><p id="pvMsg" class="pv-msg" role="status" aria-live="polite"></p><p class="pv-note">يمكن أيضاً مسح بيانات أي موقع من إعدادات المتصفح (الخصوصية ← بيانات المواقع).</p></section>
+<p class="pv-upd">آخر تحديث: 16-12-2026</p>
+</main>
+<footer class="pv-foot">ثانوية سلوى – نظام المسارات · المديرة: أ. شريفة عبدالعزيز سعود الصقر · المديرات المساعدات: أ. إيمان عبدالوهاب جاسم عبدالله / أ. معالي عواد حربي الحيص · تصميم وإعداد: أ. بروج شعيب</footer>
+<script>
+window.PV_CFG={"ls": [], "ss": []};
+</script>
+<script src="privacy.js?v=20261216pv" defer></script>
+</body></html>
